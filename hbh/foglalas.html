@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0f1a15">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="HBH Bajor">
+
+<title>Foglalás és rendelés – HBH Bajor Szeged</title>
+<meta name="description" content="Asztalfoglalás, ételelőrendelés és rendezvényajánlat-kérés a HBH Bajor Étterem és Sörözőbe, Szeged, Deák Ferenc u. 4.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: esti tiroli Stube – meleg, magabiztos, prémium, de nem merev.
+   IDEA: este a fogadóban: sötét fenyőzöld falak, piros abroszon világító tálak (a saját fotóitok), fehér hó-tipó.
+   PICTURE: teljes képernyős, lassan úszó ételfotó-diavetítés (Dishoom-féle filmszerű nyitás, Hawksmoor-féle nagy cím + 2 gomb).
+   COLOUR and TYPE: éjszakai fenyő uralkodó, hófehér papír a tartalomhoz, tiroli piros kiemelés, bajor kék-fehér szegély; Fraunces + Inter.
+   LAYOUT: középre tett logó, mindig látható Asztalfoglalás gomb, gyorslink-sáv, kép+szöveg osztott sávok, ünnepi blokk. */
+:root{color-scheme:light dark;
+--bg:light-dark(#fbfaf7,#0e1512);--card:light-dark(#ffffff,#16201c);--soft:light-dark(#f1efe8,#121b17);
+--ink:light-dark(#18211d,#ecefe9);--mute:light-dark(#5a655f,#a3ada6);--line:light-dark(#e4e0d5,#26322c);
+--pine:light-dark(#1e3a2f,#173026);--pine-d:light-dark(#121f1a,#0a130f);--night:#0f1a15;--red:#c8312b;--red-h:#e0453e;--snow:#f6f4ee;--blue:#2a5ea8}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:700;line-height:1.06;text-wrap:balance;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(32px,4.2vw,50px)}h3{font-size:21px;line-height:1.2}
+a{color:inherit}img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(52px,7vw,104px) max(5vw,16px)}
+.lead{color:var(--mute);max-width:60ch;margin:14px 0 0;font-size:17.5px}
+.kicker{font-weight:700;color:var(--red);margin:0 0 10px;font-size:15px}
+.rauten{height:12px;background:conic-gradient(from 45deg,var(--blue) 25%,#fff 0 50%,var(--blue) 0 75%,#fff 0) 0 0/18px 18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;font:700 16px Inter,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .2s,transform .2s}
+.btn.red{background:var(--red);color:#fff}.btn.red:hover{background:var(--red-h)}
+.btn.line{border-color:currentColor;background:transparent;color:inherit}.btn.line:hover{background:rgba(127,127,127,.12)}
+.btn:active{transform:translateY(1px)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+
+/* fejléc: középen logó, jobbra mindig látható foglalás (Hawksmoor, Dishoom) */
+header.top-h{position:sticky;top:0;z-index:30;background:var(--night);color:#fff;transition:background .3s,box-shadow .3s}
+body.home header.top-h{position:fixed;left:0;right:0;background:linear-gradient(rgba(10,16,13,.75),rgba(10,16,13,0))}
+body.home header.top-h.solid{background:var(--night);box-shadow:0 2px 18px rgba(0,0,0,.35)}
+.nav{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:16px;padding:12px max(4vw,16px);max-width:1360px;margin:0 auto}
+.nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0}
+.nav ul a{display:block;padding:10px 12px;border-radius:10px;text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap}
+.nav ul a:hover,.nav ul a[aria-current=page]{background:rgba(255,255,255,.12)}
+.logo{display:flex;flex-direction:column;align-items:center;text-decoration:none;text-align:center;line-height:1}
+.logo b{font:700 26px/1 Fraunces,serif;letter-spacing:.02em}.logo small{font-size:12.5px;opacity:.75;margin-top:4px;white-space:nowrap}
+.right{display:flex;justify-content:flex-end;align-items:center;gap:14px}
+.right .tel{font-weight:700;text-decoration:none;white-space:nowrap}
+.btn.pill{border-radius:999px;min-height:44px;padding:0 20px}
+.burger{display:none;background:none;border:0;color:#fff;width:44px;height:44px;font-size:26px;cursor:pointer;justify-self:start}
+.status{display:inline-flex;align-items:center;gap:8px;font-weight:600}
+.status i{width:9px;height:9px;border-radius:50%;background:#58d685;box-shadow:0 0 0 4px rgba(88,214,133,.22)}
+.status.closed i{background:#ff7b6b;box-shadow:0 0 0 4px rgba(255,123,107,.22)}
+@media(max-width:1060px){.right .tel{display:none}}
+@media(max-width:900px){.burger{display:block}.nav ul{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:var(--night);padding:8px 16px 18px}
+ .nav ul.open{display:flex}.right .btn{padding:0 14px}.right .long{display:none}}
+@media(min-width:901px){.right .short{display:none}}
+
+/* fotók */
+.ph{position:relative;margin:0;overflow:hidden;border-radius:16px;background:linear-gradient(135deg,#2c5446,#152a22)}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+a:hover .ph img,.card:hover .ph img{transform:scale(1.04)}
+.ph figcaption{position:absolute;left:12px;bottom:12px;background:rgba(14,21,18,.8);color:#fff;padding:5px 12px;border-radius:999px;font-size:14px;font-weight:600}
+.ph.noimg::after{content:attr(data-i);position:absolute;inset:0;display:grid;place-items:center;font:700 48px Fraunces,serif;color:rgba(255,255,255,.3)}
+.price{font:700 19px Fraunces,serif;color:var(--red);white-space:nowrap}
+
+/* lábléc */
+footer{background:var(--night);color:#cdd8d1;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;padding:48px max(5vw,16px) 28px}
+footer h3{color:#fff;font-size:19px;margin-bottom:10px}
+footer p{margin:0 0 6px}footer a{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.1);padding:16px max(5vw,16px) 90px;text-align:center;font-size:14px;opacity:.8}
+.mobilebar{display:none}
+@media(max-width:700px){.mobilebar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--night);box-shadow:0 -4px 18px rgba(0,0,0,.25)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ph img,.btn{transition:none}}
+@media(max-width:700px){.right .btn{display:none}.logo b{font-size:22px}.logo small{font-size:11.5px}.nav{grid-template-columns:44px minmax(0,1fr) 44px}}
+
+</style>
+<style>
+.top{background:var(--night);color:#fff;padding:clamp(34px,5vw,64px) max(5vw,16px) 0}
+.top h1{font-size:clamp(34px,4.6vw,54px)}.top p{opacity:.88;max-width:58ch;margin:12px 0 0}
+.modes{display:flex;gap:6px;margin-top:28px;flex-wrap:wrap}
+.modes button{min-height:50px;padding:0 22px;border:0;border-radius:14px 14px 0 0;background:rgba(255,255,255,.12);color:#fff;font:700 16px Inter;cursor:pointer}
+@media(max-width:520px){.modes{display:grid;grid-template-columns:1fr 1fr}.modes button{padding:0 10px;font-size:15px}}
+.modes button[aria-selected=true]{background:var(--bg);color:var(--ink)}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 370px;gap:28px;align-items:start;padding:30px max(5vw,16px) 80px;max-width:1240px;margin:0 auto}
+@media(max-width:980px){.layout{grid-template-columns:1fr}}
+.step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(18px,3vw,30px);margin-bottom:20px}
+.step h2{font-size:26px;display:flex;align-items:center;gap:12px}
+.step h2 span{flex:none;width:34px;height:34px;border-radius:50%;background:var(--red);color:#fff;font:700 16px/34px Inter;text-align:center}
+.step>p{color:var(--mute);margin:8px 0 0}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin-top:20px}
+label.f{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{width:100%;min-height:48px;padding:10px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:16px Inter,sans-serif}
+textarea{min-height:96px;resize:vertical}
+.hint{font-weight:400;color:var(--mute);font-size:13.5px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:18px}
+.opt{position:relative;display:block;cursor:pointer}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt div{border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--bg);height:100%}
+.opt b{display:block}.opt small{color:var(--mute)}
+.opt input:checked+div{border-color:var(--pine);box-shadow:inset 0 0 0 1.5px var(--pine);background:light-dark(#eef4f0,#18291f)}
+.opt input:focus-visible+div{outline:3px solid var(--red);outline-offset:2px}
+.opt input:disabled+div{opacity:.45;cursor:not-allowed}
+.boxpick{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px;margin-top:12px}
+.boxpick .opt div{padding:10px 0;text-align:center;font-weight:700}
+@media(max-width:520px){.boxpick{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 8px;margin-top:16px;scrollbar-width:thin}
+.chips button{flex:none;min-height:42px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:600 14.5px Inter;cursor:pointer}
+.chips button[aria-selected=true]{background:var(--night);border-color:var(--night);color:#fff}
+.items{display:grid;gap:10px;margin-top:10px;max-height:560px;overflow-y:auto;padding-right:4px}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:14px;align-items:center;padding:8px;border-radius:14px;border:1px solid var(--line);background:var(--bg)}
+.item .ph{width:64px;height:64px;border-radius:10px}.item .ph.noimg::after{font-size:26px}
+.item h3{font-size:16px;font-family:Inter;font-weight:700}.item p{margin:2px 0 0;color:var(--mute);font-size:13.5px;line-height:1.35}
+.qty{display:flex;align-items:center;gap:6px}
+.qty button{width:40px;height:40px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+.qty output{min-width:24px;text-align:center;font-weight:700}
+@media(max-width:520px){.item{grid-template-columns:72px minmax(0,1fr)}.item .qty{grid-column:2;justify-content:space-between}}
+.msg{border-radius:12px;padding:12px 14px;font-size:15px;margin-top:10px}
+.msg.err{background:light-dark(#fdeceb,#3a1715);color:light-dark(#9b1c16,#ffb4ae)}
+.msg.info{background:light-dark(#eef4f0,#16281f);color:light-dark(#1e3a2f,#bfe3cd)}
+.consent{display:flex;gap:12px;align-items:flex-start;margin-top:18px;font-size:15px}.consent input{width:24px;min-height:24px;height:24px;flex:none}
+aside{position:sticky;top:96px}
+.sum{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.sum header{position:static;background:var(--night);color:#fff;padding:18px 20px;box-shadow:none}.sum header h2{font-size:22px}
+.sum .in{padding:18px 20px}
+.sum dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;margin:0;font-size:15px}.sum dt{color:var(--mute)}.sum dd{margin:0;font-weight:600;text-align:right}
+.lines{list-style:none;padding:0;margin:14px 0 0;border-top:1px solid var(--line)}
+.lines li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.lines li span:last-child{white-space:nowrap;font-weight:600}
+.total{display:flex;justify-content:space-between;align-items:baseline;margin-top:14px;font-weight:700}.total .price{font-size:24px}
+.sum .btn{width:100%;margin-top:16px}
+.done{display:none}.done.show{display:block}
+.done pre{white-space:pre-wrap;background:var(--soft);border-radius:12px;padding:14px;font:14px/1.5 Inter;margin:14px 0}
+.thumb{position:relative;padding:0;border:0;background:none;cursor:zoom-in;border-radius:12px;width:72px;height:72px}
+.thumb .ph{width:72px;height:72px;border-radius:12px;transition:transform .25s,box-shadow .25s}
+.thumb:hover .ph,.thumb:focus-visible .ph{transform:scale(1.08);box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.thumb::after{content:"";position:absolute;right:4px;bottom:4px;width:22px;height:22px;border-radius:50%;background:rgba(14,21,18,.75) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.5'%3E%3Ccircle cx='11' cy='11' r='6'/%3E%3Cpath d='M16 16l4 4M11 8v6M8 11h6'/%3E%3C/svg%3E") center/14px no-repeat;opacity:.9}
+.peek{position:fixed;z-index:60;width:300px;pointer-events:none;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.3);opacity:0;transform:scale(.92) translateY(6px);transform-origin:left center;transition:opacity .18s,transform .18s}
+.peek.show{opacity:1;transform:none}
+.peek .ph{border-radius:0;aspect-ratio:4/3}.peek div{padding:12px 14px}.peek b{display:block;font-size:15px}
+@media(hover:none){.peek{display:none}}
+dialog.zoom{border:0;padding:0;border-radius:22px;width:min(720px,94vw);background:var(--card);color:var(--ink);overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+dialog.zoom::backdrop{background:rgba(8,14,11,.6);backdrop-filter:blur(6px)}
+dialog.zoom[open]{animation:pop .22s ease-out}
+@keyframes pop{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+.zoom .ph{border-radius:0;aspect-ratio:16/10;max-height:62vh;width:100%}.zoom .ph.noimg::after{font-size:90px}
+.zoom .zb{padding:18px 22px 22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 18px;align-items:center}
+.zoom h3{font-size:24px}.zoom p{margin:0;color:var(--mute);grid-column:1/-1}
+.zoom .x{position:absolute;z-index:2;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(14,21,18,.7);color:#fff;font-size:22px;cursor:pointer}
+@media(prefers-reduced-motion:reduce){.thumb .ph,.peek{transition:none}dialog.zoom[open]{animation:none}}
+.hp{position:absolute;left:-9999px}
+@media(max-width:700px){.draft{bottom:84px!important}}
+</style>
+</head>
+<body>
+<div style="position:fixed;left:8px;bottom:8px;z-index:99;background:#fff;color:#7d1d19;font:700 12px Inter,sans-serif;padding:4px 10px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.25);pointer-events:none" class="draft">Tervezet</div>
+<header class="top-h" id="hdr">
+ <nav class="nav" aria-label="Fő navigáció">
+  <button class="burger" id="burger" aria-label="Menü" aria-expanded="false">☰</button>
+  <ul id="menuList"><li><a href="index.html#etlap">Étlap</a></li><li><a href="index.html#talak">Tálak</a></li><li><a href="index.html#rendezvenyek">Rendezvények</a></li><li><a href="index.html#termek">Termeink</a></li><li><a href="index.html#kapcsolat">Kapcsolat</a></li></ul>
+  <a class="logo" href="index.html"><b>HBH Bajor</b><small>Étterem és Söröző · Szeged · 1987</small></a>
+  <div class="right"><a class="tel" href="tel:+3662420934">06/62-420-934</a><a class="btn line pill" style="color:#fff" href="index.html"><span class="long">Vissza a főoldalra</span><span class="short">Főoldal</span></a></div>
+ </nav>
+</header>
+
+<main>
+<section class="top"><div class="wrap">
+ <h1>Foglalás és rendelés</h1>
+ <p>Foglalj asztalt, rendeld meg előre az ételeket, vagy kérj ajánlatot rendezvényre. Visszaigazolást telefonon vagy e-mailben küldünk.</p>
+ <div class="modes" role="tablist"><button role="tab" data-mode="asztal" id="m-asztal">Asztalfoglalás</button><button role="tab" data-mode="rendezveny" id="m-rendezveny">Rendezvény, csoport</button></div>
+</div></section>
+
+<form class="layout" id="form" novalidate>
+ <div>
+  <section class="step" id="asztal"><h2><span>1</span>Mikor és hányan?</h2>
+   <div class="fields">
+    <label class="f">Dátum<input type="date" id="date" required></label>
+    <label class="f">Érkezés<select id="time" required></select></label>
+    <label class="f">Létszám<input type="number" id="pax" min="1" max="199" value="2" inputmode="numeric" required><span class="hint">Max. 199 fő</span></label>
+   </div>
+  </section>
+
+  <section class="step"><h2><span>2</span>Hová ülnétek?</h2><p id="placeHint"></p>
+   <div id="tablePlace" class="opts">
+    <label class="opt"><input type="radio" name="tp" value="Mindegy" checked><div><b>Mindegy</b><small>A legjobb szabad helyet adjuk</small></div></label>
+    <label class="opt"><input type="radio" name="tp" value="Söröző box"><div><b>Söröző box</b><small>5 fős boxok, sörözős hangulat</small></div></label>
+    <label class="opt"><input type="radio" name="tp" value="Étterem"><div><b>Étterem</b><small>Csendesebb éttermi rész</small></div></label>
+   </div>
+   <div id="eventPlace" hidden>
+    <div class="opts">
+     <label class="opt"><input type="checkbox" name="room" value="70"><div><b>Nagyterem</b><small>70 fő</small></div></label>
+     <label class="opt"><input type="checkbox" name="room" value="55"><div><b>Második terem</b><small>55 fő</small></div></label>
+     <label class="opt"><input type="checkbox" name="room" value="24"><div><b>Különterem</b><small>24 fő</small></div></label>
+    </div>
+    <p class="hint" style="margin-top:16px">Söröző boxok (5 fő/box) – jelöld, hányat kérsz:</p>
+    <div class="boxpick" id="boxpick"></div>
+    <div class="msg info" id="capMsg"></div>
+   </div>
+  </section>
+
+  <section class="step" id="elorendeles"><h2><span>3</span>Ételek előrendelése</h2>
+   <p id="foodHint">Nem kötelező, de így a vendégek érkezésére elkészül az étel.</p>
+   <div id="formatBox" hidden><div class="opts">
+    <label class="opt"><input type="radio" name="fmt" value="Tálas ajánlat"><div><b>Tálas ajánlat</b><small>Bajor és vegyes tálak az asztalra</small></div></label>
+    <label class="opt"><input type="radio" name="fmt" value="Svédasztal"><div><b>Svédasztal</b><small>Hideg-meleg büféválaszték</small></div></label>
+    <label class="opt"><input type="radio" name="fmt" value="Egyedi ajánlat"><div><b>Egyedi ajánlat</b><small>Saját elképzelés szerint</small></div></label>
+    <label class="opt" id="alacarteOpt"><input type="radio" name="fmt" value="Étlapról"><div><b>Étlapról választok</b><small>30 főig</small></div></label>
+   </div>
+   <div class="fields"><label class="f">Keretösszeg (Ft/fő)<input type="number" id="budget" min="0" step="500" inputmode="numeric" placeholder="pl. 8000"><span class="hint">Ha van elképzelésed, ehhez igazítjuk az ajánlatot</span></label></div></div>
+   <div id="picker"><div class="chips" id="chips"></div><input type="search" id="q" placeholder="Keresés az étlapon" aria-label="Keresés az étlapon"><div class="items" id="items"></div></div>
+  </section>
+
+  <section class="step"><h2><span>4</span>Elérhetőség</h2>
+   <div class="fields">
+    <label class="f">Név<input id="name" autocomplete="name" required></label>
+    <label class="f">Telefonszám<input id="phone" type="tel" autocomplete="tel" placeholder="+36 30 123 4567" required></label>
+    <label class="f">E-mail<input id="email" type="email" autocomplete="email" required></label>
+   </div>
+   <label class="f" style="margin-top:16px">Megjegyzés<textarea id="note" placeholder="Pl. születésnap, etetőszék, allergia, köretcsere"></textarea></label>
+   <input class="hp" id="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+   <label class="consent"><input type="checkbox" id="consent"><span>Elfogadom az <a href="#">adatkezelési tájékoztatót</a>, és hozzájárulok, hogy a foglalás miatt felvegyék velem a kapcsolatot.</span></label>
+  </section>
+ </div>
+
+ <aside>
+  <div class="sum">
+   <header><h2 id="sumTitle">Foglalásod</h2></header>
+   <div class="in">
+    <div id="summary">
+     <dl id="sumDl"></dl>
+     <ul class="lines" id="lines"></ul>
+     <div class="total"><span>Előrendelés összesen</span><span class="price" id="total">0 Ft</span></div>
+     <div id="msgs"></div>
+     <button class="btn red" type="submit" id="send">Foglalás elküldése</button>
+     <p class="hint" style="margin-top:10px">Fizetés helyben. Nagy társaságnál ajánlatot küldünk, a foglalás a visszaigazolással lesz végleges.</p>
+    </div>
+    <div class="done" id="done"><h3 id="doneTitle">Köszönjük!</h3><p id="doneText"></p><pre id="doneSum"></pre>
+     <button class="btn line" type="button" id="copy">Összesítő másolása</button> <button class="btn red" type="button" id="again">Új foglalás</button></div>
+   </div>
+  </div>
+ </aside>
+</form>
+</main>
+
+<div class="rauten" aria-hidden="true"></div>
+<footer><div class="copy" style="padding-bottom:28px">© HBH Bajor Étterem és Söröző · 6720 Szeged, Deák Ferenc u. 4. · <a href="tel:+3662420934">06/62-420-934</a> · <a href="index.html">Vissza a főoldalra</a></div></footer>
+
+<div class="peek" id="peek" aria-hidden="true"></div>
+<dialog class="zoom" id="zoom" aria-label="Étel képe"><button class="x" type="button" id="zx" aria-label="Bezárás">×</button><div id="zc"></div></dialog>
+<script>
+/* HBH Bajor – közös étlapadat (forrás: hbhetterem.hu webáruház, 2026. november) */
+(function(){
+const U='https://hbhetterem.hu/wp-content/uploads/';
+const P=(n,price,desc,img)=>({n,price,desc,img:img?U+img:''});
+const MENU=[
+ {id:'talak',t:'Tálak',items:[
+  P('Bajor tál 2 személyre',9980,'szűzpecsenye vadász raguval, fokhagymás flekken, tiszaparti csirkemell, sajttal-sonkával töltött karaj, vegyes körettel','2020/11/Bajor-tal-2-szemelyre.jpg'),
+  P('Sörbarátok kedvence tál 2 személyre',9980,'bajor borda, sokmagvas pulykamell, falusi töltött tekercs, steakborsos csirkemell, vegyes körettel','2020/11/Sorbaratok-kedvence-2-szemelyre.jpg'),
+  P('Ínyenc tál 1 személyre',5500,'falusi töltött tekercs, sokmagvas rántott pulykamell, roston sült bélszín vadász raguval, vegyes körettel','2020/11/Egyszemelyes-inyenctal.jpg'),
+  P('Hal tál 1 személyre',5300,'pontyfilé szegediesen, fogasfilé mandulás bundában, rántott lazacfilé, petrezselymes burgonyával, hollandi mártással','2020/11/Egyszemelyes-halastal.jpg'),
+  P('Dorozsmai pecsenye sült burgonyával',5100,'fokhagymás flekken, pékné csülök és bélszínszelet, sült kolbásszal és sült szalonnával','2020/11/Dorozsmai-pecsenye.jpg'),
+  P('Szárnyas tál 1 személyre',4850,'grillezett csirkemell, szatymazi töltött csirkemell, sokmagvas rántott pulykamell, gyümölccsel, röszti burgonyával, hollandi mártással','2024/03/95524898-22da-42a0-9ce1-c5e21ad980c9.jpeg')]},
+ {id:'levesek',t:'Levesek',items:[
+  P('Szegedi gulyásleves',2590,'','2020/11/Szegedi-gulyasleves.jpg'),
+  P('Jókai bableves',2590,'',''),
+  P('Húsleves gazdagon',1980,'főtt marhahús, zöldség, tészta','2020/11/Husleves-gazdagon.jpg'),
+  P('Tárkonyos borjúraguleves tejföllel',1980,'','2020/11/Tarkonyos-borjuragu-leves.jpg'),
+  P('Cheddaros sajtkrémleves csészében bacon chipsszel',1100,'','2020/11/Francia-hagymaleves.jpg'),
+  P('Húsleves csészében csigatésztával',1090,'','2020/11/Husleves-cseszeben-csigasztesztaval.jpg')]},
+ {id:'eloetelek',t:'Előételek, sörkorcsolyák',items:[
+  P('Hideg libamáj szeletek zsírjában',7500,'',''),
+  P('Tatár beefsteak (20 dkg)',7200,'friss zöldséggel, pirítóssal','2020/11/Tatarbeafsteak.jpg'),
+  P('Velőrózsák rántva',2650,'','2020/11/Velorozsak-rantva.jpg'),
+  P('Haltepertő rántott hagymával (köret nélkül)',2650,'','2020/11/Halteperto-rantott-hagymaval.jpg'),
+  P('Libatepertő lilahagymával',2500,'','2020/11/Libateperto-lilahagymaval.jpg'),
+  P('Tatáros kanapé zöldségekkel (1 db)',1050,'','2020/11/Tataros-kanape.jpg'),
+  P('Velős pirítós zöldségekkel (1 db)',990,'','2020/11/Velos-piritos.jpg')]},
+ {id:'sertes',t:'Sertés',items:[
+  P('Mustáros szűzérmék sült burgonyával',5300,'','2024/03/3c564718-287d-464a-95dc-708bebaefdde.png'),
+  P('Grillezett szűzérmék baconben sütve',5300,'baconos sült bab, röszti burgonya','2020/11/Grillezett-szuzermek-baconben-sutve.jpg'),
+  P('Sokmagvas szűzérmék',5300,'majonézes saláta, fűszeres burgonya','2020/11/Sokmagvas-szuzermek.jpg'),
+  P('Szűzérmék vadász módra',5300,'roston sült szűzérmék, gombával, barnamártással, csirkemájjal','2020/11/Szuzermek-vadasz-modra.jpg'),
+  P('„Nyíri” borda',4850,'rántott sertésborda, tükörtojás, rántott hagymakarika, tepsis burgonya','2020/11/Nyiri-borda.jpg'),
+  P('Csőben sült csülök tepsis burgonyával',4850,'','2024/03/ChatGPT-Image-2025.-aug.-25.-10_33_28.png'),
+  P('Tiroli gröstl',4850,'sült csülökfalatok tepsis burgonyával, fokhagymával összesütve, tükörtojással','2024/03/06d7251b-89d8-45c2-babe-6f837995c0b8-e1710000818410.jpeg'),
+  P('Falusi töltött tekercs',4850,'sonkás, szalonnás, kolbászos, uborkás, sajtos töltelék, vegyes körettel','2020/11/Falusi-toltott-tekercs.jpg'),
+  P('Tisza-parti „töltött hús” rántva',4850,'füstölt sajttal, lilahagymával töltött karaj, fűszeres burgonyával','2020/11/Tiszaparti-toltott-karaj.jpg'),
+  P('Sajttal-sonkával töltött szelet',4850,'vegyes körettel','2020/11/Sajttal-sonkaval-toltott-szelet.jpg'),
+  P('Velővel töltött sertésszelet',4850,'vegyes körettel','2020/11/Velovel-toltott-sertesszelet.jpg'),
+  P('Cigánypecsenye',4850,'sült burgonyával','2020/11/Ciganypecsenye.jpg'),
+  P('Bajor borda',4750,'roston sült karaj, sonkás, gombás, kapros, csemegeuborkás tejszínes raguval, vegyes körettel','2020/11/Bajor-borda.jpg'),
+  P('Pékné csülök',4750,'sült csülök, pékné hagymával, sült burgonyával','2020/11/Pekne-csulok.jpg'),
+  P('Rántott borda',4750,'sült burgonya körettel','2020/11/Rantott-borda.jpg')]},
+ {id:'szarnyas',t:'Szárnyas',items:[
+  P('Fokhagymás libamájszeletek roston sütve',9200,'burgonyapürével, sült almával','2020/11/Fokhagymas-libamajszeletek-roston-sutve.jpg'),
+  P('Tiszaparti töltött csirkemell',4850,'füstölt sajttal, lilahagymával töltve, fűszeres steakburgonyával','2020/11/Tiszaparti-toltott-csirkemell.jpg'),
+  P('Szatymazi töltött csirkemell rántva',4850,'őszibarackkal, sajttal töltve, röszti burgonyával, gyümölcssalátával','2020/11/Szatymazi-toltott-csirkemell.jpg'),
+  P('Töltött kijevi jércemell rántva',4850,'fűszervajjal, sajttal töltve, vegyes körettel','2020/11/Kijevi-jercemell.jpg'),
+  P('Camembert-rel töltött pulykamell',4850,'áfonyával, vegyes körettel','2020/11/Camembert-sajttal-toltott-pulykamell.jpg'),
+  P('Magvas bundában sült csirkemellcsíkok',4850,'majonézes saláta, fűszeres burgonya','2020/11/Magvas-bundaban-sult-csirkemell-csikok.jpg'),
+  P('Mézes-chilis csirkemellcsíkok',4750,'mézes-chilis mártásban, szezámmaggal, ananásszal, párolt rizzsel','2024/03/9cc0808c-61b8-416c-9425-18a430857422.jpeg'),
+  P('Cukkinis, gombás csirkemellcsíkok',4750,'grillezett csirkemellcsíkok, hollandi mártás, párolt rizs','2024/03/fb5261f1-da63-43b0-b614-6d5f36d18012-e1710000743169.jpeg'),
+  P('Roston csirkemell baconbe göngyölt sajttal',4750,'vegyes körettel','2020/11/Csirkemell-roston-baconbe-gongyolt-sajttal.jpg')]},
+ {id:'marha',t:'Marha',items:[
+  P('Rossini bélszínsteak',9200,'roston sült libamájszelettel, barnamártással, sült gombafejekkel, fűszeres steakburgonyával','2020/11/Rossini-belszin-steak.jpg'),
+  P('Bélszínsteak cheddarban sütve',8450,'burgonyakrokett, sült paprika','2024/03/8c8d304d-d469-44d6-bcaa-9bf79dc7bf99.jpeg'),
+  P('Bélszínszeletek vadász módra',8450,'roston sült steak gombával, barnamártással, csirkemájjal, röszti burgonyával','2020/11/Belszin-szeletek-vadasz-modra.jpg'),
+  P('Mustáros bélszínlángos',8450,'sült burgonyával','2020/11/Mustaros-belszinlangos.jpg'),
+  P('Vörösboros marhapörkölt',4850,'galuskával','2020/11/Vorosboros-marhaporkolt.jpg'),
+  P('Csülkös pacalpörkölt',4690,'','2020/11/Csulkos-pacalporkolt.jpg')]},
+ {id:'hal',t:'Halételek',items:[
+  P('Grillezett lazacsteak',5300,'baconos zöldbab, hollandi mártás','2020/11/535778252_2322363111512949_188946648861798881_n.jpg'),
+  P('Pontyfilé „szegediesen”',4850,'paprikás lisztben sütve, rántott hagymával, sült burgonyával','2020/11/Pontyfile-szegediesen.jpg'),
+  P('Fogasfilé mandulás bundában',5100,'vegyes körettel','2020/11/Fogasfile-mandulas-bundaban.jpg'),
+  P('Pestós fogasfilé',5100,'roston sült fogas pestómártással, párolt rizzsel','2020/11/Pestos-fogasfile.jpg'),
+  P('Grillezett fogasfilé udvarmester módra',5100,'roston fogas fűszervajjal, petrezselymes burgonyával','2020/11/Fogasfile-udvarmester-modra.jpg')]},
+ {id:'kimelo',t:'Kímélő ételek',items:[
+  P('Tiszaparti töltött gombafejek rántva',4690,'füstölt sajttal, lilahagymával töltve, burgonyapürével','2020/11/Tiszaparti-toltott-gombafejek.jpg'),
+  P('Csirkesaláta',4690,'grillezett csirkemell, friss saláta, joghurt, pirítós','2020/11/Csirke-salata.jpg'),
+  P('Rántott trappista sajt',4690,'vegyes körettel','2020/11/Trapista-sajt-rantva.jpg'),
+  P('Rántott camembert',4390,'sült almával, párolt rizzsel, áfonyalekvárral','2020/11/Camembert-sajt-rantva.jpg'),
+  P('Tejfölös galuska cheddarral besütve',4390,'','2020/11/Tejfolos-galuska-cheddarral-sutve.jpg')]},
+ {id:'koretek',t:'Köretek',items:[
+  P('Baconos zöldbab',1000,'','2020/11/536907175_1718823085436593_7135300702071470030_n.jpg'),
+  P('Röszti burgonya',800,'','2020/11/536934611_1680431499323340_950055269219165018_n.jpg'),
+  P('Tepsis BBQ burgonya',800,'','2020/11/AdobeStock_446959473-Nagy.jpeg'),
+  P('Fűszeres steakburgonya',800,'','2020/11/Fuszeres-steak-burgonya.jpg'),
+  P('Sült burgonya',800,'','2020/11/Sultburgonya.jpg'),
+  P('Petrezselymes burgonya',800,'','2020/11/Petrezselymes-burgonya.jpg'),
+  P('Burgonyapüré',800,'','2020/11/Burgonyapure.jpg'),
+  P('Párolt rizs',800,'','2020/11/Parolt-rizs.jpg'),
+  P('Párolt zöldségköret',800,'','2020/11/Parolt-zoldseg.jpg'),
+  P('Galuska',800,'','2020/11/Galuska.jpg')]},
+ {id:'salatak',t:'Saláták',items:[
+  P('Friss vegyes saláta',990,'','2020/11/Friss-vegyes-salata.jpg'),
+  P('Majonézes kevert saláta',990,'','2020/11/537926853_24884659311140236_6986614874718129521_n.jpg'),
+  P('Tejfölös uborkasaláta',990,'','2020/11/Tejfolos-uborkasalata.jpg'),
+  P('Paradicsomsaláta',990,'','2020/11/Paradicsom-salata.jpg'),
+  P('Káposztasaláta',950,'','2020/11/Kaposztasalata.jpg'),
+  P('Lilahagyma-saláta',950,'','2020/11/Lilahagyma-salata.jpg'),
+  P('Ecetes almapaprika',950,'','2020/11/Ecetes-almapaprika.jpg'),
+  P('Csemegeuborka',950,'','2020/11/Csemege-uborka.jpg'),
+  P('Házi kevert csalamádé',950,'','2020/11/Hazi-kevert-csalamade.jpg'),
+  P('Tartármártás',800,'','2020/11/Tartamartas.jpg')]},
+ {id:'desszertek',t:'Desszertek',items:[
+  P('Fekete-erdei somlói kehely',1350,'','2020/11/Fekete-erdei-somloi-kehely.jpg'),
+  P('Gesztenyepüré kehelyben',1350,'','2020/11/Gesztenyepure.jpg'),
+  P('Csokis brownie vaníliaöntettel',1350,'','2024/03/9adb7f5c-c718-4eb2-af79-4bb026d13ea2.jpeg'),
+  P('Gundel palacsinta (1 db)',990,'','2020/11/Gundel-palacsinta.jpg'),
+  P('Túrós palacsinta rumos meggymártással (1 db)',990,'','2020/11/Turos-palacsinta-rumos-meggymartassal.jpg'),
+  P('Gyümölcssaláta tejszínhabbal',990,'','2020/11/Gyumolcssalata-tejszinhabbal.jpg')]}
+];
+
+const HOURS=[['Hétfő',690,1380],['Kedd',690,1380],['Szerda',690,1380],['Csütörtök',690,1380],['Péntek',690,1440],['Szombat',690,1440],['Vasárnap',690,960]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ft=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.')+'\u00a0Ft';
+const hm=m=>String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');
+const ph=(it,cap)=>`<figure class="ph${it.img?'':' noimg'}" data-i="${esc(it.n[0])}">${it.img?`<img src="${esc(it.img)}" alt="${esc(it.n)}" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()">`:''}${cap?`<figcaption>${esc(cap)}</figcaption>`:''}</figure>`;
+function budapestNow(){const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Budapest',weekday:'short',hour:'2-digit',minute:'2-digit',year:'numeric',month:'numeric',day:'numeric',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+ return {di:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].indexOf(p.weekday),min:(+p.hour)*60+(+p.minute),y:+p.year,m:+p.month,d:+p.day}}
+const isClosedDay=(m,d)=>m===12&&d>=24&&d<=26;
+const ALL=MENU.flatMap(c=>c.items.map((i,k)=>Object.assign(i,{id:c.id+'-'+k,cat:c.id})));
+window.HBH={MENU,ALL,HOURS,esc,ft,hm,ph,budapestNow,isClosedDay,PHONE:'06/62-420-934',TEL:'+3662420934'};
+})();
+
+</script>
+<script>
+{
+/* BEKÖTÉS: ide kerül a foglalási program címe (POST, JSON). Üresen hagyva bemutató módban fut. */
+const CONFIG={endpoint:'',leadMinutes:60,bigGroup:20,setMenuOver:30,daysAheadBig:3,weekdayLast:21*60,lastBeforeClose:90,maxPax:199};
+const {MENU,ALL,HOURS,esc,ft,hm,ph,budapestNow,isClosedDay,PHONE}=HBH;
+const $=id=>document.getElementById(id);
+let mode='asztal',cat=MENU[0].id,boxes=0,cart={};
+try{cart=JSON.parse(localStorage.getItem('hbh-cart')||'{}')}catch(e){}
+const saveCart=()=>{try{localStorage.setItem('hbh-cart',JSON.stringify(cart))}catch(e){}};
+const now=budapestNow(),pad=n=>String(n).padStart(2,'0'),today=`${now.y}-${pad(now.m)}-${pad(now.d)}`;
+$('date').min=today;$('date').value=today;
+const dayInfo=v=>{const [y,m,d]=v.split('-').map(Number);const dt=new Date(y,m-1,d);return {di:(dt.getDay()+6)%7,m,d,diff:Math.round((dt-new Date(now.y,now.m-1,now.d))/864e5)}};
+
+function slots(){
+ const v=$('date').value,sel=$('time'),prev=sel.value;if(!v){sel.innerHTML='';return}
+ const di=dayInfo(v),h=HOURS[di.di];let last=h[2]-CONFIG.lastBeforeClose;if(di.di<5)last=Math.min(last,CONFIG.weekdayLast);
+ const out=[];for(let t=h[1];t<=last;t+=30){if(di.diff===0&&t<now.min+CONFIG.leadMinutes)continue;out.push(hm(t))}
+ sel.innerHTML=out.length?out.map(t=>`<option${t===prev?' selected':''}>${t}</option>`).join(''):'<option value="">Erre a napra már nincs szabad időpont</option>';
+}
+$('boxpick').innerHTML=Array.from({length:10},(_,i)=>`<label class="opt"><input type="radio" name="bx" value="${i+1}"><div>${i+1}</div></label>`).join('');
+$('boxpick').addEventListener('click',e=>{const r=e.target.closest('input');if(!r)return;const n=+r.value;boxes=boxes===n?0:n;if(!boxes)r.checked=false;update()});
+
+$('chips').innerHTML=MENU.map(c=>`<button type="button" role="tab" data-c="${c.id}">${esc(c.t)}</button>`).join('');
+$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;$('q').value='';items()});
+$('q').addEventListener('input',items);
+function items(){
+ const q=$('q').value.trim().toLowerCase();
+ $('chips').querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',!q&&b.dataset.c===cat));
+ const list=q?ALL.filter(i=>(i.n+' '+i.desc).toLowerCase().includes(q)):MENU.find(c=>c.id===cat).items;
+ $('items').innerHTML=list.map(i=>`<div class="item"><button type="button" class="thumb" data-zoom="${i.id}" aria-label="Kép nagyítása: ${esc(i.n)}">${ph(i)}</button><div><h3>${esc(i.n)}</h3><p>${i.desc?esc(i.desc)+' · ':''}<b class="price" style="font-size:15px">${ft(i.price)}</b></p></div><div class="qty"><button type="button" data-d="-1" data-id="${i.id}" aria-label="Kevesebb: ${esc(i.n)}">−</button><output>${cart[i.id]||0}</output><button type="button" data-d="1" data-id="${i.id}" aria-label="Több: ${esc(i.n)}">+</button></div></div>`).join('')||'<p class="hint">Nincs találat.</p>';
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(!b)return;const id=b.dataset.id,n=Math.max(0,(cart[id]||0)+ +b.dataset.d);if(n)cart[id]=n;else delete cart[id];saveCart();b.parentNode.querySelector('output').textContent=n;update()});
+
+function state(){
+ const pax=+$('pax').value||0,rooms=[...document.querySelectorAll('[name=room]:checked')].map(x=>+x.value);
+ const fmt=(document.querySelector('[name=fmt]:checked')||{}).value||'';
+ const lines=Object.entries(cart).map(([id,q])=>{const i=ALL.find(x=>x.id===id);return i&&{i,q}}).filter(Boolean);
+ return {pax,rooms,cap:rooms.reduce((a,b)=>a+b,0)+boxes*5,fmt,lines,total:lines.reduce((a,l)=>a+l.i.price*l.q,0),
+  date:$('date').value,time:$('time').value,place:mode==='asztal'?document.querySelector('[name=tp]:checked').value:''};
+}
+function check(s){
+ const err=[],info=[],di=s.date?dayInfo(s.date):null;
+ if(!di)err.push('Válassz dátumot.');
+ else{if(di.diff<0)err.push('Múltbeli dátumra nem lehet foglalni.');
+  if(isClosedDay(di.m,di.d))err.push('December 24–26. között zárva tartunk.');
+  if(s.pax>=CONFIG.bigGroup&&di.diff<CONFIG.daysAheadBig)err.push(`${CONFIG.bigGroup} fő felett legalább ${CONFIG.daysAheadBig} nappal előre kell foglalni.`);
+  if(di.di<5)info.push('Hétköznap 21:00-ig fogadunk asztalfoglalást.')}
+ if(!s.time)err.push('Válassz érkezési időpontot.');
+ if(s.pax<1)err.push('Add meg a létszámot.');
+ if(s.pax>CONFIG.maxPax)err.push(`${CONFIG.maxPax} fő felett hívj minket: ${PHONE}.`);
+ if(s.pax>CONFIG.setMenuOver){if(!s.fmt||s.fmt==='Étlapról')err.push('30 fő felett tálas ajánlatot, svédasztalt vagy egyedi ajánlatot választhatsz.')}
+ else if(s.pax>=CONFIG.bigGroup&&!s.lines.length&&!s.fmt)err.push('20 fő felett az ételek előrendelése kötelező – válassz ételeket vagy ajánlattípust.');
+ if(mode==='rendezveny'){if(!s.cap)err.push('Jelöld be, melyik termet vagy hány boxot kéritek.');else if(s.cap<s.pax)err.push(`A kiválasztott helyek ${s.cap} főt fogadnak – ez kevesebb, mint a létszám.`)}
+ return {err,info};
+}
+function update(){
+ const s=state(),big=s.pax>CONFIG.setMenuOver;
+ const showFmt=mode==='rendezveny'||s.pax>=CONFIG.bigGroup;
+ $('formatBox').hidden=!showFmt;
+ $('alacarteOpt').querySelector('input').disabled=big;if(big&&s.fmt==='Étlapról')document.querySelector('[name=fmt][value="Étlapról"]').checked=false;
+ $('picker').hidden=big||(showFmt&&s.fmt&&s.fmt!=='Étlapról');
+ $('foodHint').textContent=big?'30 fő felett ajánlatot állítunk össze – válaszd ki a formát, és ha van, add meg a keretet.':s.pax>=CONFIG.bigGroup?'20 fő felett kötelező előre rendelni: válassz az étlapról, vagy kérj ajánlatot.':'Nem kötelező, de így érkezésetekre elkészül az étel.';
+ $('placeHint').textContent=mode==='asztal'?'Kívánságodat a szabad helyek szerint teljesítjük.':'Termek és boxok szabadon kombinálhatók, a két nagy terem egybenyitható.';
+ $('capMsg').textContent=`Kiválasztott férőhely: ${s.cap} fő · létszám: ${s.pax} fő`;
+ $('sumTitle').textContent=mode==='asztal'?'Foglalásod':'Ajánlatkérésed';
+ const room=s.rooms.map(r=>({70:'Nagyterem',55:'Második terem',24:'Különterem'}[r]));if(boxes)room.push(boxes+' box');
+ const rows=[['Dátum',s.date?s.date.replaceAll('-','.')+'.':'–'],['Érkezés',s.time||'–'],['Létszám',s.pax+' fő'],['Hely',mode==='asztal'?s.place:(room.join(', ')||'–')]];
+ if(s.fmt&&s.fmt!=='Étlapról')rows.push(['Ajánlat',s.fmt+($('budget').value?`, ${ft(+$('budget').value)}/fő`:'')]);
+ $('sumDl').innerHTML=rows.map(([a,b])=>`<dt>${a}</dt><dd>${esc(b)}</dd>`).join('');
+ const usesCart=!$('picker').hidden;
+ $('lines').innerHTML=usesCart&&s.lines.length?s.lines.map(l=>`<li><span>${l.q}× ${esc(l.i.n)}</span><span>${ft(l.i.price*l.q)}</span></li>`).join(''):`<li><span class="hint">${usesCart?'Még nem választottál ételt.':'Az árat az ajánlatban küldjük.'}</span><span></span></li>`;
+ $('total').textContent=ft(usesCart?s.total:0);
+ const c=check(s);
+ $('msgs').innerHTML=c.err.map(m=>`<div class="msg err">${esc(m)}</div>`).join('')+c.info.map(m=>`<div class="msg info">${esc(m)}</div>`).join('');
+ $('send').textContent=mode==='asztal'?'Foglalás elküldése':'Ajánlatkérés elküldése';
+ return {s,c,usesCart};
+}
+function setMode(m){mode=m;$('m-asztal').setAttribute('aria-selected',m==='asztal');$('m-rendezveny').setAttribute('aria-selected',m==='rendezveny');
+ $('tablePlace').hidden=m!=='asztal';$('eventPlace').hidden=m!=='rendezveny';
+ if(m==='rendezveny'&&+$('pax').value<10)$('pax').value=20;update()}
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{setMode(b.dataset.mode);try{history.replaceState(null,'','#'+b.dataset.mode)}catch(e){}});
+$('form').addEventListener('input',e=>{if(e.target.id==='date')slots();update()});
+$('form').addEventListener('change',update);
+
+$('form').addEventListener('submit',async e=>{
+ e.preventDefault();const {s,c,usesCart}=update();const err=[...c.err];
+ if(!$('name').value.trim())err.push('Add meg a neved.');
+ if(!/^[+0-9 ()\/-]{8,}$/.test($('phone').value.trim()))err.push('Adj meg érvényes telefonszámot.');
+ if(!/^\S+@\S+\.\S+$/.test($('email').value.trim()))err.push('Adj meg érvényes e-mail címet.');
+ if(!$('consent').checked)err.push('Az adatkezelési hozzájárulás kötelező.');
+ if(err.length){$('msgs').innerHTML=err.map(m=>`<div class="msg err">${esc(m)}</div>`).join('');$('msgs').scrollIntoView({block:'center'});return}
+ if($('website').value)return;
+ const payload={type:mode,date:s.date,time:s.time,guests:s.pax,place:mode==='asztal'?s.place:{rooms:s.rooms,boxes},format:s.fmt||null,budgetPerHead:+$('budget').value||null,
+  items:usesCart?s.lines.map(l=>({name:l.i.n,qty:l.q,price:l.i.price})):[],total:usesCart?s.total:0,name:$('name').value.trim(),phone:$('phone').value.trim(),email:$('email').value.trim(),note:$('note').value.trim()};
+ const txt=[`${mode==='asztal'?'Asztalfoglalás':'Rendezvény-ajánlatkérés'} – HBH Bajor`,`${payload.date.replaceAll('-','.')}. ${payload.time}, ${payload.guests} fő`,
+  'Hely: '+(mode==='asztal'?s.place:[...s.rooms.map(r=>({70:'Nagyterem',55:'Második terem',24:'Különterem'}[r])),boxes?boxes+' box':''].filter(Boolean).join(', ')),
+  s.fmt&&s.fmt!=='Étlapról'?`Ajánlat: ${s.fmt}${payload.budgetPerHead?', keret '+ft(payload.budgetPerHead)+'/fő':''}`:'',...payload.items.map(i=>`${i.qty}× ${i.name} – ${ft(i.price*i.qty)}`),payload.items.length?`Összesen: ${ft(payload.total)}`:'',
+  `${payload.name} · ${payload.phone} · ${payload.email}`,payload.note?'Megjegyzés: '+payload.note:''].filter(Boolean).join('\n');
+ const btn=$('send');btn.disabled=true;btn.textContent='Küldés…';
+ let ok=false,demo=!CONFIG.endpoint;
+ if(!demo){try{const r=await fetch(CONFIG.endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});ok=r.ok}catch(x){ok=false}}
+ btn.disabled=false;
+ if(!demo&&!ok){$('msgs').innerHTML=`<div class="msg err">A küldés nem sikerült. Próbáld újra, vagy hívj minket: ${PHONE}.</div>`;update();return}
+ $('summary').style.display='none';$('done').classList.add('show');
+ $('doneTitle').textContent=demo?'Bemutató mód':'Köszönjük, megkaptuk!';
+ $('doneText').textContent=demo?'A foglalási program még nincs bekötve, ezért a kérés NEM lett elküldve. Így néz ki az összesítő:':'Hamarosan visszaigazoljuk telefonon vagy e-mailben. A foglalás a visszaigazolással lesz végleges.';
+ $('doneSum').textContent=txt;
+ if(!demo){cart={};saveCart()}
+});
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('doneSum').textContent);$('copy').textContent='Másolva ✓'}catch(e){$('copy').textContent='Jelöld ki és másold'}};
+$('again').onclick=()=>{$('done').classList.remove('show');$('summary').style.display='';items();update()};
+
+
+// képnagyítás: fölé víve előnézet, kattintásra/koppintásra nagy kép
+const peek=$('peek'),zoom=$('zoom'),byId=id=>ALL.find(x=>x.id===id);
+document.addEventListener('pointerover',e=>{const t=e.target.closest('.thumb');if(!t||e.pointerType!=='mouse')return;const i=byId(t.dataset.zoom);if(!i)return;
+ peek.innerHTML=ph(i)+`<div><b>${esc(i.n)}</b><span class="price" style="font-size:16px">${ft(i.price)}</span></div>`;
+ const r=t.getBoundingClientRect(),w=300,h=peek.offsetHeight||280;let x=r.right+14,y=r.top+r.height/2-h/2;
+ if(x+w>innerWidth-10){x=r.left-w-14;peek.style.transformOrigin='right center'}else peek.style.transformOrigin='left center';
+ peek.style.left=Math.max(10,x)+'px';peek.style.top=Math.min(Math.max(10,y),innerHeight-h-10)+'px';requestAnimationFrame(()=>peek.classList.add('show'))});
+document.addEventListener('pointerout',e=>{if(e.target.closest('.thumb'))peek.classList.remove('show')});
+addEventListener('scroll',()=>peek.classList.remove('show'),{passive:true});
+function openZoom(id){const i=byId(id);if(!i)return;peek.classList.remove('show');
+ $('zc').innerHTML=ph(i)+`<div class="zb"><h3>${esc(i.n)}</h3><span class="price" style="font-size:24px">${ft(i.price)}</span>${i.desc?`<p>${esc(i.desc)}</p>`:''}<div class="qty"><button type="button" data-d="-1" data-id="${i.id}" aria-label="Kevesebb">−</button><output>${cart[i.id]||0}</output><button type="button" data-d="1" data-id="${i.id}" aria-label="Több">+</button></div><button type="button" class="btn red" id="zok">Kész</button></div>`;
+ try{zoom.showModal()}catch(x){zoom.setAttribute('open','')}}
+document.addEventListener('click',e=>{const t=e.target.closest('.thumb');if(t)openZoom(t.dataset.zoom);
+ if(e.target.id==='zok'||e.target.id==='zx'||e.target===zoom){zoom.close();items()}});
+zoom.addEventListener('close',items);
+const bg=$('burger'),ml=$('menuList');bg.onclick=()=>bg.setAttribute('aria-expanded',ml.classList.toggle('open'));
+const h=location.hash.slice(1);
+slots();
+for(let k=1;k<7&&!$('time').value;k++){const d=new Date(now.y,now.m-1,now.d+k);if(isClosedDay(d.getMonth()+1,d.getDate()))continue;$('date').value=`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;slots()}
+items();setMode(h==='rendezveny'?'rendezveny':'asztal');
+if(h==='elorendeles')setTimeout(()=>$('elorendeles').scrollIntoView(),50);
+}
+</script>
+</body>
+</html>
