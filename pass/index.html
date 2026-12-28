@@ -214,6 +214,7 @@ html,body{overflow-x:clip}.card,.out,.warn,.info,.tk,.step,.dish summary .n,.rem
   </div>
   <h2>The back room</h2><p class="lead">Seven small tools for the questions that come up around a kitchen and a backyard.</p>
   <div class="mini-grid" id="miniGrid"></div>
+  <div class="card" id="andCard" hidden><h2>Get the Android app</h2><p style="margin-top:6px">The same tools as an app on your phone, with recipe import that reads recipe pages directly. This is a test build from outside the Play Store, so Android will ask you to allow the install.</p><p style="margin-top:14px"><a class="btn" href="https://github.com/milyenvala-design/gerzsi-start/releases/download/gerzsi-android/gerzsi.apk" rel="noopener"><i data-ic="play"></i>Download for Android</a></p></div>
   <div class="card" id="remCard" hidden><h2>Reminders</h2><div id="rems"></div><p class="fine" style="margin-top:8px">Reminders show here while the app is open. It cannot alert you when it is closed.</p></div>
   <div class="card"><h2>Need something for the kitchen?</h2><div id="homeShop"></div></div>
   </div>
@@ -910,6 +911,7 @@ function init(){
  $('#ovens').onchange=e=>{S.ovens=+e.target.value;persist();route()};$('#burners').onchange=e=>{S.burners=+e.target.value;persist();route()};$('#voice').onchange=e=>{S.voice=e.target.checked;persist()};
  $('#resetAll').onclick=()=>{S.dishes=[];S.rems=[];S.live=null;S.save={cur:null,step:0,all:false};persist();$('#setSheet').hidden=true;endService();route();toast('Plan cleared. Your saved recipes are kept.')};
  mountExtras();$$('.gzf').forEach(i=>{if(!i.getAttribute('src'))i.src=FACE.stern});if(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform()){const n=$('#impNote');if(n)n.textContent='Only the dish name, times, temperature and link are kept, on this device.'}
+ try{const nat=window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform();if(!nat&&/Android/i.test(navigator.userAgent)&&location.hostname.endsWith('github.io'))$('#andCard').hidden=false}catch(e){}
  route();if(S.live){if(S.live.serveAt<Date.now()-36e5)S.live=null;else{spoken=absEvents().filter(e=>e.at<=Date.now()).length-1;runService()}}}
 function applyTheme(){let t=S.theme||'auto';if(t=='auto'){let d=false;try{d=matchMedia('(prefers-color-scheme: dark)').matches}catch(e){}t=d?'dark':'light'}document.documentElement.dataset.theme=t;const m=document.querySelector('meta[name=theme-color]');if(m)m.content=t=='dark'?'#0c1b16':'#f6f1e4'}
 function drawSet(){$$('#units button').forEach(b=>b.classList.toggle('on',b.dataset.u==S.unit));$$('#themes button').forEach(b=>b.classList.toggle('on',b.dataset.th==(S.theme||'auto')));$('#ovens').value=S.ovens;$('#burners').value=S.burners;$('#voice').checked=S.voice}
