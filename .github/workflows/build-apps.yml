@@ -6,6 +6,8 @@ on:
 jobs:
   android:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -17,6 +19,13 @@ jobs:
       - run: cd android && chmod +x gradlew && ./gradlew assembleDebug
       - uses: actions/upload-artifact@v4
         with: {name: the-pass-android-debug-apk, path: android/app/build/outputs/apk/debug/*.apk}
+      - name: Publish the APK as a release download
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp android/app/build/outputs/apk/debug/app-debug.apk the-pass.apk
+          gh release delete the-pass-android --yes --cleanup-tag || true
+          gh release create the-pass-android the-pass.apk --target "$GITHUB_SHA" --prerelease --title "The Pass for Android (test build)" --notes "Test build of The Pass by Gerzsi. Download the-pass.apk on an Android phone and open it to install."
   ios:
     runs-on: macos-latest
     steps:
