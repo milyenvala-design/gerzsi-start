@@ -268,6 +268,12 @@ a,.btn3{color:color-mix(in srgb,var(--acc) 70%,var(--ink))}.btn,.btn2,.chip,.nav
 .tk{animation:print .5s var(--spring) backwards}.tix .tk:nth-child(2){animation-delay:.05s}.tix .tk:nth-child(3){animation-delay:.1s}.tix .tk:nth-child(4){animation-delay:.15s}.tix .tk:nth-child(5){animation-delay:.2s}.tix .tk:nth-child(n+6){animation-delay:.25s}
 .pop{animation:pop .5s var(--spring)}@keyframes pop{from{transform:scale(.9);opacity:.3}}
 @media (prefers-reduced-motion:reduce){.art{animation:none!important}}
+
+/* host jobs, keep-warm */
+.tk.host{border-top-color:#7a4be0;background:#f3eeff}.tk.host .verb{color:#5330a8}.tk.guest{border-top-color:#1677e0;background:#e8f2ff}.tk.guest .verb{color:#0c519f}.tk.hold{border-top-color:#f0a030;background:#fff6e3}.tk.hold .verb{color:#a05f00}
+.shd{background:repeating-linear-gradient(135deg,#f0a030 0 5px,#f7cf8a 5px 10px)}.sy{background:#7a4be0;border-radius:6px}
+.hjobs{margin-top:12px;display:grid;gap:8px}.hj{display:flex;gap:10px;align-items:center;background:color-mix(in srgb,var(--ink) 5%,transparent);border-radius:16px;padding:8px 12px}
+.warn .btn2{background:var(--surf)}
 </style></head><body>
 <div class="shell">
 <nav class="nav" aria-label="Sections">
@@ -321,14 +327,24 @@ a,.btn3{color:color-mix(in srgb,var(--acc) 70%,var(--ink))}.btn,.btn2,.chip,.nav
         <p style="margin-top:6px"><button class="btn3" type="button" id="impShowPaste">Paste the text instead</button></p><div id="impOut"></div></div></details></div>
   </div>
   <div class="card"><h2>On the menu</h2><p class="fine" style="margin:4px 0 12px">Tap a dish to change its times. Prep is hands-on work, cook is time on the heat, rest is off the heat before serving.</p><div id="dishes"></div></div>
+  <div class="card"><h2>You and the kitchen</h2><p class="fine" style="margin:4px 0 14px">A dinner is more than the food. Say who is cooking and what else you have to do, and those jobs go into the gaps when nothing needs your hands.</p><div id="hostBox"></div></div>
   <div id="warns"></div>
   <div class="card"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center"><h2>The calls</h2>
     <label style="display:flex;gap:10px;align-items:center;margin:0;font-size:15px;color:var(--ink)"><input type="checkbox" id="lineup" style="width:22px;min-height:22px;accent-color:var(--berry)"> One cook: line up the prep</label></div>
     <div class="rail"><div class="tix" id="tix"></div></div>
     <div class="tl"><div class="in" id="tl"></div></div>
-    <div class="legend"><span><b class="sp"></b>Prep</span><span><b class="sh"></b>Prepped, waiting</span><span><b class="sc"></b>On the heat</span><span><b class="sr"></b>Resting</span></div>
+    <div class="legend"><span><b class="sp"></b>Prep</span><span><b class="sh"></b>Prepped, waiting</span><span><b class="sc"></b>On the heat</span><span><b class="sr"></b>Resting</span><span><b class="shd"></b>Kept warm</span><span><b class="sy"></b>Your own jobs</span></div>
     <p style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="go" type="button"><i data-ic="play"></i>Start service</button><button class="btn2" id="copy" type="button"><i data-ic="copy"></i>Copy the plan</button></p>
   </div>
+  <div class="card"><h2>Keeping it warm</h2><p class="fine" style="margin:4px 0 10px">Food that is done early is a win, if it stays hot. Open a dish above and pick "Finish early and keep warm" to put it on the plan.</p>
+   <ul class="rules"><li><b>Hot food stays at 140°F (60°C) or above.</b> Check with a thermometer. Do not guess.</li>
+   <li><b>Oven:</b> cover with foil and hold at 170 to 200°F (75 to 95°C). It keeps food hot, it does not finish undercooked food.</li>
+   <li><b>Cooler, no ice:</b> wrap a roast or a foil pan in foil and towels and shut the lid. Good for an hour or more, and it frees the oven.</li>
+   <li><b>Slow cooker on warm:</b> mashed potatoes, gravy, soup, chili. Stir now and then.</li>
+   <li><b>Crisp food:</b> on a rack over a sheet pan in a low oven, uncovered. Foil makes it soggy.</li>
+   <li><b>Warm the plates:</b> a stack in the low oven for 10 minutes, or under hot tap water. A cold plate steals the heat in a minute.</li>
+   <li><b>Two hours is the limit</b> for food sitting out at room temperature. After that, back on the heat or into the fridge.</li></ul>
+   <div id="warmShop" style="margin-top:12px"></div></div>
   <div class="card"><h2>What tonight's menu might need</h2><div id="gearFire"></div></div>
   </div>
 </section>
@@ -746,6 +762,7 @@ let S={serve:'18:00',unit:'us',ovens:1,burners:4,voice:true,lineup:true,dishes:[
  brine:{meat:6,mode:'wet',mw:4,wa:3,pct:5,salt:'dc',st:'',tab:'make',ca:1,cu:'cup',cb:'ts',cw:4},save:{cur:null,step:0,all:false}};
 function mine(){return S.mine||[]}
 function load(d){if(d&&d.dishes){S=Object.assign(S,d);S.brine=Object.assign({meat:6,mode:'wet',mw:4,wa:3,pct:5,salt:'dc',st:'',tab:'make',ca:1,cu:'cup',cb:'ts',cw:4},d.brine||{});S.save=Object.assign({cur:null,step:0,all:false},d.save||{})}
+ hostFix();S.dishes.forEach(d=>{d.hold=Math.round(Math.min(120,q(d.hold,120)))});
  uid=1+Math.max(0,...S.dishes.map(x=>x.id),...S.rems.map(x=>x.id),...(S.left||[]).map(x=>x.id))}
 function persist(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 let toastT;function toast(t){try{navigator.vibrate?.(8)}catch(e){}const el=$('#toast');el.textContent=t;el.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>el.hidden=true,2600)}
@@ -776,8 +793,36 @@ function needs(d){const out=[];for(const [re,it] of NEED)if(re.test(d.name)&&out
  if(d.safe)out.push(['Instant-read thermometer','instant read meat thermometer']);return out.slice(0,3)}
 
 /* ---------- FIRE BOARD: schedule ---------- */
-function plan(){const P=S.dishes.map(d=>{const pull=-d.rest,fire=pull-d.cook;return{...d,pull,fire,pEnd:fire,pStart:fire-d.prep}});
+const HOSTDEF=()=>({on:true,arrive:30,jobs:[['tidy','Tidy up, empty the dishwasher',15],['table','Set the table',15],['drinks','Drinks, ice and music',5],['shower','Shower',15],['dress','Get dressed',15]].map(j=>({k:j[0],n:j[1],m:j[2],on:true}))});
+function hostFix(){const D=HOSTDEF(),h=S.host&&typeof S.host=='object'?S.host:{};S.host={on:h.on!==false,arrive:Math.min(240,q(h.arrive??30,240)),jobs:D.jobs.map(j=>{const o=(Array.isArray(h.jobs)?h.jobs:[]).find(x=>x&&x.k==j.k)||{};return{k:j.k,n:j.n,m:Math.round(Math.min(180,q(o.m??j.m,180))),on:o.on!==false}})};S.cooks=S.cooks==2?2:1;S.pace=S.pace>1?1.25:1;S.cushion=[0,10,15].includes(+S.cushion)?+S.cushion:0}
+function plan(){const pace=S.pace>1?1.25:1,cu=[10,15].includes(+S.cushion)?+S.cushion:0;
+ const P=S.dishes.map(d=>{const hold=d.cook>0?Math.round(Math.min(120,q(d.hold,120))):0,prep=Math.round(q(d.prep,2880)*pace),done=-(cu+hold),pull=done-d.rest,fire=pull-d.cook;return{...d,prep,hold,cu,done,pull,fire,pEnd:fire,pStart:fire-prep}});
  if(S.lineup){let cur=Infinity;[...P].sort((a,b)=>b.fire-a.fire).forEach(d=>{if(!d.prep)return;d.pEnd=Math.min(d.fire,cur);d.pStart=d.pEnd-d.prep;cur=d.pStart})}return P}
+function holdTip(d){const n=(d.name||'').toLowerCase();
+ if(/fries|fried|wings|crisp|tots|onion ring|schnitzel|cutlet|bacon|nugget|tender|pizza|roll|bread|biscuit/.test(n))return 'On a rack over a sheet pan in a '+fT(200)+' oven, uncovered. Foil traps steam and makes it soggy.';
+ if(/mash|rice|gravy|sauce|soup|chili|stew|bean|mac|polenta|grits|curry|chowder|poutine/.test(n))return 'Lid on, lowest burner, stir now and then. A slow cooker on warm does the same job.';
+ if(d.cook>=60&&/turkey|prime rib|roast|ham|brisket|shoulder|pulled|rib|loin|chicken|lamb|tourti/.test(n))return 'Wrap in foil, then towels, into a cooler with no ice. A big roast stays hot for an hour.';
+ if(d.where=='grill')return 'Foil pan on the cool side of the grill, lid down.';
+ if(d.where=='stove')return 'Lid on, lowest heat.';
+ return 'Cover with foil and hold in a '+fT(170)+' to '+fT(200)+' oven.'}
+function hostEvents(P){const H=S.host;if(!H||!H.on||!S.dishes.length)return[];const arr=-Math.min(240,q(H.arrive,240)),out=[],busy=[];
+ P.forEach(d=>{if(d.prep>0)busy.push([d.pStart,d.pEnd]);if(d.cook>0){busy.push([d.fire-3,d.fire+3]);busy.push([d.pull-3,d.pull+4])}});
+ const hit=(a,b)=>busy.filter(x=>x[0]<b&&x[1]>a);let cur=arr-5;
+ for(const j of H.jobs.filter(j=>j.on&&q(j.m,180)>=1).slice().reverse()){const m=Math.max(1,Math.round(q(j.m,180)));let end=cur,g=0;
+  while(g++<500){const h=hit(end-m,end);if(!h.length)break;end=Math.min(end-1,...h.map(x=>x[0]))}
+  out.push({t:end-m,k:'host',m,v:j.n,w:'You, not the food',det:m+' min, in a gap when nothing needs your hands',say:j.n+'. You have '+m+' minutes'});cur=end-m}
+ out.push({t:arr,k:'guest',v:'Guests arrive',w:'Apron off, say hello',det:arr<0?dur(-arr)+' before dinner':'Right at dinner time',say:'Guests are arriving'});return out}
+function crunch(P){const pts=new Set();P.forEach(d=>[d.pStart,d.fire,d.pull].forEach(t=>pts.add(t)));let best={n:0,a:[],t:0};
+ for(const t of pts){if(t>=0)continue;const a=[];P.forEach(d=>{const n=d.name||'Dish';if(d.prep>0&&d.pStart<=t&&d.pEnd>t)a.push({id:d.id,l:'prep '+n});
+   if(d.cook>0&&d.fire<=t&&d.pull>t&&(d.where=='stove'||d.where=='grill'))a.push({id:d.id,l:'watch '+n});
+   else if(d.cook>0&&d.fire>=t&&d.fire<t+5)a.push({id:d.id,l:'fire '+n});
+   if(d.cook>0&&(d.rest>0||d.hold>0)&&d.pull>=t&&d.pull<t+5&&!(d.fire<=t&&d.pull>t&&(d.where=='stove'||d.where=='grill')))a.push({id:d.id,l:'pull '+n})});
+  if(a.length>best.n||(a.length==best.n&&t>best.t&&a.length))best={n:a.length,a,t}}return best}
+const capNow=()=>S.cooks==2?6:3;
+function autoSpread(){let moved=0;for(let k=0;k<12;k++){const c=crunch(plan());if(c.n<=capNow())break;
+  const ids=[...new Set(c.a.map(x=>x.id))],cand=S.dishes.filter(d=>ids.includes(d.id)&&d.cook>0&&q(d.hold,120)<45&&!/salad|slaw|steak|fish|salmon|shrimp|egg|pasta|spaghetti/i.test(d.name||'')).sort((a,b)=>b.cook-a.cook);
+  if(!cand.length)break;cand[0].hold=Math.round(q(cand[0].hold,120))+15;moved++}
+ drawDishes();drawOut();const c=crunch(plan());toast(moved?(c.n<=capNow()?'Spread out. '+moved+' change'+(moved>1?'s':'')+', see Keep warm on the tickets':'Better, but still a lot at '+relClock(c.t)+'. A helper would fix it'):'Nothing here holds well. A helper is the fix')}
 function events(P){P=P||plan();const ev=[];
  for(const d of P){const n=d.name||'Dish',W=WHERE[d.where]||WHERE.none;
   if(d.prep>0)ev.push({t:d.pStart,k:'prep',v:'Start prep',w:n,det:d.prep+' min of hands-on work',say:'Start prepping the '+n});
@@ -785,8 +830,11 @@ function events(P){P=P||plan();const ev=[];
    if(!hot)ev.push({t:d.fire-lead,k:'heat',v:'Heat the '+W[0].toLowerCase(),w:fT(d.temp-(d.where=='oven'?S.ovenOff||0:0)),det:'for the '+n,say:'Heat the '+W[0]+' for the '+n})}
   if(d.cook>0)ev.push({t:d.fire,k:'fire',v:'Fire',w:n,det:W[0]+(d.temp&&(d.where=='oven'||d.where=='air')?' at '+fT(d.temp):'')+(d.where=='oven'&&d.temp&&S.ovenOff?' (set your dial to '+fT(d.temp-S.ovenOff)+')':'')+', '+dur(d.cook),say:'Fire the '+n});
   if(d.rest>0)ev.push({t:d.pull,k:'pull',v:d.cook>0?'Pull and rest':'Set aside',w:n,det:(d.safe&&d.cook>0?'Check '+fT(d.safe)+' inside. ':'')+'Leave it '+dur(d.rest),say:(d.cook>0?'Pull the ':'Set aside the ')+n});
-  else if(d.safe&&d.cook>0)ev.push({t:d.pull,k:'pull',v:'Check it',w:n,det:fT(d.safe)+' inside before it leaves the heat',say:'Check the '+n})}
- const o={heat:0,prep:1,fire:2,pull:3};ev.sort((a,b)=>a.t-b.t||o[a.k]-o[b.k]);
+  else if(d.safe&&d.cook>0)ev.push({t:d.pull,k:'pull',v:'Check it',w:n,det:fT(d.safe)+' inside before it leaves the heat',say:'Check the '+n});
+  if(d.hold>0)ev.push({t:d.done,k:'hold',v:'Keep warm',w:n,det:holdTip(d)+' '+dur(d.hold+d.cu)+' until dinner.',say:'The '+n+' is done. Keep it warm'})}
+ if(P.length&&P[0].cu>0)ev.push({t:-P[0].cu,k:'hold',v:'Plate up',w:'Warm plates, carve, sauce',det:'Your '+P[0].cu+' minute cushion. If something ran late, this is where you get it back.',say:'Cushion time. Plate up'});
+ hostEvents(P).forEach(e=>ev.push(e));
+ const o={heat:0,prep:1,host:1,fire:2,pull:3,hold:4,guest:5};ev.sort((a,b)=>a.t-b.t||o[a.k]-o[b.k]);
  ev.push({t:0,k:'serve',v:'Serve',w:'Everything to the table',det:'Sit down. You earned it.',say:'Service! Everything to the table'});return ev}
 function conflicts(P){const out=[],seen=new Set();
  const ov=P.filter(d=>d.where=='oven'&&d.cook>0&&d.temp>0);
@@ -796,6 +844,12 @@ function conflicts(P){const out=[],seen=new Set();
  const st=P.filter(d=>d.where=='stove'&&d.cook>0);let mx=0,at=0;for(const d of st){const n=st.filter(o=>o.fire<=d.fire&&o.pull>d.fire).length;if(n>mx){mx=n;at=d.fire}}
  if(mx>S.burners)out.push({bad:1,t:`<b>Out of burners at ${relClock(at)}:</b> ${mx} pots want the stovetop and you have ${S.burners} burner${S.burners>1?'s':''}. Cook one of them earlier and keep it warm with a lid on, or change the count in settings.`});
  if(!S.lineup){const pr=P.filter(d=>d.prep>0).sort((a,b)=>a.pStart-b.pStart);for(let i=1;i<pr.length;i++)if(pr[i].pStart<pr[i-1].pEnd){out.push({t:`<b>Two hands, two jobs:</b> the prep for ${esc(pr[i-1].name)} and ${esc(pr[i].name)} overlaps. Turn on "One cook: line up the prep" unless you have a helper.`});break}}
+ const c=crunch(P),cap=capNow();if(c.n>cap)out.push({bad:1,t:`<b>Too much at once at ${relClock(c.t)}:</b> ${c.n} jobs for ${S.cooks==2?'two cooks':'one cook'} (${c.a.map(x=>esc(x.l)).join(', ')}). ${S.cooks==2?'Two cooks keep up with about six.':'One cook keeps up with about three.'} Finish one dish early and keep it warm, or bring in a helper. <button type="button" class="btn2" data-spread="1" style="margin-top:8px">Spread it out for me</button>`});
+ else if(c.n==cap&&P.length>1)out.push({t:`<b>Full hands at ${relClock(c.t)}:</b> ${c.n} jobs at once (${c.a.map(x=>esc(x.l)).join(', ')}). It works, with no slack. Have everything measured and out before then.`});
+ const od=P.filter(d=>d.where=='oven'&&d.cook>0);let om=0,ot=0;for(const d of od){const n=od.filter(o=>o.fire<=d.fire&&o.pull>d.fire).length;if(n>om){om=n;ot=d.fire}}
+ if(om>2*S.ovens)out.push({t:`<b>Crowded oven at ${relClock(ot)}:</b> ${om} dishes share ${S.ovens>1?S.ovens+' ovens':'one oven'}. Check that the pans fit on the racks together before the day, and swap their shelves halfway.`});
+ if(S.host&&S.host.on&&P.length){const arr=-Math.min(240,q(S.host.arrive,240)),late=P.filter(d=>d.prep>0&&d.pEnd>arr+10);const mins=late.reduce((a,d)=>a+Math.min(d.pEnd,0)-Math.max(d.pStart,arr),0);
+  if(mins>15)out.push({t:`<b>Stuck in the kitchen:</b> after guests arrive you still have about ${Math.round(mins)} min of prep (${late.map(d=>esc(d.name)).join(', ')}). Finish one of them early and keep it warm, or move the guests' time in "You and the kitchen".`})}
  return out}
 function libList(){const q=$('#libq').value.toLowerCase().trim(),c=libCat;let L=LIB.map(x=>({...x})).concat(mine().map(x=>({...x,cat:'mine'})));
  L=L.filter(x=>(c=='all'||(c=='ca'?x.co=='ca':x.cat==c))&&(!q||x.name.toLowerCase().includes(q)));return L}
@@ -809,6 +863,7 @@ function drawDishes(){const el=$('#dishes'),open=new Set($$('#dishes details[ope
  <div><label for="r${d.id}">Rest min</label><input id="r${d.id}" data-f="rest" type="number" min="0" inputmode="numeric" value="${d.rest}"></div>
  <div class="two-c"><label for="w${d.id}">Where</label><select id="w${d.id}" data-f="where">${Object.keys(WHERE).map(k=>`<option value="${k}"${d.where==k?' selected':''}>${WHERE[k][0]}</option>`).join('')}</select></div>
  <div><label for="t${d.id}">Heat °F</label><input id="t${d.id}" data-f="temp" type="number" min="0" step="25" inputmode="numeric" value="${d.temp||''}"></div>
+ ${d.cook>0?`<div class="full"><label for="h${d.id}">Finish early and keep warm</label><select id="h${d.id}" data-f="hold">${[0,15,30,45,60].map(v=>`<option value="${v}"${Math.round(q(d.hold,120))==v?' selected':''}>${v?v+' min before dinner':'No, straight to the table'}</option>`).join('')}</select></div>`:''}
  ${nd.length?`<div class="full fine">You might need: ${nd.map(n=>`<a href="${AMZ(n[1])}" target="_blank" rel="sponsored noopener">${n[0]}</a>`).join(', ')}</div>`:''}
  ${d.src?`<div class="full fine">Recipe: <a href="${esc(d.src)}" target="_blank" rel="noopener">${esc(new URL(d.src).hostname.replace(/^www\./,''))}</a></div>`:''}
  <div class="full" style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="btn2" data-del="${d.id}">Remove</button>${brineFor(d)?`<button type="button" class="btn2" data-brine="${d.id}">Brine it first</button>`:''}</div></div></details>`}).join('')||'<p class="fine">Nothing on the menu yet. Pick a menu or add a dish above.</p>'}
@@ -817,15 +872,22 @@ function drawOut(){const P=plan(),ev=events(P),C=conflicts(P);
  $('#tix').innerHTML=ev.map((e,i)=>`<div class="tk ${e.k}" data-i="${i}">${dayBack(e.t)?`<span class="daytag">${dayBack(e.t)}</span>`:''}<time>${relClock(e.t)}</time><div class="verb">${e.v}</div><div class="what">${esc(e.w)}</div><div class="det">${esc(e.det)}</div></div>`).join('');
  const lo=Math.min(-30,...P.map(d=>d.pStart),...ev.map(e=>e.t)),span=-lo,pc=v=>((v-lo)/span*100).toFixed(2)+'%',w=v=>(Math.max(0,v)/span*100).toFixed(2)+'%';
  const step=span>600?120:span>240?60:30,ticks=[];for(let t=0;t>=lo;t-=step)ticks.push(t);
- $('#tl').innerHTML=`<div class="axis">${ticks.map(t=>`<span style="left:${pc(t)}">${relClock(t).replace(':00','').replace(' ','')}</span>`).join('')}</div>`+P.map(d=>`<div class="lane"><div class="nm">${esc(d.name||'Dish')}</div><div class="tr" style="--tick:${(step/span*100).toFixed(3)}%">${d.prep?`<i class="sp" style="left:${pc(d.pStart)};width:${w(d.prep)}"></i>`:''}${d.pEnd<d.fire?`<i class="sh" style="left:${pc(d.pEnd)};width:${w(d.fire-d.pEnd)}"></i>`:''}${d.cook?`<i class="sc" style="left:${pc(d.fire)};width:${w(d.cook)}"></i>`:''}${d.rest?`<i class="sr" style="left:${pc(d.pull)};width:${w(d.rest)}"></i>`:''}</div></div>`).join('');
+ $('#tl').innerHTML=`<div class="axis">${ticks.map(t=>`<span style="left:${pc(t)}">${relClock(t).replace(':00','').replace(' ','')}</span>`).join('')}</div>`+P.map(d=>`<div class="lane"><div class="nm">${esc(d.name||'Dish')}</div><div class="tr" style="--tick:${(step/span*100).toFixed(3)}%">${d.prep?`<i class="sp" style="left:${pc(d.pStart)};width:${w(d.prep)}"></i>`:''}${d.pEnd<d.fire?`<i class="sh" style="left:${pc(d.pEnd)};width:${w(d.fire-d.pEnd)}"></i>`:''}${d.cook?`<i class="sc" style="left:${pc(d.fire)};width:${w(d.cook)}"></i>`:''}${d.rest?`<i class="sr" style="left:${pc(d.pull)};width:${w(d.rest)}"></i>`:''}${d.hold+d.cu>0&&d.cook>0?`<i class="shd" style="left:${pc(d.done)};width:${w(d.hold+d.cu)}"></i>`:''}</div></div>`).join('')+(ev.some(e=>e.k=='host')?`<div class="lane"><div class="nm">You</div><div class="tr">${ev.filter(e=>e.k=='host').map(e=>`<i class="sy" style="left:${pc(e.t)};width:${w(e.m)}"></i>`).join('')}</div></div>`:'');
  const first=ev[0];$('#warns').innerHTML=C.map(c=>`<div class="${c.bad?'warn':'info'}">${I(c.bad?'alert':'info')}<div>${c.t}</div></div>`).join('')+(S.dishes.length?`<div class="info">${I('clock')}<div>Your first move is at <b>${relClock(first.t)}${dayBack(first.t)?' '+dayBack(first.t):''}</b>, ${dur(-first.t)} before dinner. ${-first.t>240?'Long cooks hold well: they can finish early and wait.':''}</div></div>`:'');
  if(!S.dishes.length)gz('fireSay','stern','<b>Gerzsi:</b> The board is empty. Give me a dish and I will start calling times.');
  else if(C.some(c=>c.bad))gz('fireSay','panic','<b>Gerzsi:</b> Something is double-booked. I tried cooking two temperatures in one oven once. Once.');
  else gz('fireSay','proud',`<b>Gerzsi:</b> ${S.dishes.length} dish${S.dishes.length>1?'es':''}, ${ev.length} calls, no clashes. Read it from the top. I only panic on schedule now.`);
  const all=[];S.dishes.forEach(d=>needs(d).forEach(n=>{if(!all.some(a=>a[1]==n[1]))all.push(n)}));
  $('#gearFire').innerHTML=shop((all.length?all:[['Instant-read thermometer','instant read meat thermometer'],['Oven thermometer','oven thermometer'],['Kitchen timer','digital kitchen timer 3 channel']]).slice(0,6).map(n=>[n[0],n[1],"For tonight's menu"]),'Missing something else? Search Amazon');
+ const ws=$('#warmShop');if(ws)ws.innerHTML=shop([['Slow cooker with a warm setting','slow cooker with keep warm setting','Mash, gravy, soup, chili'],['Hard cooler','hard cooler 28 quart','Holds a roast hot with no ice'],['Chafing dish set','chafing dish buffet set','For a long buffet']],'Search Amazon for something else');
  persist();drawHome()}
-function drawFire(){$('#serve').value=S.serve;$('#lineup').checked=S.lineup;drawLib();drawDishes();drawOut()}
+function drawHost(){const el=$('#hostBox');if(!el)return;hostFix();const H=S.host,seg=(k,opts,cur)=>`<div class="seg">${opts.map(o=>`<button type="button" data-${k}="${o[0]}" class="${cur==o[0]?'on':''}" aria-pressed="${cur==o[0]}">${o[1]}</button>`).join('')}</div>`;
+ el.innerHTML=`<div class="two"><div><label>Who is cooking</label>${seg('cooks',[[1,'Just me'],[2,'Me and a helper']],S.cooks)}</div><div><label>These recipes</label>${seg('pace',[[1,'I know them'],[1.25,'First time, add 25% prep']],S.pace)}</div></div>
+ <div style="margin-top:14px"><label>Cushion before dinner</label>${seg('cush',[[0,'None'],[10,'10 min'],[15,'15 min']],S.cushion)}<p class="fine" style="margin-top:6px">A cushion finishes every dish a little early. It is the cheapest fix for a dinner that runs late.</p></div>
+ <div style="margin-top:18px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center"><label style="display:flex;gap:10px;align-items:center;margin:0;font-size:15px;color:var(--ink)"><input type="checkbox" id="hostOn" ${H.on?'checked':''} style="width:22px;min-height:22px;accent-color:var(--acc)"> Put my own jobs on the plan</label>
+ <span style="display:flex;gap:8px;align-items:center"><label for="arrive" style="margin:0">Guests arrive</label><select id="arrive" style="width:auto;min-height:44px">${[0,15,30,45,60,90].map(v=>`<option value="${v}"${H.arrive==v?' selected':''}>${v?v+' min before dinner':'at dinner time'}</option>`).join('')}</select></span></div>
+ <div class="hjobs"${H.on?'':' hidden'}>${H.jobs.map((j,i)=>`<div class="hj"><label style="display:flex;gap:10px;align-items:center;margin:0;font-size:15.5px;color:var(--ink);flex:1;min-width:0"><input type="checkbox" data-hj="${i}" ${j.on?'checked':''} style="width:22px;min-height:22px;accent-color:var(--acc);flex:none"> ${esc(j.n)}</label><input type="number" min="0" max="180" inputmode="numeric" data-hm="${i}" value="${j.m}" aria-label="Minutes for ${esc(j.n)}" style="width:84px;min-height:44px"><span class="fine">min</span></div>`).join('')}</div>`}
+function drawFire(){$('#serve').value=S.serve;$('#lineup').checked=S.lineup;drawLib();drawDishes();drawHost();drawOut()}
 function addDish(name){const d=fromLib(name);if(d){S.dishes.push(d);drawDishes();drawOut();toast(name+' is on the board')}}
 
 /* ---------- live service ---------- */
@@ -951,6 +1013,9 @@ function init(){
  /* fire */
  $('#serve').oninput=e=>{if(e.target.value){S.serve=e.target.value;drawOut()}};
  $('#lineup').onchange=e=>{S.lineup=e.target.checked;drawOut()};
+ $('#hostBox').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.cooks){S.cooks=+b.dataset.cooks==2?2:1}else if(b.dataset.pace){S.pace=+b.dataset.pace>1?1.25:1}else if(b.dataset.cush){S.cushion=+b.dataset.cush}else return;drawHost();drawOut()});
+ $('#hostBox').addEventListener('change',e=>{const t=e.target,H=S.host;if(t.id=='hostOn')H.on=t.checked;else if(t.id=='arrive')H.arrive=q(t.value,240);else if(t.dataset.hj!=null&&H.jobs[+t.dataset.hj])H.jobs[+t.dataset.hj].on=t.checked;else if(t.dataset.hm!=null&&H.jobs[+t.dataset.hm])H.jobs[+t.dataset.hm].m=Math.round(q(t.value,180));else return;drawHost();drawOut()});
+ $('#warns').addEventListener('click',e=>{if(e.target.closest('[data-spread]'))autoSpread()});
  $('#menuSel').onchange=e=>{const k=e.target.value;if(!k)return;S.dishes=MENUS[k].map(fromLib).filter(Boolean);e.target.value='';drawDishes();drawOut();toast(k+' is on the board')};
  $('#libq').oninput=drawLib;
  document.addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t)return;const d=t.dataset;
