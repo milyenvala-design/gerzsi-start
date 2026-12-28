@@ -229,8 +229,8 @@ footer{margin-top:36px;font-size:13px;color:var(--mut);text-align:center;padding
       <div class="chips" id="cats" style="margin-top:10px"></div>
       <div class="lib" id="lib"></div>
       <p style="margin-top:12px"><button class="btn2" id="addBlank" type="button"><i data-ic="plus"></i>Add my own dish</button></p>
-      <details style="margin-top:14px"><summary style="cursor:pointer;font-weight:700;color:var(--moss)"><i data-ic="link"></i> Import a recipe from a web page</summary><div style="margin-top:12px"><label for="impUrl">Recipe page address</label><div style="display:flex;gap:8px"><input id="impUrl" type="url" placeholder="https://…" inputmode="url"><button class="btn2" id="impGo" type="button">Read it</button></div>
-        <p class="fine" style="margin-top:6px">The page is read through a public relay service. Only the dish name, times, temperature and link are kept, on this device.</p>
+      <details style="margin-top:14px"><summary style="cursor:pointer;font-weight:700;color:var(--moss)"><i data-ic="link"></i> Import a recipe from a web page</summary><div style="margin-top:12px"><label for="impUrl">Recipe page address</label><div style="display:flex;gap:8px"><input id="impUrl" type="url" placeholder="https://…" inputmode="url"><button class="btn2" id="impGo" type="button" style="white-space:nowrap">Read it</button></div>
+        <p class="fine" id="impNote" style="margin-top:6px">The page is read through a public relay service. Only the dish name, times, temperature and link are kept, on this device.</p>
         <div id="impPasteBox" hidden style="margin-top:10px"><label for="impTxt">Or paste the recipe text</label><textarea id="impTxt" rows="5"></textarea><p style="margin-top:8px"><button class="btn2" id="impParse" type="button">Read the pasted text</button></p></div>
         <p style="margin-top:6px"><button class="btn3" type="button" id="impShowPaste">Paste the text instead</button></p><div id="impOut"></div></div></details></div>
   </div>
@@ -773,7 +773,7 @@ function parseRecipe(raw,url){let name='',prep=0,cook=0,total=0,body='';
  if(!name){const l=body.split('\n').map(s=>s.replace(/^[#\s*]+|^Title:\s*/i,'').trim()).find(s=>s.length>3&&s.length<90);name=l||''}
  const grab=k=>{const m=body.match(new RegExp(k+'\\s*(?:time)?\\s*[:\\-]?\\s*((?:\\d+(?:\\.\\d+)?\\s*(?:hours?|hrs?|h|minutes?|mins?|m)\\b\\s*(?:and\\s*)?){1,2})','i'));return m?txtMin(m[1]):0};
  if(!prep)prep=grab('prep');if(!cook)cook=grab('cook')||grab('bake');if(!total)total=grab('total');if(!cook&&total)cook=Math.max(0,total-prep);
- const g=guess(body);name=name.replace(/\s*(recipe|\|.*|[-–] .*)$/i,'').trim().slice(0,50);
+ const g=guess(body);name=name.replace(/\s*(\|.*|[-–] .*)$/,'').replace(/\s+(recipe|recept|rezept|recette|receta)$/i,'').trim().slice(0,50);
  if(!name||(!prep&&!cook))return null;return{name,prep:Math.min(prep,600),cook:Math.min(cook,1440),rest:g.rest,where:cook?g.where=='none'?'stove':g.where:'none',temp:g.temp,safe:g.safe,src:/^https?:/.test(url||'')?url:''}}
 const RELAYS=[u=>'https://api.allorigins.win/raw?url='+encodeURIComponent(u),u=>'https://api.codetabs.com/v1/proxy/?quest='+encodeURIComponent(u),u=>'https://r.jina.ai/'+u];
 async function fetchPage(u){const list=(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform())?[x=>x].concat(RELAYS):RELAYS;for(const r of list){try{const c=new AbortController(),t=setTimeout(()=>c.abort(),12000),res=await fetch(r(u),{signal:c.signal});clearTimeout(t);if(!res.ok)continue;const tx=await res.text();if(tx&&tx.length>400)return tx}catch(e){}}return null}
@@ -906,7 +906,8 @@ function init(){
  $('#closeSet').onclick=()=>$('#setSheet').hidden=true;$('#setSheet').onclick=e=>{if(e.target.id=='setSheet')e.target.hidden=true};
  $('#ovens').onchange=e=>{S.ovens=+e.target.value;persist();route()};$('#burners').onchange=e=>{S.burners=+e.target.value;persist();route()};$('#voice').onchange=e=>{S.voice=e.target.checked;persist()};
  $('#resetAll').onclick=()=>{S.dishes=[];S.rems=[];S.live=null;S.save={cur:null,step:0,all:false};persist();$('#setSheet').hidden=true;endService();route();toast('Plan cleared. Your saved recipes are kept.')};
- mountExtras();$$('.gzf').forEach(i=>{if(!i.getAttribute('src'))i.src=FACE.stern});route();if(S.live){if(S.live.serveAt<Date.now()-36e5)S.live=null;else{spoken=absEvents().filter(e=>e.at<=Date.now()).length-1;runService()}}}
+ mountExtras();$$('.gzf').forEach(i=>{if(!i.getAttribute('src'))i.src=FACE.stern});if(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform()){const n=$('#impNote');if(n)n.textContent='Only the dish name, times, temperature and link are kept, on this device.'}
+ route();if(S.live){if(S.live.serveAt<Date.now()-36e5)S.live=null;else{spoken=absEvents().filter(e=>e.at<=Date.now()).length-1;runService()}}}
 function applyTheme(){let t=S.theme||'auto';if(t=='auto'){let d=false;try{d=matchMedia('(prefers-color-scheme: dark)').matches}catch(e){}t=d?'dark':'light'}document.documentElement.dataset.theme=t;const m=document.querySelector('meta[name=theme-color]');if(m)m.content=t=='dark'?'#0c1b16':'#f6f1e4'}
 function drawSet(){$$('#units button').forEach(b=>b.classList.toggle('on',b.dataset.u==S.unit));$$('#themes button').forEach(b=>b.classList.toggle('on',b.dataset.th==(S.theme||'auto')));$('#ovens').value=S.ovens;$('#burners').value=S.burners;$('#voice').checked=S.voice}
 window.claude?.hot?.snapshot?.(()=>S);
