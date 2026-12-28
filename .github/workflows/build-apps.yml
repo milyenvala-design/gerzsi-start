@@ -1,4 +1,4 @@
-name: Build The Pass apps
+name: Build the Gerzsi Android app
 on:
   workflow_dispatch:
   push:
@@ -18,25 +18,12 @@ jobs:
       - run: npx cap sync android
       - run: cd android && chmod +x gradlew && ./gradlew assembleDebug
       - uses: actions/upload-artifact@v4
-        with: {name: the-pass-android-debug-apk, path: android/app/build/outputs/apk/debug/*.apk}
+        with: {name: gerzsi-android-debug-apk, path: android/app/build/outputs/apk/debug/*.apk}
       - name: Publish the APK as a release download
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          cp android/app/build/outputs/apk/debug/app-debug.apk the-pass.apk
+          cp android/app/build/outputs/apk/debug/app-debug.apk gerzsi.apk
           gh release delete the-pass-android --yes --cleanup-tag || true
-          gh release create the-pass-android the-pass.apk --target "$GITHUB_SHA" --prerelease --title "The Pass for Android (test build)" --notes "Test build of The Pass by Gerzsi. Download the-pass.apk on an Android phone and open it to install."
-  ios:
-    runs-on: macos-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with: {node-version: 22}
-      - run: npm ci
-      - run: npx cap sync ios
-      - name: Build for the iPhone simulator (unsigned)
-        run: |
-          cd ios/App
-          xcodebuild -project App.xcodeproj -scheme App -sdk iphonesimulator -configuration Debug -derivedDataPath build CODE_SIGNING_ALLOWED=NO build
-      - uses: actions/upload-artifact@v4
-        with: {name: the-pass-ios-simulator-app, path: ios/App/build/Build/Products/Debug-iphonesimulator/*.app}
+          gh release delete gerzsi-android --yes --cleanup-tag || true
+          gh release create gerzsi-android gerzsi.apk --target "$GITHUB_SHA" --prerelease --title "Gerzsi for Android (test build)" --notes "Test build of the Gerzsi kitchen tools app. Download gerzsi.apk on an Android phone and open it to install."

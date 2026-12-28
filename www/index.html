@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>The Pass – Gerzsi's Kitchen Tools</title>
+<title>Gerzsi – Kitchen Tools</title>
 <meta name="claude:search" content="A set of ten kitchen and backyard tools from gerzsi.com with Gerzsi the beaver. You plan dinner backwards from the time you eat, fix a dish that went wrong step by step, work out brine salt by weight, and use helpers for thawing, leftovers, power cuts, party amounts, oven accuracy, propane and cost per use. Illustrated headers of the beaver in a kitchen, a daylight and a dark look, and dinner calls shown as order tickets on a kitchen rail. Also known as a meal timing planner, cooking rescue guide and brine calculator.">
 <meta name="description" content="Ten free kitchen tools from Chef Tamás and Gerzsi the beaver: a dinner back-timer, a dish rescue guide, a brine calculator and seven more.">
 <meta name="theme-color" content="#f6f1e4"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="icon-192.png">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="The Pass"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Gerzsi"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Mono:wght@500&family=Figtree:wght@500;700&display=swap" rel="stylesheet">
 <style>
 /* The Pass v2. Light = paper in daylight, dark = the kitchen at service. One loud element: the ticket rail. */
@@ -71,8 +71,8 @@ main{padding:0 0 calc(96px + env(safe-area-inset-bottom));min-width:0}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{display:inline-flex;align-items:center;gap:7px;background:var(--soft);color:var(--pine);padding:9px 15px;min-height:42px;font-weight:700;border-radius:999px;text-decoration:none;transition:background .15s,color .15s}
 .chip.on{background:var(--pine);color:var(--on-pine)}
-.seg{display:inline-flex;background:var(--surf2);border-radius:999px;padding:4px;gap:2px;max-width:100%}
-.seg button{padding:9px 16px;min-height:42px;border-radius:999px;color:var(--mut);white-space:nowrap}.seg button.on{background:var(--surf);color:var(--pine);box-shadow:0 2px 8px -3px rgba(0,0,0,.25)}
+.seg{display:inline-flex;flex-wrap:wrap;background:var(--surf2);border-radius:26px;padding:4px;gap:2px;max-width:100%}
+.seg button{padding:9px 16px;min-height:42px;border-radius:999px;color:var(--mut)}.seg button.on{background:var(--surf);color:var(--pine);box-shadow:0 2px 8px -3px rgba(0,0,0,.25)}
 .warn,.info{border-radius:18px;padding:13px 16px;margin:12px 0;display:flex;gap:12px}
 .warn{background:color-mix(in srgb,var(--berry) 12%,var(--surf));border:1.5px solid var(--berry)}.warn .ic{color:var(--berry)}
 .info{background:var(--soft)}.info .ic{color:var(--moss)}
@@ -183,10 +183,12 @@ ul.rules{margin:10px 0 0;padding-left:20px}ul.rules li{margin:7px 0}
 footer{margin-top:36px;font-size:13px;color:var(--mut);text-align:center;padding:0 18px}
 
 @media(max-width:899px){.mini-grid{grid-template-columns:1fr 1fr}.art h1{font-size:clamp(30px,8.4vw,44px)}}
+
+html,body{overflow-x:clip}.card,.out,.warn,.info,.tk,.step,.dish summary .n,.rem,.gz .say,.tonight{overflow-wrap:anywhere;min-width:0}.out .big{max-width:100%}.warn>div,.info>div{min-width:0}
 </style></head><body>
 <div class="shell">
 <nav class="nav" aria-label="Sections">
-  <a class="logo brand" href="#home"><img class="appicon" alt=""><span>The Pass<small>by gerzsi.com</small></span></a>
+  <a class="logo brand" href="#home"><img class="appicon" alt=""><span>Gerzsi<small>kitchen tools</small></span></a>
   <a href="#home" data-tab="home"><i data-ic="home"></i>Tonight</a>
   <a href="#fire" data-tab="fire"><i data-ic="flame"></i>Fire</a>
   <a href="#save" data-tab="save"><i data-ic="buoy"></i>Save</a>
@@ -197,12 +199,12 @@ footer{margin-top:36px;font-size:13px;color:var(--mut);text-align:center;padding
 </nav>
 
 <main>
-<div class="topbar"><a class="logo" href="#home"><img class="appicon" alt=""><span>The Pass<small>by gerzsi.com</small></span></a><button class="iconbtn" type="button" data-open="set" aria-label="Settings"><i data-ic="gear"></i></button></div>
+<div class="topbar"><a class="logo" href="#home"><img class="appicon" alt=""><span>Gerzsi<small>kitchen tools</small></span></a><button class="iconbtn" type="button" data-open="set" aria-label="Settings"><i data-ic="gear"></i></button></div>
 
 <!-- HOME -->
 <section class="view" id="v-home">
   <header class="art big" data-art="hero"><div class="in"><h1>Dinner goes out hot, on time, and fixed if it has to be.</h1>
-    <p>The pass is where a chef calls the kitchen. This one is yours.</p></div></header>
+    <p>A beaver apprentice for your kitchen: he times dinner, rescues the dish and does the salt math.</p></div></header>
   <div class="wrap">
   <div class="tonight" id="status"></div>
   <div class="tiles">
@@ -305,7 +307,7 @@ footer{margin-top:36px;font-size:13px;color:var(--mut);text-align:center;padding
   </div>
 </section>
 <div id="extraViews"></div>
-<footer>Made by Chef Tamás and Gerzsi the beaver at <a href="https://gerzsi.com/?utm_source=tools&utm_campaign=the-pass">gerzsi.com</a>.<br>Cook times vary by oven, pan and size. Use a thermometer for meat and poultry. Brining times are common ranges for the fridge.</footer>
+<footer>Made by Chef Tamás and Gerzsi the beaver at <a href="https://gerzsi.com/?utm_source=tools&utm_campaign=gerzsi-app">gerzsi.com</a>.<br>Cook times vary by oven, pan and size. Use a thermometer for meat and poultry. Brining times are common ranges for the fridge.</footer>
 </main>
 </div>
 
@@ -570,9 +572,9 @@ function frame(k,inputs,soft){if(!soft)$('#'+k+'Body').innerHTML=`<div class="ca
 const THAW=[['Whole turkey',14,1],['Turkey breast',6,1],['Whole chicken',4,1],['Beef or pork roast',4,5],['Steaks, chops or chicken pieces',2,3],['Ground meat',1,1]];
 function drawThaw(soft){const T=X('thaw',{what:0,w:14,when:'',how:'fridge'});if(!T.when){const d=new Date();d.setDate(d.getDate()+5);d.setHours(14,0,0,0);T.when=localISO(d)}
  frame('thaw',sel('thaw','what','What is frozen?',THAW.map((t,i)=>[i,t[0]]))+fld('thaw','w','Weight ('+(us()?'lb':'kg')+')','type="number" min="0" step="0.5" inputmode="decimal"')+fld('thaw','when','When does it start cooking?','type="datetime-local"')+sel('thaw','how','Thaw it',[['fridge','In the fridge (best)'],['water','In cold water (faster)']]),soft);
- const lb=(+T.w||0)*(us()?1:2.205),cook=new Date(T.when),fr=Math.max(24,Math.ceil(lb/4.5*24/12)*12),wa=Math.max(1,lb*.5),h=T.how=='fridge'?fr:wa,start=new Date(cook.getTime()-h*36e5),late=start<new Date(),ws=new Date(cook.getTime()-wa*36e5),hold=THAW[T.what][2];
- $('#thawOut').innerHTML=!lb||isNaN(cook)?'<div class="sub">Enter the weight and the cooking time.</div>':`<div class="k">${T.how=='fridge'?'Move it from the freezer to the fridge by':'Put it in cold water at'}</div><div class="big" style="font-size:clamp(34px,9vw,60px)">${fmtDT(start)}</div>
- <div class="sub">${T.how=='fridge'?`About ${Math.round(fr/24*10)/10} day${fr>24?'s':''} in the fridge for ${T.w} ${us()?'lb':'kg'}.`:`About ${Math.round(wa*10)/10} hours in cold water, changed every 30 minutes. Cook it right after.`}</div>
+ const W_=q(T.w,us()?60:27),lb=W_*(us()?1:2.205),cook=new Date(T.when),fr=Math.max(24,Math.ceil(lb/4.5*24/12)*12),wa=Math.max(1,lb*.5),h=T.how=='fridge'?fr:wa,start=new Date(cook.getTime()-h*36e5),late=start<new Date(),ws=new Date(cook.getTime()-wa*36e5),hold=THAW[T.what][2];
+ $('#thawOut').innerHTML=!lb||isNaN(cook)||isNaN(start)?'<div class="sub">Enter the weight and the cooking time.</div>':`<div class="k">${T.how=='fridge'?'Move it from the freezer to the fridge by':'Put it in cold water at'}</div><div class="big" style="font-size:clamp(34px,9vw,60px)">${fmtDT(start)}</div>
+ <div class="sub">${T.how=='fridge'?`About ${Math.round(fr/24*10)/10} day${fr>24?'s':''} in the fridge for ${W_} ${us()?'lb':'kg'}.`:`About ${Math.round(wa*10)/10} hours in cold water, changed every 30 minutes. Cook it right after.`}</div>
  <svg class="gauge" viewBox="0 0 400 44" aria-hidden="true"><rect x="6" y="14" width="388" height="8" rx="4" fill="rgba(255,255,255,.18)"/><circle cx="${late?6:120}" cy="18" r="9" fill="#f0a030"/><circle cx="394" cy="18" r="9" fill="#fff"/><text x="${late?6:120}" y="42" fill="#fff" font-size="11" text-anchor="${late?'start':'middle'}" font-family="DM Mono,monospace">${T.how=='fridge'?'into the fridge':'into the water'}</text><text x="394" y="42" fill="#fff" font-size="11" text-anchor="end" font-family="DM Mono,monospace">cooking ${fmtDT(cook)}</text><text x="6" y="${late?8:42}" fill="rgba(255,255,255,.7)" font-size="11" font-family="DM Mono,monospace">${late?'':'now'}</text></svg>
  <div class="math">${T.how=='fridge'?'USDA rule: 24 hours for every 4 to 5 lb, in a fridge at 40°F or colder. Once thawed it keeps '+(hold==1?'1 to 2':'3 to 5')+' more days in the fridge, so starting a day early is fine.':'USDA rule: 30 minutes per pound, fully wrapped and under cold tap water.'}</div>
  ${late?`<div class="stat"><div style="background:var(--berry)"><span class="k">That time has passed</span><b>${T.how=='fridge'&&ws>new Date()?'Switch to cold water: start '+fmtDT(ws):'Cook it from frozen. Plan about 50% more cooking time.'}</b></div></div>`:`<p style="margin-top:16px"><button class="btn" type="button" id="thawRem">Remind me</button></p>`}`;
@@ -608,7 +610,7 @@ let powT;function drawPower(){const Pw=X('power',{at:0,fz:'full'});clearInterval
 const CMENU={burgers:'Burgers and hot dogs',pizza:'Pizza',wings:'Wings',turkey:'Turkey dinner',tacos:'Tacos',pork:'Pulled pork',pasta:'Pasta'};
 function drawCrowd(soft){const C=X('crowd',{ad:8,kid:2,hrs:3,app:1,menu:'burgers'});
  frame('crowd',fld('crowd','ad','Adults','type="number" min="0" inputmode="numeric"')+fld('crowd','kid','Kids','type="number" min="0" inputmode="numeric"')+fld('crowd','hrs','Hours it lasts','type="number" min="1" max="12" inputmode="numeric"')+sel('crowd','app','Appetite',[[.85,'Light eaters'],[1,'Normal'],[1.25,'Big eaters']])+sel('crowd','menu','Main food',Object.entries(CMENU)),soft);
- const n=(+C.ad||0)+(+C.kid||0),E=((+C.ad||0)+(+C.kid||0)*.5)*(+C.app),up=Math.ceil,lbkg=x=>us()?(Math.round(x*2)/2)+' lb':(Math.round(x*.4536*10)/10)+' kg',L=[];
+ const AD=Math.round(q(C.ad,500)),KD=Math.round(q(C.kid,500)),HR=Math.max(1,Math.min(24,Math.round(q(C.hrs,24))||1)),n=AD+KD,E=(AD+KD*.5)*(+C.app||1),up=Math.ceil,lbkg=x=>us()?(Math.round(x*2)/2)+' lb':(Math.round(x*.4536*10)/10)+' kg',L=[];
  if(C.menu=='burgers')L.push([up(E*1.25),'burger patties'],[up(E*.75),'hot dogs'],[up(E*1.25),'burger buns'],[up(E*.75),'hot dog buns'],[up(E*1.25),'cheese slices']);
  if(C.menu=='pizza')L.push([up(E*3/8),'large pizzas (8 slices, 3 slices each)']);
  if(C.menu=='wings')L.push([lbkg(E),'wing pieces (about 10 pieces each)'],[up(E/6),'bottles of sauce or dip']);
@@ -616,7 +618,7 @@ function drawCrowd(soft){const C=X('crowd',{ad:8,kid:2,hrs:3,app:1,menu:'burgers
  if(C.menu=='tacos')L.push([up(E*3),'tortillas (3 tacos each)'],[lbkg(E*3/8),'ground beef'],[up(E/6),'bags of shredded cheese'],[up(E/8),'jars of salsa']);
  if(C.menu=='pork')L.push([lbkg(E*2/3),'raw bone-in pork shoulder (it loses about half)'],[up(E*1.5),'sandwich buns'],[up(E/8),'bottles of BBQ sauce'],[lbkg(E*.25),'coleslaw']);
  if(C.menu=='pasta')L.push([lbkg(E*.25),'dry pasta'],[up(E*.75)+' cups','sauce'],[up(E/4),'loaves of garlic bread']);
- L.push([up(n*(1+(+C.hrs||1))),'drinks (2 in the first hour, 1 per hour after)'],[lbkg(n),'ice'],[up(n/5),'big bags of chips']);
+ L.push([up(n*(1+HR)),'drinks (2 in the first hour, 1 per hour after)'],[lbkg(n),'ice'],[up(n/5),'big bags of chips']);
  $('#crowdOut').innerHTML=n?`<div class="k">For ${n} ${n==1?'person':'people'}, buy</div><ol style="list-style:none;padding:0;margin:10px 0 0">${L.map(x=>`<li style="display:flex;gap:12px;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.15)"><b style="font:500 18px var(--mono);min-width:92px">${x[0]}</b><span>${x[1]}</span></li>`).join('')}</ol><p style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn" type="button" id="crCopy">Copy the list</button>${C.menu=='turkey'?'<a class="btn2" href="#thaw">Plan the thaw</a>':''}</p>`:'<div class="sub">How many are coming?</div>';
  const b=$('#crCopy');if(b)b.onclick=async()=>{try{await navigator.clipboard.writeText('Shopping for '+n+':\n'+L.map(x=>x[0]+' '+x[1]).join('\n'));toast('List copied')}catch(e){toast('Copying is blocked here')}};
  if(!soft)$('#crowdMore').innerHTML=`<div class="card"><h2>Feeding a crowd</h2><p class="fine" style="margin:6px 0 0">Amounts are caterers' rules of thumb, with kids counted as half. Round up if your people like seconds.</p>${shop([['Large cooler','large cooler 70 quart','A pound of ice per person needs a home'],['Chafing dish set','chafing dish buffet set','Hot food stays hot'],['Heavy-duty paper plates','heavy duty paper plates','Nobody washes up']])}</div>`;
@@ -625,9 +627,9 @@ function drawCrowd(soft){const C=X('crowd',{ad:8,kid:2,hrs:3,app:1,menu:'burgers
 /* ---------- 5 oven ---------- */
 function drawOven(soft){const O=X('oven',{set:350,a:'',b:'',c:''});
  frame('oven',fld('oven','set','Dial set to (°F)','type="number" step="25" inputmode="numeric"')+fld('oven','a','Reading 1: when it beeps','type="number" inputmode="numeric" placeholder="°F"')+fld('oven','b','Reading 2: ten minutes later','type="number" inputmode="numeric" placeholder="°F"')+fld('oven','c','Reading 3: ten minutes after that','type="number" inputmode="numeric" placeholder="°F"'),soft);
- const r=[O.a,O.b,O.c].map(Number).filter(v=>v>100),avg=r.length?r.reduce((a,b)=>a+b)/r.length:0,off=avg?Math.round((avg-(+O.set))/5)*5:0;
- $('#ovenOut').innerHTML=!r.length?`<div class="sub">Put an oven thermometer on the middle rack, set the oven to 350°F and write down what it reads.</div>${S.ovenOff?`<div class="math">Saved correction: your oven runs ${Math.abs(S.ovenOff)}°F ${S.ovenOff>0?'hot':'cold'}.</div>`:''}`:`<div class="k">Your oven runs</div><div class="big">${off==0?'true':Math.abs(off)+'°F '+(off>0?'hot':'cold')}</div><div class="sub">Average reading ${Math.round(avg)}°F at a dial of ${O.set}°F${r.length<3?'. Three readings give a steadier answer.':''}</div>
- <svg class="gauge" viewBox="0 0 400 54" aria-hidden="true"><rect x="10" y="22" width="380" height="8" rx="4" fill="rgba(255,255,255,.18)"/>${[250,300,350,400,450,500].map(t=>`<text x="${10+(t-250)/250*380}" y="50" fill="rgba(255,255,255,.7)" font-size="11" text-anchor="middle" font-family="DM Mono,monospace">${t}</text>`).join('')}<circle cx="${10+(Math.min(500,Math.max(250,+O.set))-250)/250*380}" cy="26" r="9" fill="#fff"/><circle cx="${10+(Math.min(500,Math.max(250,avg))-250)/250*380}" cy="26" r="9" fill="#f0a030"/><text x="${10+(Math.min(500,Math.max(250,+O.set))-250)/250*380}" y="12" fill="#fff" font-size="11" text-anchor="middle" font-family="DM Mono,monospace">dial</text><text x="${10+(Math.min(500,Math.max(250,avg))-250)/250*380}" y="12" fill="#f0a030" font-size="11" text-anchor="middle" font-family="DM Mono,monospace">${Math.abs(avg-O.set)>22?'real':''}</text></svg>
+ const SET=Math.max(150,q(O.set,600)||350),r=[O.a,O.b,O.c].map(v=>q(v,900)).filter(v=>v>100),avg=r.length?r.reduce((a,b)=>a+b)/r.length:0,off=avg?Math.round((avg-SET)/5)*5:0;
+ $('#ovenOut').innerHTML=!r.length?`<div class="sub">Put an oven thermometer on the middle rack, set the oven to 350°F and write down what it reads.</div>${S.ovenOff?`<div class="math">Saved correction: your oven runs ${Math.abs(S.ovenOff)}°F ${S.ovenOff>0?'hot':'cold'}.</div>`:''}`:`<div class="k">Your oven runs</div><div class="big">${off==0?'true':Math.abs(off)+'°F '+(off>0?'hot':'cold')}</div><div class="sub">Average reading ${Math.round(avg)}°F at a dial of ${SET}°F${r.length<3?'. Three readings give a steadier answer.':''}</div>
+ <svg class="gauge" viewBox="0 0 400 54" aria-hidden="true"><rect x="10" y="22" width="380" height="8" rx="4" fill="rgba(255,255,255,.18)"/>${[250,300,350,400,450,500].map(t=>`<text x="${10+(t-250)/250*380}" y="50" fill="rgba(255,255,255,.7)" font-size="11" text-anchor="middle" font-family="DM Mono,monospace">${t}</text>`).join('')}<circle cx="${10+(Math.min(500,Math.max(250,SET))-250)/250*380}" cy="26" r="9" fill="#fff"/><circle cx="${10+(Math.min(500,Math.max(250,avg))-250)/250*380}" cy="26" r="9" fill="#f0a030"/><text x="${10+(Math.min(500,Math.max(250,SET))-250)/250*380}" y="12" fill="#fff" font-size="11" text-anchor="middle" font-family="DM Mono,monospace">dial</text><text x="${10+(Math.min(500,Math.max(250,avg))-250)/250*380}" y="12" fill="#f0a030" font-size="11" text-anchor="middle" font-family="DM Mono,monospace">${Math.abs(avg-SET)>22?'real':''}</text></svg>
  ${off?`<div class="stat">${[325,350,375,400,425,450].map(t=>`<div><span class="k">Recipe says ${t}°F</span><b>Set ${t-off}°F</b></div>`).join('')}</div>`:''}<p style="margin-top:16px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn" type="button" id="ovSave">${off?'Use this on the Fire Board':'Save: no correction needed'}</button>${S.ovenOff?'<button class="btn2" type="button" id="ovClr">Remove the saved correction</button>':''}</p>`;
  const s=$('#ovSave');if(s)s.onclick=()=>{S.ovenOff=off;persist();toast(off?'Saved. The Fire Board now tells you what to set the dial to.':'Saved');drawOven()};const c=$('#ovClr');if(c)c.onclick=()=>{S.ovenOff=0;persist();drawOven()};
  if(!soft)$('#ovenMore').innerHTML=`<div class="card"><h2>What you need for the test</h2>${shop([['Oven thermometer','oven thermometer','Hangs on the rack, costs little'],['Instant-read thermometer','instant read meat thermometer','The second opinion, for the food itself']])}</div>`;
@@ -636,7 +638,7 @@ function drawOven(soft){const O=X('oven',{set:350,a:'',b:'',c:''});
 /* ---------- 6 propane ---------- */
 function drawGas(soft){const G=X('gas',{w:27,tw:17,btu:30000,lvl:.6});const u=us()?'lb':'kg';
  frame('gas',fld('gas','w','Tank weighs now ('+u+')','type="number" step="0.5" inputmode="decimal"')+fld('gas','tw','Empty weight, the TW stamped on the collar ('+u+')','type="number" step="0.5" inputmode="decimal"')+fld('gas','btu','Grill burners, total BTU per hour','type="number" step="1000" inputmode="numeric"')+sel('gas','lvl','You usually grill on',[[1,'High'],[.6,'Medium'],[.35,'Low']]),soft);
- const k=us()?1:2.205,lb=Math.max(0,((+G.w||0)-(+G.tw||0))*k),hrs=G.btu>0?lb*21600/((+G.btu)*(+G.lvl)):0,pct=Math.min(100,Math.round(lb/20*100));
+ const k=us()?1:2.205,BT=q(G.btu,300000),lb=Math.min(100,Math.max(0,(q(G.w,300)-q(G.tw,300))*k)),hrs=BT>=1000?Math.min(999,lb*21600/(BT*(+G.lvl||1))):0,pct=Math.min(100,Math.round(lb/20*100));
  $('#gasOut').innerHTML=`<div class="viz"><svg class="tank" viewBox="0 0 110 170" aria-hidden="true"><defs><clipPath id="tkc"><rect x="12" y="36" width="86" height="122" rx="30"/></clipPath></defs><rect x="38" y="6" width="34" height="10" rx="3" fill="rgba(255,255,255,.5)"/><rect x="46" y="14" width="18" height="24" fill="rgba(255,255,255,.5)"/><rect x="12" y="36" width="86" height="122" rx="30" fill="rgba(255,255,255,.14)"/><rect x="12" y="${36+122*(1-pct/100)}" width="86" height="${122*pct/100}" fill="${pct<15?'#e8496c':'#f0a030'}" clip-path="url(#tkc)"/><rect x="12" y="36" width="86" height="122" rx="30" fill="none" stroke="#fff" stroke-width="3"/><text x="55" y="104" text-anchor="middle" fill="#fff" font-size="24" font-family="DM Mono,monospace">${pct}%</text></svg><div style="flex:1;min-width:200px"><div class="k">Grilling time left</div><div class="big">${hrs>=1?Math.floor(hrs)+' h '+pad(Math.round(hrs%1*60))+' min':Math.round(hrs*60)+' min'}</div><div class="sub">${us()?Math.round(lb*10)/10+' lb':Math.round(lb/2.205*10)/10+' kg'} of propane, about ${pct}% of a standard 20 lb tank.</div><div class="math">A pound of propane holds about 21,600 BTU. ${lb<2?'Under 2 lb: swap or refill before you light up for guests.':'Enough for about '+Math.floor(hrs)+' one-hour cookouts.'}</div></div></div>`;
  if(!soft)$('#gasMore').innerHTML=`<div class="card"><h2>How to weigh it</h2><p style="margin-top:8px">Stand on a bathroom scale, then again holding the tank, and subtract. The empty weight is stamped on the collar as TW, usually near 17 lb. The burner BTU is on the grill's rating plate or in the manual.</p>${shop([['Propane tank gauge','propane tank gauge level indicator','Reads the tank without lifting it'],['Hanging luggage scale','digital luggage scale','Weighs the tank in one hand'],['Grill cover','grill cover heavy duty','While you are out there']])}</div>`;
  gz('gasSay',lb<2?'panic':'proud',lb<2?'<b>Gerzsi:</b> That tank is running on memories. Swap it before the burgers go on.':'<b>Gerzsi:</b> The flame should roar, not cough. You are fine.');persist()}
@@ -644,12 +646,12 @@ function drawGas(soft){const G=X('gas',{w:27,tw:17,btu:30000,lvl:.6});const u=us
 /* ---------- 7 worth ---------- */
 function drawWorth(soft){const W=X('worth',{name:'',price:120,per:4,yrs:5,alt:''});
  frame('worth',fld('worth','name','What are you thinking of buying?','placeholder="Stand mixer" maxlength="50"')+fld('worth','price','Price ($)','type="number" min="0" inputmode="decimal"')+fld('worth','per','Honest uses per month','type="number" min="0" step="0.5" inputmode="decimal"')+fld('worth','yrs','Years you will keep it','type="number" min="1" inputmode="numeric"')+fld('worth','alt','What one use costs without it ($, optional)','type="number" min="0" step="0.5" inputmode="decimal" placeholder="Takeout coffee, rental…"'),soft);
- const uses=(+W.per||0)*12*(+W.yrs||0),cpu=uses?(+W.price)/uses:0,be=+W.alt>0?Math.ceil((+W.price)/(+W.alt)):0,mo=be&&+W.per?Math.ceil(be/(+W.per)):0;
- const v=!uses?'':(+W.per)<1?'Skip it, or borrow one. Less than once a month means it will live in a cupboard.':be&&mo<=12?'Worth it. It pays for itself inside a year.':cpu<1?'Worth it. Under a dollar a use is hard to argue with.':cpu<5?'Reasonable, if those uses are honest.':'Expensive per use. A cheaper model or a rental does the same job.';
- $('#worthOut').innerHTML=!uses?'<div class="sub">Enter the price and how often you would really use it.</div>':`<div class="k">Cost per use</div><div class="big">$${cpu<10?cpu.toFixed(2):Math.round(cpu)}</div><div class="sub">${v}</div><div class="meter" style="background:rgba(255,255,255,.18);margin-top:14px"><i style="width:${Math.max(6,Math.min(100,100-Math.log10(Math.max(.1,cpu))*40-20))}%;background:${cpu<1?'#56c58a':cpu<5?'#f0a030':'#e8496c'}"></i></div><div class="math">$${W.price} ÷ ${Math.round(uses)} uses over ${W.yrs} year${W.yrs>1?'s':''}.${be?` Breaks even after ${be} uses, about ${mo} month${mo>1?'s':''}.`:''}</div>`;
+ const PR=q(W.price,1e6),PER=q(W.per,1000),YR=Math.round(q(W.yrs,100)),ALT=q(W.alt,1e5),uses=PER*12*YR,cpu=uses?PR/uses:0,be=ALT>0?Math.ceil(PR/ALT):0,mo=be&&PER?Math.ceil(be/PER):0;
+ const v=!uses?'':PER<1?'Skip it, or borrow one. Less than once a month means it will live in a cupboard.':be&&mo<=12?'Worth it. It pays for itself inside a year.':cpu<1?'Worth it. Under a dollar a use is hard to argue with.':cpu<5?'Reasonable, if those uses are honest.':'Expensive per use. A cheaper model or a rental does the same job.';
+ $('#worthOut').innerHTML=!uses?'<div class="sub">Enter the price and how often you would really use it.</div>':`<div class="k">Cost per use</div><div class="big">$${cpu<10?cpu.toFixed(2):Math.round(cpu).toLocaleString('en-US')}</div><div class="sub">${v}</div><div class="meter" style="background:rgba(255,255,255,.18);margin-top:14px"><i style="width:${Math.max(6,Math.min(100,100-Math.log10(Math.max(.1,cpu))*40-20))}%;background:${cpu<1?'#56c58a':cpu<5?'#f0a030':'#e8496c'}"></i></div><div class="math">$${PR} ÷ ${Math.round(uses)} uses over ${YR} year${YR>1?'s':''}.${be?` Breaks even after ${be} uses, about ${mo} month${mo>1?'s':''}.`:''}</div>`;
  if(!soft)$('#worthMore').innerHTML=`<div class="card"><h2>Still want it? Compare prices first</h2><form class="amz">${I('search')}<input type="search" id="worthQ" placeholder="Search Amazon" aria-label="Search Amazon"><button class="btn2" type="submit">Search</button></form><p class="fine" style="margin-top:8px">Amazon search link. As an Amazon Associate, gerzsi.com earns from qualifying purchases.</p></div>`;
- const q=$('#worthQ');if(q&&document.activeElement!==q)q.value=W.name||'';
- gz('worthSay',uses&&(+W.per)<1?'panic':'stern','<b>Gerzsi:</b> I bought a pasta machine once. I have used it twice. Both times to crack walnuts.');persist()}
+ const wq=$('#worthQ');if(wq&&document.activeElement!==wq)wq.value=String(W.name||'').slice(0,60);
+ gz('worthSay',uses&&PER<1?'panic':'stern','<b>Gerzsi:</b> I bought a pasta machine once. I have used it twice. Both times to crack walnuts.');persist()}
 
 /* ---------- core ---------- */
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -667,6 +669,7 @@ function gz(id,mood,html){const s=$('#'+id);s.innerHTML=html;s.parentNode.queryS
 const us=()=>S.unit=='us';
 const fT=f=>us()?f+'°F':Math.round((f-32)*5/9/5)*5+'°C';
 const pad=n=>String(n).padStart(2,'0');
+const q=(v,max=1e6)=>{v=parseFloat(String(v??'').replace(',','.'));return isFinite(v)?Math.round(Math.min(max,Math.max(0,v))*1000)/1000:0};
 function serveMin(){const [h,m]=(S.serve||'18:00').split(':').map(Number);return h*60+m}
 function clockOf(min){min=((Math.round(min)%1440)+1440)%1440;let h=Math.floor(min/60),m=min%60,ap=h<12?'AM':'PM';h=h%12||12;return h+':'+pad(m)+' '+ap}
 const relClock=r=>clockOf(serveMin()+r);
@@ -802,8 +805,8 @@ function pgrid(){const f=$('#q').value.toLowerCase().trim(),L=P.filter(p=>!f||(p
 function calcHTML(k){const q=us()?'quarts':'liters';
  if(k=='salty')return `<div class="calc"><b>How much to add</b><div class="two" style="margin-top:8px"><div><label for="sv">How much is in the pot (${q})</label><input id="sv" type="number" min="0" step="0.5" value="2" inputmode="decimal"></div><div><label for="sl">How salty is it?</label><select id="sl"><option value=".2">A little too salty</option><option value=".35" selected>Clearly too salty</option><option value=".5">Way too salty</option></select></div></div><div class="res" id="sres"></div></div>`;
  if(k=='thin')return `<div class="calc"><b>Thickener math</b><div class="two" style="margin-top:8px"><div><label for="tv">Liquid to thicken (${us()?'cups':'liters'})</label><input id="tv" type="number" min="0" step="0.5" value="${us()?4:1}" inputmode="decimal"></div><div><label for="tk">It is a</label><select id="tk"><option value="1">Sauce or gravy</option><option value=".5">Soup or stew</option></select></div></div><div class="res" id="tres"></div></div>`;return''}
-function runCalc(){const sv=$('#sv');if(sv){const v=+sv.value||0,r=+$('#sl').value,add=v*r/(1-r),u=us()?'quarts':'liters';$('#sres').textContent=v?`Add about ${Math.round(add*10)/10} ${u} of unsalted liquid or ingredients. That cuts the salt by ${Math.round(r*100)}%.`:''}
- const tv=$('#tv');if(tv){const cups=(+tv.value||0)*(us()?1:4.23),tb=Math.round(cups*(+$('#tk').value)*2)/2;$('#tres').textContent=cups?`${tb} Tbsp cornstarch stirred into ${tb} Tbsp cold water. Or ${tb} Tbsp each of soft butter and flour, kneaded together.`:''}}
+function runCalc(){const sv=$('#sv');if(sv){const v=q(sv.value,1000),r=+$('#sl').value,add=v*r/(1-r),u=us()?'quarts':'liters';$('#sres').textContent=v?`Add about ${Math.round(add*10)/10} ${u} of unsalted liquid or ingredients. That cuts the salt by ${Math.round(r*100)}%.`:''}
+ const tv=$('#tv');if(tv){const cups=q(tv.value,1000)*(us()?1:4.23),tb=Math.round(cups*(+$('#tk').value)*2)/2;$('#tres').textContent=cups?`${tb} Tbsp cornstarch stirred into ${tb} Tbsp cold water. Or ${tb} Tbsp each of soft butter and flour, kneaded together.`:''}}
 function drawSave(){pgrid();const p=P.find(x=>x.k==S.save.cur),R=$('#res');
  if(!p){R.hidden=true;gz('saveSay','stern',`<b>Gerzsi:</b> Chef Tamás has one rule: the plate matters, not the recipe. Nobody asks how you got there.${S.saved?' Dishes saved with this so far: <b>'+S.saved+'</b>.':''}`);return}
  R.hidden=false;const n=p.fx.length,i=S.save.step,v=p.odds>=85?'Easy save':p.odds>=65?'Very likely saved':p.odds>=45?'Worth a try':'Plan B time',col=p.odds>=65?'var(--ok)':p.odds>=45?'var(--amber)':'var(--berry)',g=p.gear&&GEAR[p.gear];
@@ -823,25 +826,25 @@ function spoons(g,k){const tb=g/SALT[k][0],fr=v=>{const w=Math.floor(v+1e-9),f=M
 const hrs=h=>h<1?Math.round(h*60)+' min':h+' h';
 function clockD(d){return clockOf(d.getHours()*60+d.getMinutes())}
 function dayLbl(d,b){const n=Math.round((new Date(d).setHours(0,0,0,0)-new Date(b).setHours(0,0,0,0))/864e5);return n==0?'':n==1?' tomorrow':' in '+n+' days'}
-function brineTimes(){const B=S.brine,m=MEATS[B.meat],t=B.mode=='wet'?m[3]:m[4],a=new Date();if(B.st){const [h,mi]=B.st.split(':').map(Number);a.setHours(h,mi,0,0)}return{t,a,o1:new Date(a.getTime()+t[0]*36e5),o2:new Date(a.getTime()+t[1]*36e5)}}
-function drawBrine(){const B=S.brine,wet=B.mode=='wet';
+function brineTimes(){const B=S.brine,m=MEATS[B.meat]||MEATS[6],t=B.mode=='wet'?m[3]:m[4],a=new Date();if(B.st){const [h,mi]=B.st.split(':').map(Number);a.setHours(h,mi,0,0)}return{t,a,o1:new Date(a.getTime()+t[0]*36e5),o2:new Date(a.getTime()+t[1]*36e5)}}
+function drawBrine(){const B=S.brine;if(!MEATS[B.meat])B.meat=6;if(!SALT[B.salt])B.salt='dc';if(!SALT[B.cb])B.cb='ts';if(B.mode!='wet'&&B.mode!='dry')B.mode='wet';const wet=B.mode=='wet',mw=q(B.mw,500),wa=q(B.wa,500),ca=q(B.ca,2000),cw=q(B.cw,500);
  $$('#bmodes button').forEach(b=>b.classList.toggle('on',b.dataset.bm==B.tab));$('#bmake').hidden=B.tab!='make';$('#bcheck').hidden=B.tab!='check';
  $$('#meats .chip').forEach((b,i)=>b.classList.toggle('on',i==B.meat));$$('#modes button').forEach(b=>b.classList.toggle('on',b.dataset.m==B.mode));
  $('#mwl').textContent='Meat weight ('+(us()?'lb':'kg')+')';$('#wal').textContent='Water ('+(us()?'quarts':'liters')+')';$('#cwl').textContent='Water ('+(us()?'quarts':'liters')+')';
  const set=(id,v)=>{const e=$(id);if(document.activeElement!==e)e.value=v};set('#mw',B.mw);set('#wa',B.wa);set('#ca',B.ca);set('#cw',B.cw);$('#cu').value=B.cu;$('#cb').value=B.cb;
  $('#wbox').style.display=$('#whint').style.display=wet?'':'none';const p=$('#pc');if(wet){p.min=3;p.max=8;p.step=.5}else{p.min=.5;p.max=1.5;p.step=.1}p.value=B.pct;$('#sb').value=B.salt;$('#st').value=B.st;
- const meatG=(+B.mw||0)*(us()?453.6:1000),waterG=(+B.wa||0)*(us()?946:1000),g=wet?waterG*B.pct/100:meatG*B.pct/100;
+ const meatG=mw*(us()?453.6:1000),waterG=wa*(us()?946:1000),g=wet?waterG*B.pct/100:meatG*B.pct/100;
  $('#pcv').textContent=B.pct+'%';$('#pcl').textContent=wet?'Brine strength':'Salt as a share of the meat weight';
  $('#pch').textContent=wet?(B.pct>=7?'Strong brine. Stay at the short end of the time range.':B.pct<=4?'Mild brine. Use the long end of the time range.':'5% is the classic all-purpose brine: 50 g of salt per liter of water.'):(B.pct>1.2?'On the salty side. Good for big roasts, a lot for thin cuts.':'About 1% is a safe, well-seasoned default.');
  if(!(g>0)){$('#g').textContent='–';$('#sp').textContent=wet?'Enter the amount of water.':'Enter the meat weight.';$('#math').textContent='';$('#su').textContent='–'}
  else{$('#g').textContent=(g<20?r1(g):Math.round(g))+' g';$('#sp').textContent='about '+spoons(g,B.salt)+' of '+SALT[B.salt][1]+', or '+r1(g/28.35)+' oz';
-  $('#math').textContent=wet?`${B.wa} ${us()?'qt':'L'} water = ${Math.round(waterG)} g × ${B.pct}% = ${Math.round(g)} g salt`:`${B.mw} ${us()?'lb':'kg'} meat = ${Math.round(meatG)} g × ${B.pct}% = ${r1(g)} g salt, rubbed all over, uncovered on a rack in the fridge`;$('#su').textContent=wet?Math.round(g/2)+' g':'none needed'}
+  $('#math').textContent=wet?`${wa} ${us()?'qt':'L'} water = ${Math.round(waterG)} g × ${B.pct}% = ${Math.round(g)} g salt`:`${mw} ${us()?'lb':'kg'} meat = ${Math.round(meatG)} g × ${B.pct}% = ${r1(g)} g salt, rubbed all over, uncovered on a rack in the fridge`;$('#su').textContent=wet?Math.round(g/2)+' g':'none needed'}
  const T=brineTimes();$('#tm').textContent=hrs(T.t[0])+' to '+hrs(T.t[1]);$('#outw').textContent=clockD(T.o1)+dayLbl(T.o1,T.a)+' to '+clockD(T.o2)+dayLbl(T.o2,T.a);
  $('#saltBars').innerHTML=wet||g>0?Object.keys(SALT).map(k=>{const tb=g/SALT[k][0];return `<div class="barrow${k==B.salt?' sel':''}"><span>${SALT[k][1].replace(' or fine sea salt','')}</span><div class="b" style="width:${g>0?Math.max(14,Math.min(100,tb/(g/9)*100)):14}%">${g>0?spoons(g,k):''}</div></div>`}).join(''):'';
  $('#aroma').textContent=MEATS[B.meat][6];$('#toFire').hidden=!MEATS[B.meat][5];
  /* recipe check */
- const cg=(+B.ca||0)*(B.cu=='g'?1:B.cu=='tbsp'?SALT[B.cb][0]:SALT[B.cb][0]*16),cwg=(+B.cw||0)*(us()?946:1000),cp=cwg?cg/cwg*100:0;
- $('#cpct').textContent=cp?r1(cp)+'%':'–';$('#cver').textContent=!cp?'Enter the salt and the water.':cp<3?'Too weak to do much. It needs more salt.':cp<4.5?'Mild. Fine for a long soak, slow for a short one.':cp<=6.5?'Right in the classic range. Good recipe.':cp<=8?'Strong. Keep the time short and rinse before cooking.':'Far too strong for a brine. With this salt, the meat comes out salty.';
+ const cg=ca*(B.cu=='g'?1:B.cu=='tbsp'?SALT[B.cb][0]:SALT[B.cb][0]*16),cwg=cw*(us()?946:1000),cp=cwg?cg/cwg*100:0;
+ $('#cpct').textContent=cp?(cp>99?'99%+':r1(cp)+'%'):'–';$('#cver').textContent=!cp?'Enter the salt and the water.':cp<3?'Too weak to do much. It needs more salt.':cp<4.5?'Mild. Fine for a long soak, slow for a short one.':cp<=6.5?'Right in the classic range. Good recipe.':cp<=8?'Strong. Keep the time short and rinse before cooking.':'Far too strong for a brine. With this salt, the meat comes out salty.';
  $('#cmath').textContent=cp?`${Math.round(cg)} g salt in ${Math.round(cwg)} g water. With Diamond Crystal the same recipe is ${r1(cp*9/SALT[B.cb][0])}%, with table salt ${r1(cp*18/SALT[B.cb][0])}%.`:'';
  gz('brineSay',B.tab=='check'&&cp>8?'panic':g>0?'proud':'stern',B.tab=='check'?'<b>Gerzsi:</b> A cup is not a cup. Tell me which salt is in your cupboard and I will tell you what that recipe really makes.':'<b>Gerzsi:</b> Chef makes every apprentice work out the brine on paper. I am a beaver. I do not have paper. I have this.');
  $('#gearBrine').innerHTML=shop(['scale','tub','therm'].map(k=>[GEAR[k][0],GEAR[k][2],GEAR[k][1]]),'Search Amazon for brining gear');persist()}
@@ -869,7 +872,7 @@ function init(){
   if(d.cat){libCat=d.cat;$$('#cats .chip').forEach(c=>c.classList.toggle('on',c===t));drawLib()}
   else if(d.add)addDish(d.add);
   else if(d.del){S.dishes=S.dishes.filter(x=>x.id!=d.del);drawDishes();drawOut()}
-  else if(d.brine){const x=S.dishes.find(x=>x.id==d.brine),i=brineFor(x)-1;S.brine.meat=i;S.brine.tab='make';const m=MEATS[i];S.brine.mw=us()?m[1]:r1(m[1]*.4536);S.brine.wa=us()?m[2]:r1(m[2]*.946);location.hash='#brine'}
+  else if(d.brine){const x=S.dishes.find(x=>x.id==d.brine),i=x?brineFor(x)-1:-1;if(i<0){toast('Open the Brine Machine and pick the meat there');location.hash='#brine';return}S.brine.meat=i;S.brine.tab='make';const m=MEATS[i];S.brine.mw=us()?m[1]:r1(m[1]*.4536);S.brine.wa=us()?m[2]:r1(m[2]*.946);location.hash='#brine'}
   else if(d.rem){S.rems=S.rems.filter(r=>r.id!=d.rem);persist();drawHome()}
   else if(d.act=='svc'){svcOpen=true;loop()}
   else if(d.k){S.save={cur:d.k,step:0,all:false};drawSave();$('#res').scrollIntoView({behavior:'smooth',block:'start'})}
@@ -879,7 +882,7 @@ function init(){
   else if(d.m){if(d.m!=S.brine.mode){S.brine.mode=d.m;S.brine.pct=d.m=='wet'?5:1;drawBrine()}}
   else if(d.th){S.theme=d.th;applyTheme();drawSet();persist()}
   else if(d.open=='set'){e.preventDefault();drawSet();$('#setSheet').hidden=false}
-  else if(d.u){if(d.u!=S.unit){const B=S.brine,si=d.u=='si';B.mw=si?r1(B.mw*.4536):r1(B.mw/.4536);B.wa=si?r1(B.wa*.946):r1(B.wa/.946);B.cw=si?r1(B.cw*.946):r1(B.cw/.946);S.unit=d.u;drawSet();route()}}
+  else if(d.u){if(d.u!=S.unit){const B=S.brine,si=d.u=='si';B.mw=si?r1(q(B.mw,500)*.4536):r1(q(B.mw,500)/.4536);B.wa=si?r1(q(B.wa,500)*.946):r1(q(B.wa,500)/.946);B.cw=si?r1(q(B.cw,500)*.946):r1(q(B.cw,500)/.946);S.unit=d.u;drawSet();route()}}
   else if(t.id=='impSave'&&draft){S.mine=mine().filter(x=>x.name!=draft.name).concat([{...draft,cat:'mine',co:''}]);const nm=draft.name;draft=null;showDraft();$('#impUrl').value='';libCat='mine';$$('#cats .chip').forEach(c=>c.classList.toggle('on',c.dataset.cat=='mine'));drawLib();addDish(nm)}
   else if(t.id=='impNo'){draft=null;showDraft()}});
  $('#addBlank').onclick=()=>{S.dishes.push({id:uid++,name:'My dish',prep:10,cook:20,rest:0,where:'stove',temp:0,safe:0,src:''});drawDishes();drawOut();const el=$('#dishes details:last-child');el.open=true;const i=el.querySelector('input');i.focus();i.select()};
@@ -892,7 +895,7 @@ function init(){
  $('#go').onclick=startService;$('#svcEnd').onclick=endService;$('#miniBtn').onclick=()=>{svcOpen=true;loop()};
  $('#svcLate').onclick=()=>{S.live.serveAt+=5*60000;const m=(serveMin()+5)%1440;S.serve=pad(Math.floor(m/60))+':'+pad(m%60);persist();loop();toast('Everything moved 5 minutes later')};
  $('#svcSave').onclick=()=>{svcOpen=false;loop();location.hash='#save'};
- $('#copy').onclick=async e=>{const txt='Dinner at '+clockOf(serveMin())+'\n'+events().map(v=>relClock(v.t)+'  '+v.v.toUpperCase()+'  '+v.w+' ('+v.det+')').join('\n')+'\nMade with The Pass, gerzsi.com';try{await navigator.clipboard.writeText(txt);toast('Plan copied')}catch(_){toast('Copying is blocked here')}};
+ $('#copy').onclick=async e=>{const txt='Dinner at '+clockOf(serveMin())+'\n'+events().map(v=>relClock(v.t)+'  '+v.v.toUpperCase()+'  '+v.w+' ('+v.det+')').join('\n')+'\nMade with the Gerzsi app, gerzsi.com';try{await navigator.clipboard.writeText(txt);toast('Plan copied')}catch(_){toast('Copying is blocked here')}};
  /* save */
  $('#q').oninput=()=>{const L=pgrid();if(L.length==1&&S.save.cur!=L[0].k){S.save={cur:L[0].k,step:0,all:false};drawSave()}};
  $('#res').addEventListener('input',runCalc);
