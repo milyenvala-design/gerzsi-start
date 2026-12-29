@@ -415,3 +415,26 @@ function drawNew(){const el=$('#pnewBox');if(!el)return;const u=planUsed();if(!u
   else{pNewAsk=false;S.dishes=[];S.party=PDEF();pCat='';pDr=false;const q=$('#pq');if(q)q.value='';persist();track('new-party');drawParty();drawFind();toast(T('Cleared. Ready for the next party.'));const d=$('#pdate');if(d&&d.scrollIntoView)try{d.closest('.card').scrollIntoView({behavior:'smooth',block:'start'})}catch(_){}}});
  document.addEventListener('change',()=>setTimeout(drawNew,0));drawNew()}
 
+
+/* ---------- every visit starts with an empty plan. Plans are kept: "Save this party" at the end, "New party" by the date,
+   and whatever was open last time is kept by itself. Kept plans wait at the top as "Continue: ..." ---------- */
+Object.assign(I18N.hu,{"New party":"Új buli","Save this party":"Buli mentése","Saved. It waits at the top of this page.":"Elmentve. Az oldal tetején találod.","Continue: {x}":"Folytatás: {x}","No date yet":"még nincs dátum","New party started. The last one is saved at the top.":"Új buli indult. Az előzőt elmentettem, fent találod.","Your party is back.":"Visszatöltöttem a bulit.","Delete this saved party":"Mentett buli törlése"});
+Object.assign(I18N.de,{"New party":"Neue Party","Save this party":"Party speichern","Saved. It waits at the top of this page.":"Gespeichert. Du findest sie oben auf dieser Seite.","Continue: {x}":"Weiter: {x}","No date yet":"noch kein Datum","New party started. The last one is saved at the top.":"Neue Party gestartet. Die letzte ist oben gespeichert.","Your party is back.":"Deine Party ist wieder da.","Delete this saved party":"Gespeicherte Party löschen"});
+Object.assign(I18N.es,{"New party":"Nueva fiesta","Save this party":"Guardar esta fiesta","Saved. It waits at the top of this page.":"Guardada. La encuentras arriba en esta página.","Continue: {x}":"Continuar: {x}","No date yet":"sin fecha","New party started. The last one is saved at the top.":"Nueva fiesta. La anterior está guardada arriba.","Your party is back.":"Tu fiesta está de vuelta.","Delete this saved party":"Borrar esta fiesta guardada"});
+function keepList(){S.keep=(Array.isArray(S.keep)?S.keep:[]).filter(k=>k&&Array.isArray(k.dishes)&&k.party&&typeof k.party=='object').slice(0,8);return S.keep}
+function keepNow(auto){if(!planUsed())return false;const K=keepList(),sig=JSON.stringify([S.dishes.map(d=>d.name),S.party]);
+ S.keep=K.filter(k=>k.sig!=sig&&!(auto&&k.auto));S.keep.unshift({sig,auto:auto?1:0,dishes:S.dishes,party:S.party});S.keep=S.keep.slice(0,8);return true}
+function keepName(k){const n=k.dishes.length+((k.party.drinks||[]).length);return (k.party.date?String(k.party.date):T('No date yet'))+(n?' · '+n:'')}
+function drawKeep(){const el=$('#plastBox');if(el){const K=keepList();el.hidden=!K.length;
+  el.innerHTML=K.map((k,i)=>`<p class="pkeep"><button type="button" class="btn2" data-keep="${i}">${I('clock')}<span>${esc(T('Continue: {x}',{x:keepName(k)}))}</span></button><button type="button" class="px" data-keepdel="${i}" aria-label="${T('Delete this saved party')}">×</button></p>`).join('')}
+ const sv=$('#psaveBox');if(sv){const u=planUsed();sv.hidden=!u;sv.innerHTML=u?`<p class="pnewp"><button type="button" class="btn" id="psave" style="width:100%">${I('check')}<span>${T('Save this party')}</span></button></p>`:''}}
+(function(){let guest=false;try{guest=!!new URLSearchParams(location.search).get('bring')}catch(_){}
+ try{if(!guest&&!S.live&&!window.__keepPlan&&planUsed()){keepNow(1);S.dishes=[];S.party=PDEF();persist();if(typeof route=='function')route()}}catch(_){}
+ const dp=drawParty;drawParty=function(){dp.apply(this,arguments);drawKeep()};
+ const fresh=()=>{S.dishes=[];S.party=PDEF();pCat='';const q=$('#pq');if(q)q.value=''};
+ document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('#psave,#pnew2,[data-keep],[data-keepdel]');if(!t){setTimeout(drawKeep,0);return}
+  if(t.id=='psave'){if(keepNow(0)){persist();track('save-party');drawKeep();toast(T('Saved. It waits at the top of this page.'))}}
+  else if(t.id=='pnew2'){if(keepNow(1)){fresh();persist();track('new-party');drawParty();drawFind();toast(T('New party started. The last one is saved at the top.'))}else{const d=$('#pdate');if(d)d.focus()}}
+  else if(t.dataset.keepdel!=null){keepList().splice(+t.dataset.keepdel,1);persist();drawKeep()}
+  else{const K=keepList(),k=K[+t.dataset.keep];if(!k)return;K.splice(+t.dataset.keep,1);keepNow(1);S.dishes=k.dishes.map(d=>({...d,id:uid++}));S.party=k.party;persist();track('last-party');drawParty();drawFind();toast(T('Your party is back.'))}});
+ document.addEventListener('change',()=>setTimeout(drawKeep,0));drawKeep()})();
