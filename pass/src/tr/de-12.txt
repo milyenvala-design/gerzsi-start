@@ -1,0 +1,6 @@
+1190|Deine Favoriten:
+1191|{x} zu den Favoriten hinzufügen
+1192|{x} aus den Favoriten entfernen
+1193|{x} ist jetzt ein Favorit. Beim nächsten Mal wartet es unter der Suche.
+1194|{x} ist kein Favorit mehr
+1195|Alle {n} zeigen

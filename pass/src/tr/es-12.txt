@@ -1,0 +1,6 @@
+1190|Tus favoritos:
+1191|Añadir {x} a favoritos
+1192|Quitar {x} de favoritos
+1193|{x} ya es favorito. La próxima vez te espera debajo del buscador.
+1194|{x} ya no es favorito
+1195|Ver los {n}

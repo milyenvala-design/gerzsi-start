@@ -1,0 +1,6 @@
+1190|Kedvenceid:
+1191|{x}: legyen kedvenc
+1192|{x}: ne legyen kedvenc
+1193|{x} mostantól kedvenc. Legközelebb a kereső alatt vár.
+1194|{x} már nem kedvenc
+1195|Mutasd mind ({n})

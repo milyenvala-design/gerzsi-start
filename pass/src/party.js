@@ -136,10 +136,19 @@ function drawFind(){const el=$('#pres');if(!el)return;const {L,raw}=findAll(),p=
  if(!raw&&!pCat){el.innerHTML='';el.hidden=true;return}el.hidden=false;
  el.innerHTML=L.slice(0,60).map(x=>`<button type="button" data-padd="${esc(x.name)}" data-kind="${x.kind}" class="${on.has(x.name)?'has':''}">${I(on.has(x.name)?'check':'plus')}<span>${esc(T(x.name))}<small>${esc(x.sub)}</small></span></button>`).join('')||`<p class="fine" style="grid-column:1/-1">${T('Nothing by that name. Try one word, like "chicken" or "punch". You can add your own dish on the <a href="#fire">timeline</a>.')}</p>`}
 
+/* ---------- favourites: a star on the menu row, the starred ones wait under the search ---------- */
+const favs=()=>{if(!Array.isArray(S.favs))S.favs=[];return S.favs};
+const favKind=n=>DRINKS.some(d=>d.name==n)?'drink':(LIB.some(x=>x.name==n)||mine().some(x=>x.name==n))?'food':'';
+const favBtn=n=>{const on=favs().includes(n);return `<button type="button" class="pf${on?' on':''}" data-pfav="${esc(n)}" aria-pressed="${on}" aria-label="${esc(T(on?'Remove {x} from favorites':'Add {x} to favorites',{x:T(n)}))}">${on?'\u2605':'\u2606'}</button>`};
+let favAll=false;
+function drawFav(){const el=$('#pfav');if(!el)return;const p=party(),on=new Set(S.dishes.map(d=>d.name).concat(p.drinks)),L=favs().filter(n=>favKind(n)&&!on.has(n));
+ if(!L.length){el.hidden=true;el.innerHTML='';return}el.hidden=false;const cut=!favAll&&L.length>6?L.slice(0,5):L;
+ el.innerHTML=`<span class="pfl">${T('Your favorites:')}</span>`+cut.map(n=>`<button type="button" class="chip" data-padd="${esc(n)}" data-kind="${favKind(n)}" data-fav="1"><span aria-hidden="true">\u2605</span>${esc(T(n))}</button>`).join('')+(cut.length<L.length?`<button type="button" class="chip pfm" id="pfavAll">${T('Show all {n}',{n:L.length})}</button>`:'')}
+
 /* ---------- menu ---------- */
 function drawMenu(){const el=$('#pmenu');if(!el)return;const p=party(),{n}=guests(),dp=drinkPlan();
- const food=S.dishes.map(d=>`<div class="prow"><span class="pt">${I((WHERE[d.where]||WHERE.none)[1])}</span><span class="pn">${esc(T(d.name))}<small>${dur(d.prep+d.cook+d.rest)}${AHEAD[d.name]?' · '+T('can be started the day before'):''}</small></span><button type="button" class="px" data-pdel="${d.id}" aria-label="${T('Remove')} ${esc(T(d.name))}">×</button></div>`).join('');
- const drinks=dp.map(o=>`<details class="prow pd"><summary><span class="pt k">${I('leaf')}</span><span class="pn">${esc(T(o.d.name))}<small>${T('{n} servings',{n:o.n})} · ${T(o.d.glass)}${o.d.alc?'':' · '+T('no alcohol')}</small></span><button type="button" class="px" data-pdrop="${esc(o.d.name)}" aria-label="${T('Remove')} ${esc(T(o.d.name))}">×</button></summary><p class="fine">${esc(T(o.d.how))}</p></details>`).join('');
+ const food=S.dishes.map(d=>`<div class="prow"><span class="pt">${I((WHERE[d.where]||WHERE.none)[1])}</span><span class="pn">${esc(T(d.name))}<small>${dur(d.prep+d.cook+d.rest)}${AHEAD[d.name]?' · '+T('can be started the day before'):''}</small></span>${favBtn(d.name)}<button type="button" class="px" data-pdel="${d.id}" aria-label="${T('Remove')} ${esc(T(d.name))}">×</button></div>`).join('');
+ const drinks=dp.map(o=>`<details class="prow pd"><summary><span class="pt k">${I('leaf')}</span><span class="pn">${esc(T(o.d.name))}<small>${T('{n} servings',{n:o.n})} · ${T(o.d.glass)}${o.d.alc?'':' · '+T('no alcohol')}</small></span>${favBtn(o.d.name)}<button type="button" class="px" data-pdrop="${esc(o.d.name)}" aria-label="${T('Remove')} ${esc(T(o.d.name))}">×</button></summary><p class="fine">${esc(T(o.d.how))}</p></details>`).join('');
  const W=[];
  if(!n)W.push([T('How many are coming? The list needs a number.'),1]);
  if(p.veg&&S.dishes.length){const v=S.dishes.filter(d=>MEATLESS.has(d.name));if(!v.length)W.push([T('Nothing on the menu is meatless. Add one dish your vegetarian guests can make a meal of, like {d}.',{d:T(MEATLESS_MAIN[0])}),1]);else if(!v.some(d=>MEATLESS_MAIN.includes(d.name)||/dip|pizza|pasta|mac/i.test(d.name)))W.push([T('Only side dishes are meatless. Make one of them big enough to be a meal.'),0])}
@@ -193,7 +202,7 @@ function drawPGear(){const el=$('#pgear');if(!el)return;const all=[];const push=
 
 function drawParty(){const p=party();const set=(id,v)=>{const e=$('#'+id);if(e&&document.activeElement!==e)e.value=v};
  set('pdate',p.date);set('pserve',S.serve);set('pad',p.ad);set('pkid',p.kid);const ts=$('#ptheme');if(ts){if(!ts.options.length||ts.dataset.l!=lang()){ts.dataset.l=lang();ts.innerHTML='<option value="">'+T('No theme')+'</option>'+Object.keys(TGROUP).map(g=>`<optgroup label="${T(TGROUP[g])}">${THEMES.filter(t=>t.g==g).map(t=>`<option value="${t.k}">${esc(T(t.n))}</option>`).join('')}</optgroup>`).join('')}if(document.activeElement!==ts)ts.value=p.theme}const v=$('#pveg');if(v)v.checked=p.veg;
- applyStatic();drawFind();drawMenu();drawShop();drawCount();drawPGear();drawIdeas();drawTheme();if(S.dishes.length+p.drinks.length){track('menu',1);if(guests().n)track('list',1)}if(p.theme)track('theme',1);if(p.date)track('date',1);
+ applyStatic();drawFind();drawFav();drawMenu();drawShop();drawCount();drawPGear();drawIdeas();drawTheme();if(S.dishes.length+p.drinks.length){track('menu',1);if(guests().n)track('list',1)}if(p.theme)track('theme',1);if(p.date)track('date',1);
  $('#remCard').hidden=!S.rems.length;$('#rems').innerHTML=S.rems.sort((a,b)=>a.at-b.at).map(r=>{const d=new Date(r.at),dd=Math.round((new Date(r.at).setHours(0,0,0,0)-new Date().setHours(0,0,0,0))/864e5);return `<div class="rem"><span><b>${clockOf(d.getHours()*60+d.getMinutes())}${dd==0?' today':dd==1?' tomorrow':dd>1?' in '+dd+' days':' (past)'}</b> · ${esc(r.label)}</span><button class="btn3" type="button" data-rem="${r.id}">${T('Remove')}</button></div>`}).join('');
  const n=guests().n,c=S.dishes.length+p.drinks.length;
  gz('partySay',!c?'stern':'proud','<b>Gerzsi:</b> '+(!c?T('Tell me who is coming and what you want to serve. I do the counting, you do the hosting.'):T('Guests: {n}. On the menu: {c}. The list is below, and nobody runs out of ice on my watch.',{n,c})))}
@@ -214,7 +223,9 @@ V.home=()=>drawParty();
   if(d.pcat){pCat=pCat==d.pcat?'':d.pcat;const i=$('#pq');if(i)i.value='';drawFind()}
   else if(t.id=='pcatDr'){pDr=!pDr;if(!pDr&&PDR.includes(pCat))pCat='';if(pDr)track('cat-drinks',1);drawFind()}
   else if(d.pactmore){const k=P().theme;ACTOFF[k]=(ACTOFF[k]||0)+3;drawTheme();track('acts-more')}
-  else if(d.padd){const p=P();if(d.kind=='drink'){if(p.drinks.includes(d.padd)){p.drinks=p.drinks.filter(x=>x!=d.padd);toast(T('{x} is off the menu',{x:T(d.padd)}))}else{p.drinks.push(d.padd);toast(T('{x} is on the menu',{x:T(d.padd)}))}}
+  else if(d.pfav){e.preventDefault();const f=favs(),i=f.indexOf(d.pfav);if(i<0){f.push(d.pfav);track('fav',1);toast(T('{x} is a favorite. Next time it waits under the search.',{x:T(d.pfav)}))}else{f.splice(i,1);toast(T('{x} is no longer a favorite',{x:T(d.pfav)}))}upd()}
+  else if(t.id=='pfavAll'){favAll=true;drawFav()}
+  else if(d.padd){if(d.fav)track('fav-add',1);const p=P();if(d.kind=='drink'){if(p.drinks.includes(d.padd)){p.drinks=p.drinks.filter(x=>x!=d.padd);toast(T('{x} is off the menu',{x:T(d.padd)}))}else{p.drinks.push(d.padd);toast(T('{x} is on the menu',{x:T(d.padd)}))}}
    else{const has=S.dishes.find(x=>x.name==d.padd);if(has){S.dishes=S.dishes.filter(x=>x!==has);toast(T('{x} is off the menu',{x:T(d.padd)}))}else{const x=fromLib(d.padd);if(x){S.dishes.push(x);toast(T('{x} is on the menu',{x:T(d.padd)}))}}}upd()}
   else if(d.pdel){S.dishes=S.dishes.filter(x=>x.id!=d.pdel);upd()}
   else if(d.pdrop){e.preventDefault();const p=P();p.drinks=p.drinks.filter(x=>x!=d.pdrop);upd()}

@@ -1188,5 +1188,11 @@
 "The menu, the date, the guest list and the ticks are cleared. Your own recipes stay.",
 "Yes, clear it",
 "Keep it",
-"Cleared. Ready for the next party."
+"Cleared. Ready for the next party.",
+"Your favorites:",
+"Add {x} to favorites",
+"Remove {x} from favorites",
+"{x} is a favorite. Next time it waits under the search.",
+"{x} is no longer a favorite",
+"Show all {n}"
 ]
