@@ -53,3 +53,14 @@ details.ideas[open]>summary .chev{transform:rotate(90deg)}details.ideas .chev{ma
 .brow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}.brow small{display:block;opacity:.7;font-size:14px}.brow a{display:inline-block;margin-top:4px;font-size:14.5px;font-weight:600;color:var(--pine)}
 .brow .btaken{opacity:.55;font-weight:600;white-space:nowrap}.brow .bmine{color:var(--pine);font-weight:700;white-space:nowrap}.brow .btn2{flex:none;max-width:52%}
 .bcta{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);text-align:center}.bcta .btn{margin-top:10px;width:100%}
+
+.klist{display:grid;gap:8px;margin-top:10px}.kbtn{text-align:left;padding:14px 16px;border-radius:16px;background:var(--soft);color:var(--ink);font-weight:600;font-size:16px;min-height:52px}
+.ksec{margin-top:14px}.ksec h3{margin:0 0 4px}.ksec p{font-size:17px;line-height:1.45}
+.kvote{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px}.kvote span{font-weight:700;margin-right:4px}.kvote .btn2{min-height:44px;padding:10px 16px}
+#pkidsCard .btn{width:100%}
+.kread{color:var(--pine);font-weight:600;text-decoration:underline;text-underline-offset:3px}.knote{margin-top:10px}
+.tq{margin-top:14px;font-size:20px;text-transform:none;letter-spacing:0;color:var(--ink)}
+.trow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 0;border-top:1px solid var(--line)}.trow:first-of-type{margin-top:12px}.trow b{font-size:17px}.trow small{display:block;opacity:.65;font-size:14px}.trow .btn2{flex:none;min-height:44px;padding:10px 16px;font-size:14.5px}
+#tView .btn{width:100%}
+@media(max-width:899px){.nav a{font-size:10.5px;padding:7px 2px}}
+body:not(.kon) .nav a[data-tab="kids"],body:not(.kon) #pkidsCard{display:none}
