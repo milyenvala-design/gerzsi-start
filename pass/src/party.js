@@ -119,7 +119,7 @@ function applyStatic(){$$('[data-t]').forEach(e=>{if(!e.dataset.t)e.dataset.t=e.
  document.documentElement.lang=lang();
  let s=$('#plang');if(!s){s=document.createElement('select');s.id='plang';s.setAttribute('aria-label','Language');document.body.appendChild(s);
   s.addEventListener('change',()=>{S.lang=s.value;if(S.lang!='en')S.unit='si';track('lang-'+S.lang,1);persist();route();drawIdeas()})}
- const lk=S.huOn?'1':'0';if(s.dataset.k!=lk){s.dataset.k=lk;s.innerHTML=LANGS.map(l=>`<option value="${l[0]}">\u{1F310} ${l[1]}</option>`).join('')}
+ const lk=S.huOn?'1':'0';if(s.dataset.k!=lk){s.dataset.k=lk;s.innerHTML=LANGS.filter(l=>l[0]!='hu'||S.huOn).map(l=>`<option value="${l[0]}">\u{1F310} ${l[1]}</option>`).join('')}
  s.value=lang()}
 
 /* ---------- search ---------- */
@@ -226,7 +226,7 @@ V.home=()=>drawParty();
  const ys=$('#ySheet');if(ys)ys.addEventListener('click',e=>{if(e.target.id=='ySheet')ys.hidden=true});
  const ra=$('#resetAll');if(ra)ra.addEventListener('click',()=>{S.party=PDEF();persist();route()});
  addEventListener('hashchange',()=>setTimeout(drawIdeas,0));
- if(S.lang=='hu')S.huOn=1;if(!S.lang){const n=(navigator.language||'en').slice(0,2).toLowerCase();S.lang=I18N[n]?n:'en';if(S.lang!='en')S.unit='si'}
+ if(S.lang=='hu')S.huOn=1;if(!S.lang)S.lang='en'
  party();route();drawIdeas();track('open',1);try{if(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform())track('open-android',1)}catch(_){}
 })();
 
