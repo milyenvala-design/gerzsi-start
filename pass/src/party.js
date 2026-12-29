@@ -83,6 +83,9 @@ function drawIdeas(){const box=(id,title,k,ph)=>{const el=$('#'+id);if(!el)retur
  box('pi4','For the evening: music, games, take-home boxes','evening','Search Amazon: games, speaker, favors…');
  $$('.view').forEach(v=>{if(v.id=='v-home'||v.id=='v-kids'||v.id=='v-toys')return;const w=v.querySelector('.wrap');if(!w)return;let c=w.querySelector('.pany');if(!c){c=document.createElement('div');c.className='card pany';w.appendChild(c)}
   c.innerHTML='<h2>'+T('For the party, not the kitchen')+'</h2><p class="fine" style="margin:4px 0 10px">'+T('Tablecloth, decorations, something to wear. Search for anything that is still missing.')+'</p>'+ideaShop(IDEAS.any(),'Search Amazon for anything')})}
+/* things to do: the theme's own ideas first, then the 32 that fit any party; three at a time */
+const ACTOFF={};
+function actList(t){const r=(THEMES.indexOf(t)*5)%ACTS_ANY.length,all=t.a.concat(ACTS_ANY.slice(r),ACTS_ANY.slice(0,r)),o=(ACTOFF[t.k]||0)%all.length;return [0,1,2].map(i=>all[(o+i)%all.length])}
 function drawTheme(){const el=$('#pthemeCard');if(!el)return;const p=party(),t=THEME(p.theme);if(!t){el.hidden=true;el.innerHTML='';return}el.hidden=false;
  const on=new Set(S.dishes.map(d=>d.name).concat(p.drinks)),kind=n=>DRINKS.some(d=>d.name==n)?'drink':'food';
  const open=new Set($$('#pthemeCard details[open]').map(d=>d.dataset.k));
@@ -91,7 +94,8 @@ function drawTheme(){const el=$('#pthemeCard');if(!el)return;const p=party(),t=T
  ${p.customs?`<p style="margin-top:10px">${esc(T(t.c))}</p>`:''}
  <h3>${T('Goes on the table')}</h3><div class="chips">${t.m.map(n=>`<button type="button" class="chip${on.has(n)?' on':''}" data-padd="${esc(n)}" data-kind="${kind(n)}">${I(on.has(n)?'check':'plus')}${esc(T(n))}</button>`).join('')}</div>
  <p class="fine" style="margin-top:8px">${T('Tap to put it on the menu. The shopping list picks up the ingredients.')}</p>
- <h3>${T('Things to do together')}</h3>${t.a.map(x=>`<div class="act"><b>${esc(T(x[0]))}</b><span>${esc(T(x[1]))}${x[2]?` <a href="${AMZ(x[2])}" target="_blank" rel="sponsored noopener">${T('Find it on Amazon')}</a>`:''}</span></div>`).join('')}
+ <h3>${T('Things to do together')}</h3>${actList(t).map(x=>`<div class="act"><b>${esc(T(x[0]))}</b><span>${esc(T(x[1]))}${x[2]?` <a href="${AMZ(x[2])}" target="_blank" rel="sponsored noopener">${T('Find it on Amazon')}</a>`:''}</span></div>`).join('')}
+ <p style="margin-top:10px"><button type="button" class="btn2" data-pactmore="1">${T('Another three')}</button></p>
  <details class="ideas" data-k="s"${open.has('s')?' open':''}><summary>${I('plus')}${T('What it takes: accessories and tools')}${I('chev').replace('class="ic"','class="ic chev"')}</summary>${ideaShop(t.s,'Search Amazon for this theme')}</details>
  <details class="ideas" data-k="g"${open.has('g')?' open':''}><summary>${I('plus')}${T('Gifts and take-homes')}${I('chev').replace('class="ic"','class="ic chev"')}</summary>${ideaShop(t.gift,'Search Amazon for a gift')}</details>`}
 
@@ -202,6 +206,7 @@ V.home=()=>drawParty();
   else if(d.done){if(t.checked)P().done[d.done]=1;else delete P().done[d.done];t.closest('.pl').classList.toggle('got',t.checked);persist()}});
  document.addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t)return;const d=t.dataset;
   if(d.pcat){pCat=pCat==d.pcat?'':d.pcat;const i=$('#pq');if(i)i.value='';drawFind()}
+  else if(d.pactmore){const k=P().theme;ACTOFF[k]=(ACTOFF[k]||0)+3;drawTheme();track('acts-more')}
   else if(d.padd){const p=P();if(d.kind=='drink'){if(p.drinks.includes(d.padd)){p.drinks=p.drinks.filter(x=>x!=d.padd);toast(T('{x} is off the menu',{x:T(d.padd)}))}else{p.drinks.push(d.padd);toast(T('{x} is on the menu',{x:T(d.padd)}))}}
    else{const has=S.dishes.find(x=>x.name==d.padd);if(has){S.dishes=S.dishes.filter(x=>x!==has);toast(T('{x} is off the menu',{x:T(d.padd)}))}else{const x=fromLib(d.padd);if(x){S.dishes.push(x);toast(T('{x} is on the menu',{x:T(d.padd)}))}}}upd()}
   else if(d.pdel){S.dishes=S.dishes.filter(x=>x.id!=d.pdel);upd()}

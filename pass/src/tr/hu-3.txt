@@ -1,0 +1,65 @@
+1029|Két igaz, egy hamis
+1030|Mindenki mond magáról három dolgot, az egyik kitalált. Az asztal szavaz. A saját nagybátyádról is megtudsz ezt-azt.
+1031|Kinek a száma ez?
+1032|Érkezés előtt minden vendég küld egy számot. Este ezek szólnak, és ki kell találni, melyiket ki választotta.
+1033|Találd ki a fűszert
+1034|Öt kis tálka, csukott szem, mindegyikbe egy szippantás. A fahéj könnyű. A római kömény és a kömény között barátságok mennek tönkre.
+1035|Vakkóstoló
+1036|Három kóla, három csoki vagy három sajt, a számok az aljukon. Mindenki leírja a kedvencét, csak utána derül ki, melyik mi.
+1037|Mindenki egy fotót
+1038|Az instant fényképező egyszer körbemegy. Minden vendég pontosan egy képet készít, és mind a hűtőre kerül.
+1039|A hosszú rajz
+1040|Papír az egész asztalon, középen egy pohár ceruza. Desszertre az este térképe lesz belőle.
+1041|Ki vagyok én?
+1042|Mindenki homlokán egy cetli egy híres névvel. Csak igen-nem kérdés jöhet.
+1043|Papírrepülő-verseny
+1044|Mindenki kap egy lapot, öt perc hajtogatás, egy dobás a folyosón. A leghosszabb repülés nyer.
+1045|Kártyavár
+1046|Kétfős csapatok, csapatonként egy pakli, három perc. Az nyer, akié a legmagasabb, amikor megszólal az óra.
+1047|Körbemese
+1048|Valaki elkezd egy mesét egy mondattal, a következő hozzátesz egyet. A vége mindig valahol egy sárkánynál van.
+1049|Köszöntő kör
+1050|Desszert előtt mindenki a bal oldali szomszédjára emeli a poharát, és mond róla egy jót. A rövid is számít.
+1051|Konyhai karaoke
+1052|A fakanál a mikrofon. Mindenki egy dalt énekel, a refrénbe az egész asztal beszáll.
+1053|Desszert, ahogy te szereted
+1054|Sima fagyi vagy sima piskóta és nyolcféle feltét tálkákban. Mindenki összerakja a magáét, a gyerekek kezdik.
+1055|Ismerd fel a dalt
+1056|Egy dal első öt másodperce szól. Aki megmondja a címét, azé a pont. A régi köröket a nagyszülők nyerik, az újakat a gyerekek.
+1057|A babos üveg
+1058|Egy üveg szárazbab az asztalon. Mindenki leírja, szerinte hány szem van benne, a legközelebbi tipp viszi a díjat.
+1059|Bingó abból, ami úgyis megtörténik
+1060|Készíts kártyákat olyasmiből, ami mindig megesik: valaki kiönt valamit, valaki megint elmeséli a horgászos történetet. Az első teli sor nyer.
+1061|Zseblámpás séta
+1062|Sötétedés után mindenki fog egy zseblámpát, és megy egy kört a ház körül. A gyerekek vezetnek.
+1063|Tűz és pillecukor
+1064|Tűzrakó tál a kertben, pálcák és pillecukor. Senki nem nézi a telefonját, amíg sül valami a pálcáján.
+1065|Karikadobás a kertben
+1066|Üvegek egy rekeszben és pár kötélkarika. Két perc alatt kész, aztán egy órán át játsszák.
+1067|Mozi a szabad ég alatt
+1068|Lepedő a falon vagy vászon a kertben, pokrócok a füvön. Akkor indul, amikor besötétedik.
+1069|Kirakó a kisasztalon
+1070|Hagyj kint egy félig kész kirakót. Az emberek odasétálnak, betesznek öt darabot, és beszélgetni kezdenek.
+1071|Tanítsd meg a játékodat
+1072|Minden család ismer egy kártyajátékot, amit a többiek nem. Ma este egy vendég megtanítja a sajátját.
+1073|Emlékek üvege
+1074|Mindenki felír egy cetlire egy jó emléket az idei évből. Olvassátok fel őket, az üveg pedig megmarad a következő alkalomra.
+1075|Találd ki, ki készítette
+1076|Ha többen hoznak ételt, szám kerüljön rájuk, ne név. Előbb találd ki, ki főzte, aztán kérd el a receptet.
+1077|A kis segítők étterme
+1078|A gyerekek jegyzettömbbel felveszik a desszertrendelést, és ki is viszik. Nagyon komolyan veszik.
+1079|Lufiröpi
+1080|Egy madzag a nappalin keresztül és egy lufi. Ha mindenki a földön ül, minden korosztálynak egyforma az esélye.
+1081|Forró krumpli, igazi krumplival
+1082|Szól a zene, egy krumpli jár körbe. Akinél a zene megállásakor van, kiesik. A krumpli holnap megy a levesbe.
+1083|Kvíz rólunk
+1084|Tíz kérdés a családról vagy a társaságról: ki hol született, kinek melyik nyaraláson robbant le az autója. A házigazda előző nap megírja.
+1085|Rajzold le, találd ki
+1086|Egy ember rajzol, a csapata találgat, szavanként egy perc. Minél rosszabb a rajz, annál jobb az este.
+1087|Kockadobás a mosogatásért
+1088|Mindenki dob. A legkisebb mosogat, a második legkisebb törölget. A kockával senki nem vitatkozik.
+1089|Dominósor
+1090|Állítsátok fel együtt a padlón végig, és egyvalaki meglökheti. Az igazi játék az, hogy baleset nélkül érjetek a végére.
+1091|Dugd el a fakanalat
+1092|Egy fakanál el van dugva a szobában, a gyerekek addig kint várnak. Keresés közben mondjátok nekik: hideg, meleg.
+1093|Másik három
