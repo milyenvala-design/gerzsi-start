@@ -48,7 +48,7 @@ const IDEAS={
  any:()=>[['Tablecloth',th()+'tablecloth','For the table'],['Decorations',th()+'party decorations','For the room'],['Something to wear',th()+'party outfit','For you']]};
 function ideaShop(items,ph){return `<div class="shop"><div class="gear">${items.map(n=>`<a href="${AMZ(amzQ(T(n[0]),n[1]))}" target="_blank" rel="sponsored noopener">${I('cart')}<div>${T(n[0])}<span>${T(n[2])}</span></div></a>`).join('')}</div>${shipNote()}
 <form class="amz">${I('search')}<input type="search" placeholder="${T(ph||'Missing something else? Search Amazon')}" aria-label="${T('Search Amazon')}"><button class="btn2" type="submit">${T('Search')}</button></form>
-<p class="fine" style="margin-top:8px">${lang()=='en'?'Amazon search links. As an Amazon Associate, gerzsi.com earns from qualifying purchases.':T('Amazon search links.')}</p></div>`}
+<p class="fine" style="margin-top:8px">${amzEarns()&&AMZNOTE[lang()]?AMZNOTE[lang()]:T('Amazon search links.')}</p></div>`}
 function drawIdeas(){const box=(id,title,k,ph)=>{const el=$('#'+id);if(!el)return;const open=el.querySelector('details')?.open;el.innerHTML=`<details class="ideas"${open?' open':''}><summary>${I('plus')}${T(title)}${I('chev').replace('class="ic"','class="ic chev"')}</summary>${ideaShop(IDEAS[k](),ph)}</details>`};
  box('pi1','Set the scene: tablecloth, decorations, outfit','scene','Search Amazon: balloons, banner, dress…');
  box('pi2','Dress the table: napkins, plates, place cards','table','Search Amazon: runner, candles, cups…');
