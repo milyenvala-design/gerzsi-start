@@ -1171,5 +1171,15 @@
 "Before the first guest arrives, put out a drink and something small to eat. Nobody should wait hungry.",
 "Made by Chef Tamás and Gerzsi the beaver at <a href=\"https://gerzsi.com/?utm_source=tools&utm_campaign=gerzsi-app\">gerzsi.com</a>.",
 "Cook times vary by oven, pan and size. Use a thermometer for meat and poultry. Brining times are common ranges for the fridge.",
-"The app counts anonymous totals, like how often it is opened. No cookies, nothing about you."
+"The app counts anonymous totals, like how often it is opened. No cookies, nothing about you.",
+"Privacy",
+"No account and no cookies. The app never asks for your name, email, location, contacts or photos.",
+"Your plan stays on this device: the menu, the number of guests, prices and ticks. Clear the app's data and it is gone.",
+"The app counts anonymous totals, such as how often it is opened or how many lists are made. A free counter service (Abacus) keeps the numbers. Like every web request, the call shows that service your internet address. The app adds nothing about you.",
+"An invitation link carries what you typed for the party: date, time, place and the list of things to bring. Whoever has the link can read it. Who brings what is counted without names.",
+"To load a recipe from a web address, the app may pass that address to a reader service (r.jina.ai, allorigins.win or codetabs.com) that fetches the page.",
+"Amazon links open Amazon with our partner code. From there Amazon's own privacy notice applies. The fonts load from Google Fonts.",
+"The feedback form is on gerzsi.com. What you write there, and your email if you give it, goes to Chef Tamás.",
+"Questions? Write to us.",
+"Updated: {d}"
 ]

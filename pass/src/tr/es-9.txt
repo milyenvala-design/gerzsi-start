@@ -1,0 +1,10 @@
+1173|Privacidad
+1174|Sin cuenta y sin cookies. La app nunca te pide tu nombre, tu correo, tu ubicación, tus contactos ni tus fotos.
+1175|Tu plan se queda en este dispositivo: el menú, el número de invitados, los precios y las marcas. Si borras los datos de la app, desaparece.
+1176|La app cuenta totales anónimos, por ejemplo cuántas veces se abre o cuántas listas se hacen. Un servicio de contador gratuito (Abacus) guarda los números. Como en cualquier petición web, la llamada muestra a ese servicio tu dirección de internet. La app no añade nada sobre ti.
+1177|El enlace de la invitación lleva lo que escribiste para la fiesta: fecha, hora, lugar y la lista de cosas para traer. Quien tenga el enlace puede leerlo. Quién trae qué se cuenta sin nombres.
+1178|Para cargar una receta desde una dirección web, la app puede pasar esa dirección a un servicio de lectura (r.jina.ai, allorigins.win o codetabs.com) que descarga la página.
+1179|Los enlaces de Amazon abren Amazon con nuestro código de afiliado. A partir de ahí se aplica el aviso de privacidad de Amazon. Las fuentes se cargan desde Google Fonts.
+1180|El formulario de opinión está en gerzsi.com. Lo que escribas allí, y tu correo si lo das, le llega al chef Tamás.
+1181|¿Preguntas? Escríbenos.
+1182|Actualizado: {d}

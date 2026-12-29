@@ -17,3 +17,4 @@ Rebuild after changing anything in pass/src:
     node pass/src/test/allergy2.test.js pass/index.html  # allergy marks on the shopping list, in the sent list, the request to guests, the guest view
     node pass/src/test/shell.test.js pass/index.html     # Kids card folds (three later parts closed), header + side menu + settings sheet in all four languages
     node pass/src/test/home-trim.test.js pass/index.html # Party step 3: one line while the menu is empty, loss explanation folded; footer in four languages; "before the first guest" job in the countdown
+    node pass/src/test/back.test.js pass/index.html      # Back button and gesture: closes sheets, steps back in Kids and Toys, Android App-plugin listener; Privacy sheet in four languages

@@ -1,0 +1,10 @@
+1173|Datenschutz
+1174|Kein Konto und keine Cookies. Die App fragt nie nach deinem Namen, deiner E-Mail-Adresse, deinem Standort, deinen Kontakten oder Fotos.
+1175|Dein Plan bleibt auf diesem Gerät: das Menü, die Zahl der Gäste, Preise und Häkchen. Wenn du die Daten der App löschst, ist er weg.
+1176|Die App zählt anonyme Summen, zum Beispiel wie oft sie geöffnet wird oder wie viele Listen entstehen. Ein kostenloser Zähldienst (Abacus) speichert die Zahlen. Wie bei jeder Web-Anfrage sieht dieser Dienst dabei deine Internetadresse. Die App fügt nichts über dich hinzu.
+1177|Ein Einladungslink enthält, was du für die Feier eingetragen hast: Datum, Uhrzeit, Ort und die Liste der Dinge zum Mitbringen. Wer den Link hat, kann das lesen. Wer was mitbringt, wird ohne Namen gezählt.
+1178|Um ein Rezept von einer Webadresse zu laden, kann die App diese Adresse an einen Lesedienst (r.jina.ai, allorigins.win oder codetabs.com) weitergeben, der die Seite abruft.
+1179|Amazon-Links öffnen Amazon mit unserem Partnercode. Ab dort gilt die Datenschutzerklärung von Amazon. Die Schriften werden von Google Fonts geladen.
+1180|Das Feedback-Formular liegt auf gerzsi.com. Was du dort schreibst, und deine E-Mail-Adresse, falls du sie angibst, geht an Chef Tamás.
+1181|Fragen? Schreib uns.
+1182|Stand: {d}

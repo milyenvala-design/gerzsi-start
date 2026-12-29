@@ -118,3 +118,5 @@ body:not(.kon) .nav a[data-tab="kids"],body:not(.kon) #pkidsCard{display:none}
 #impD[open]>summary{animation:impBlink 2.2s ease-in-out infinite}
 #impD[open]:focus-within>summary{animation:none}
 @media (prefers-reduced-motion:reduce){#impD[open] #impUrl,#impD[open]>summary{animation:none!important}}
+/* footer link to the Privacy sheet: looks like a link, 48px tall to tap */
+.plink{background:none;border:0;font:inherit;color:inherit;text-decoration:underline;min-height:48px;padding:0 16px;cursor:pointer}

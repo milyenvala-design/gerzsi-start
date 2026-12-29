@@ -1,0 +1,10 @@
+1173|Adatvédelem
+1174|Nincs fiók és nincs süti. Az app soha nem kéri a neved, az e-mail-címed, a tartózkodási helyed, a névjegyeidet vagy a fotóidat.
+1175|A terved ezen az eszközön marad: a menü, a vendégek száma, az árak és a pipák. Ha törlöd az app adatait, eltűnik.
+1176|Az app névtelen összesítést számol, például hányszor nyitották meg, vagy hány lista készült. A számokat egy ingyenes számláló szolgáltatás (Abacus) őrzi. Mint minden webes kérésnél, a hívásból a szolgáltatás látja az internetcímedet. Az app semmit nem tesz hozzá rólad.
+1177|A meghívó linkje viszi magával, amit a buliról beírtál: a dátumot, az időpontot, a helyszínt és a listát arról, mit lehet hozni. Akinél a link van, az el tudja olvasni. Azt, hogy ki mit hoz, az app nevek nélkül számolja.
+1178|Ha webcímről töltesz be receptet, az app a címet átadhatja egy olvasó szolgáltatásnak (r.jina.ai, allorigins.win vagy codetabs.com), amely letölti az oldalt.
+1179|Az Amazon-linkek a partnerkódunkkal nyitják meg az Amazont. Onnantól az Amazon saját adatvédelmi tájékoztatója érvényes. A betűtípusok a Google Fonts szolgáltatásból töltődnek be.
+1180|A véleményűrlap a gerzsi.com oldalon van. Amit oda írsz, és az e-mail-címed, ha megadod, Tamás séfhez kerül.
+1181|Kérdésed van? Írj nekünk.
+1182|Frissítve: {d}
