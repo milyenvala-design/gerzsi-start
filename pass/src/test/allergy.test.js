@@ -50,9 +50,9 @@ setTimeout(()=>{
   const ask=D.querySelector('#palgAsk');ask.checked=false;ask.dispatchEvent(new w.Event('change',{bubbles:true}));if(ev('inviteText()').includes(q))errs.push(l+' question stays when switched off');
   ask.checked=true;ask.dispatchEvent(new w.Event('change',{bubbles:true}))}
  // state survives a reload of the saved data, and junk in it is dropped
- ev(`S.alg={on:1,k:['m','zz',5],ask:false};drawParty()`);if(ev('JSON.stringify(S.alg)')!='{"on":true,"k":["m"],"ask":false}')errs.push('state not cleaned: '+ev('JSON.stringify(S.alg)'));
+ ev(`S.alg={on:1,k:['m','zz',5],ask:false};drawParty()`);if(ev('JSON.stringify(S.alg)')!='{"on":true,"k":["m"],"ask":false,"tell":true}')errs.push('state not cleaned: '+ev('JSON.stringify(S.alg)'));
  if(D.querySelector('#palgAsk').checked)errs.push('ask tick not restored');
  ev('window.__gzTrack=1');
  if(!hits.some(u=>/gerzsi-app\/alg(-|$)/.test(u)))errs.push('no counter event for the allergy tick');
- if(hits.some(u=>/alg/.test(u)&&!/gerzsi-app\/alg(-ask-off|-[mewpnfsyx])?(-\d{4}w\d\d)?$/.test(u)))errs.push('unexpected counter key');
+ if(hits.some(u=>/alg/.test(u)&&!/gerzsi-app\/alg(-ask-off|-tell-off|-shop|-guest|-[mewpnfsyx])?(-\d{4}w\d\d)?$/.test(u)))errs.push('unexpected counter key');
  console.log('screens',screens,'marks checked',marks,'menu rows',total,'errors',errs.length);errs.slice(0,25).forEach(e=>console.log(' -',e));process.exit(errs.length?1:0)},1500);

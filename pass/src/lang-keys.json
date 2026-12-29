@@ -1143,5 +1143,11 @@
 "Offer that they can bring their own dish. It is often the safest way.",
 "Sources: {a} and {b}. This is not medical advice.",
 "Ask about food allergies in the invitation",
-"Food allergy, or something you do not eat? Tell me before I shop."
+"Food allergy, or something you do not eat? Tell me before I shop.",
+"Tell the guests which allergy to watch for (no names)",
+"A guest has a food allergy: {a}. Read the label on everything packaged.",
+"{n} lines on this list usually contain it ({a}). They are marked.",
+"No line on this list has it as a main ingredient: {a}.",
+"Read the label on everything packaged. \"May contain\" notes are voluntary, so a label without one is not a promise.",
+"One of the guests has a food allergy: {a}. If you bring food, please choose something without it and keep the packaging."
 ]

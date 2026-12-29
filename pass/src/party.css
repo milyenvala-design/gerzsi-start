@@ -96,3 +96,4 @@ body:not(.kon) .nav a[data-tab="kids"],body:not(.kon) #pkidsCard{display:none}
 .pn small.alg{display:block;color:var(--berry);font-weight:700;margin-top:3px}.pn small.alg .ic{width:14px;height:14px;vertical-align:-2px;margin-right:4px}
 .pn small.algq{display:block;margin-top:3px;font-style:italic}
 #palgBox>div{flex:1}.algd{margin-top:8px}.algd summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}.algd ul{margin:4px 0 8px 20px;padding:0}.algd li{margin:6px 0}
+.brow small.alg{opacity:1;color:var(--berry);font-weight:700;margin-top:3px}#palgShop>div,#palgGuest>div{flex:1;min-width:0}#palgShop{margin-top:0}#palgTellL[hidden]{display:none}

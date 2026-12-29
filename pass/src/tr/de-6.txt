@@ -1,0 +1,6 @@
+1145|Den Gästen sagen, auf welche Allergie sie achten sollen (ohne Namen)
+1146|Ein Gast hat eine Lebensmittelallergie: {a}. Lies bei allem Verpackten das Etikett.
+1147|{n} Zeilen auf dieser Liste enthalten es meistens ({a}). Sie sind markiert.
+1148|In keiner Zeile dieser Liste ist es eine Hauptzutat: {a}.
+1149|Lies bei allem Verpackten das Etikett. Der Hinweis „Kann Spuren enthalten“ ist freiwillig. Fehlt er, ist das keine Garantie.
+1150|Ein Gast hat eine Lebensmittelallergie: {a}. Wenn du Essen mitbringst, wähle bitte etwas ohne und bring die Verpackung mit.

@@ -1,0 +1,6 @@
+1145|Decir a los invitados a qué alergia deben prestar atención (sin nombres)
+1146|Un invitado tiene alergia alimentaria: {a}. Lee la etiqueta de todo lo envasado.
+1147|{n} líneas de esta lista suelen llevarlo ({a}). Están marcadas.
+1148|En ninguna línea de esta lista es un ingrediente principal: {a}.
+1149|Lee la etiqueta de todo lo envasado. El aviso «puede contener» es voluntario, así que una etiqueta sin él no es una garantía.
+1150|Uno de los invitados tiene alergia alimentaria: {a}. Si traes comida, elige algo que no lo lleve y trae el envase.

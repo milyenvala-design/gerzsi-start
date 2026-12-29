@@ -14,3 +14,4 @@ Rebuild after changing anything in pass/src:
 
     node pass/src/test/pick.test.js pass/index.html      # "Not sure what to cook?" helper on the Timeline
     node pass/src/test/allergy.test.js pass/index.html   # "A guest has a food allergy": marks on the menu, invitation question
+    node pass/src/test/allergy2.test.js pass/index.html  # allergy marks on the shopping list, in the sent list, the request to guests, the guest view
