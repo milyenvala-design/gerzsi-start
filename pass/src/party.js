@@ -1,7 +1,7 @@
 /* ===== Guests are coming: the home screen ===== */
-const PDEF=()=>({date:'',ad:8,kid:0,veg:false,loss:'less',drinks:[],got:{},done:{}});
+const PDEF=()=>({date:'',ad:8,kid:0,veg:false,theme:'',loss:'less',drinks:[],got:{},done:{}});
 function party(){const p=S.party&&typeof S.party=='object'?S.party:{};const d=PDEF();
- S.party={date:/^\d{4}-\d\d-\d\d$/.test(p.date||'')?p.date:'',ad:Math.round(Math.min(500,q(p.ad??d.ad,500))),kid:Math.round(Math.min(500,q(p.kid??0,500))),veg:!!p.veg,loss:p.loss=='more'?'more':'less',
+ S.party={date:/^\d{4}-\d\d-\d\d$/.test(p.date||'')?p.date:'',ad:Math.round(Math.min(500,q(p.ad??d.ad,500))),kid:Math.round(Math.min(500,q(p.kid??0,500))),veg:!!p.veg,theme:THEMES.some(t=>t[0]==p.theme)?p.theme:'',loss:p.loss=='more'?'more':'less',
   drinks:(Array.isArray(p.drinks)?p.drinks:[]).filter(n=>DRINKS.some(x=>x.name==n)),got:p.got&&typeof p.got=='object'?p.got:{},done:p.done&&typeof p.done=='object'?p.done:{}};return S.party}
 const FR={0:'',.25:'¼',.5:'½',.75:'¾'};
 const qtr=x=>{x=Math.ceil(x*4-1e-9)/4;const w=Math.floor(x),f=FR[Math.round((x-w)*100)/100]||'';return(w||!f?w:'')+f};
@@ -34,6 +34,30 @@ const pDate=s=>{const a=s.split('-').map(Number);return new Date(a[0],a[1]-1,a[2
 const dateLabel=s=>{const d=pDate(s);return DAYN[d.getDay()]+', '+MON[d.getMonth()]+' '+d.getDate()};
 const daysTo=s=>Math.round((pDate(s)-new Date().setHours(0,0,0,0))/864e5);
 const shortDate=d=>DAYN[d.getDay()].slice(0,3)+', '+MON[d.getMonth()].slice(0,3)+' '+d.getDate();
+
+/* ---------- party shopping: not kitchen gear, with delivery time ---------- */
+const THEMES=[['','No theme'],['birthday','Birthday'],['game day football','Game day'],['backyard bbq','Backyard BBQ'],['garden party','Garden party'],['fiesta','Taco night'],['elegant dinner party','Elegant dinner'],['kids birthday','Kids\' party'],['baby shower','Baby shower'],['thanksgiving','Thanksgiving'],['christmas','Christmas'],['new years eve','New Year\'s Eve'],['valentines day','Valentine\'s Day'],['halloween','Halloween']];
+const th=()=>{const t=party().theme;return t?t+' ':''};
+function shipNote(){const p=party();if(!p.date)return `<div class="shipn">${I('clock')}<div>Ordering online? Set the party date on the Party screen and you get the last safe day to order.</div></div>`;
+ const left=daysTo(p.date);if(left<0)return'';const day=n=>{const d=pDate(p.date);d.setDate(d.getDate()-n);return shortDate(d)};
+ if(left>=8)return `<div class="shipn">${I('clock')}<div>The party is in ${left} days. <b>Order by ${day(6)}</b> to be safe, and check the delivery date on each item before you buy.</div></div>`;
+ if(left>=3)return `<div class="shipn">${I('alert')}<div><b>Only ${left} days left.</b> Buy only what shows a delivery date of ${day(1)} or earlier. Anything slower, get in a store.</div></div>`;
+ return `<div class="shipn">${I('alert')}<div><b>${left==0?'The party is today':left==1?'The party is tomorrow':'Two days left'}.</b> Too close for most deliveries. Use this as a list for the store.</div></div>`}
+const IDEAS={
+ scene:()=>[['Tablecloth',th()+'tablecloth','The fastest way to change a room'],['Decorations',th()+'party decorations','Pick one color and repeat it'],['Invitations',th()+'party invitations','Paper ones get answered'],['Something to wear',th()+'party outfit','Order early, in case it has to go back'],['String lights or candles','warm white string lights indoor','Low light makes every table look good']],
+ table:()=>[['Napkins',th()+'napkins','Cloth for a dinner, paper for a crowd'],['Plates and cups',th()+'party plates and cups set','Nobody washes up at midnight'],['Centerpiece',th()+'table centerpiece','Keep it low, so people can see each other'],['Place cards','place cards for table','They end the "where do I sit" shuffle'],['Glass markers','wine glass markers','Fewer lost drinks, fewer glasses to wash']],
+ evening:()=>[['Bluetooth speaker','bluetooth speaker','Music before the first guest rings'],party().kid?['Kids\' table activities','kids party activity coloring tablecloth','Buys the adults an hour']:['Party game','party games for adults','For the lull after dessert'],['Take-home boxes','take out food containers with lids','Send the leftovers home with the guests'],['Folding chairs','folding chairs set','Count the seats before the guests do'],['Thank-you favors',th()+'party favors','A small thing by the door']],
+ any:()=>[['Tablecloth',th()+'tablecloth','For the table'],['Decorations',th()+'party decorations','For the room'],['Something to wear',th()+'party outfit','For you']]};
+function ideaShop(items,ph){return `<div class="shop"><div class="gear">${items.map(n=>`<a href="${AMZ(n[1])}" target="_blank" rel="sponsored noopener">${I('cart')}<div>${n[0]}<span>${n[2]}</span></div></a>`).join('')}</div>${shipNote()}
+<form class="amz">${I('search')}<input type="search" placeholder="${ph||'Missing something else? Search Amazon'}" aria-label="Search Amazon"><button class="btn2" type="submit">Search</button></form>
+<p class="fine" style="margin-top:8px">Amazon search links. As an Amazon Associate, gerzsi.com earns from qualifying purchases.</p></div>`}
+function drawIdeas(){const box=(id,title,k,ph)=>{const el=$('#'+id);if(!el)return;const open=el.querySelector('details')?.open;el.innerHTML=`<details class="ideas"${open?' open':''}><summary>${I('plus')}${title}${I('chev').replace('class="ic"','class="ic chev"')}</summary>${ideaShop(IDEAS[k](),ph)}</details>`};
+ box('pi1','Set the scene: tablecloth, decorations, outfit','scene','Search Amazon: balloons, banner, dress…');
+ box('pi2','Dress the table: napkins, plates, place cards','table','Search Amazon: runner, candles, cups…');
+ box('pi4','For the evening: music, games, take-home boxes','evening','Search Amazon: games, speaker, favors…');
+ $$('.view').forEach(v=>{if(v.id=='v-home')return;const w=v.querySelector('.wrap');if(!w)return;let c=w.querySelector('.pany');if(!c){c=document.createElement('div');c.className='card pany';w.appendChild(c)}
+  c.innerHTML='<h2>For the party, not the kitchen</h2><p class="fine" style="margin:4px 0 10px">Tablecloth, decorations, something to wear. Search for anything that is still missing.</p>'+ideaShop(IDEAS.any(),'Search Amazon for anything')})}
+const shop0=shop;shop=function(items,ph){return shop0(items,ph).replace('<form class="amz">',shipNote()+'<form class="amz">')};
 
 /* ---------- search ---------- */
 let pCat='';
@@ -102,8 +126,8 @@ function drawPGear(){const el=$('#pgear');if(!el)return;const all=[];const push=
  el.innerHTML=shop(all.slice(0,6).map(n=>[n[0],n[1],'For this menu']),'Missing something else? Search Amazon')}
 
 function drawParty(){const p=party();const set=(id,v)=>{const e=$('#'+id);if(e&&document.activeElement!==e)e.value=v};
- set('pdate',p.date);set('pserve',S.serve);set('pad',p.ad);set('pkid',p.kid);const v=$('#pveg');if(v)v.checked=p.veg;
- drawFind();drawMenu();drawShop();drawCount();drawPGear();
+ set('pdate',p.date);set('pserve',S.serve);set('pad',p.ad);set('pkid',p.kid);const ts=$('#ptheme');if(ts){if(!ts.options.length)ts.innerHTML=THEMES.map(t=>`<option value="${t[0]}">${t[1]}</option>`).join('');if(document.activeElement!==ts)ts.value=p.theme}const v=$('#pveg');if(v)v.checked=p.veg;
+ drawFind();drawMenu();drawShop();drawCount();drawPGear();drawIdeas();
  $('#remCard').hidden=!S.rems.length;$('#rems').innerHTML=S.rems.sort((a,b)=>a.at-b.at).map(r=>{const d=new Date(r.at),dd=Math.round((new Date(r.at).setHours(0,0,0,0)-new Date().setHours(0,0,0,0))/864e5);return `<div class="rem"><span><b>${clockOf(d.getHours()*60+d.getMinutes())}${dd==0?' today':dd==1?' tomorrow':dd>1?' in '+dd+' days':' (past)'}</b> · ${esc(r.label)}</span><button class="btn3" type="button" data-rem="${r.id}">Remove</button></div>`}).join('');
  const n=guests().n,c=S.dishes.length+p.drinks.length;
  gz('partySay',!c?'stern':'proud',!c?'<b>Gerzsi:</b> Tell me who is coming and what you want to serve. I do the counting, you do the hosting.':`<b>Gerzsi:</b> ${n} ${n==1?'guest':'guests'}, ${c} ${c==1?'thing':'things'} on the menu. The list is below, and nobody runs out of ice on my watch.`)}
@@ -116,6 +140,7 @@ V.home=()=>drawParty();
   else if(t.id=='pad'){P().ad=Math.round(q(t.value,500));upd()}else if(t.id=='pkid'){P().kid=Math.round(q(t.value,500));upd()}
   else if(t.id=='pdate'){P().date=t.value;upd()}else if(t.id=='pserve'){if(t.value){S.serve=t.value;upd()}}});
  document.addEventListener('change',e=>{const t=e.target,d=t.dataset;if(t.id=='pveg'){P().veg=t.checked;upd()}
+  else if(t.id=='ptheme'){P().theme=t.value;upd()}
   else if(d.got){if(t.checked)P().got[d.got]=1;else delete P().got[d.got];t.closest('.pl').classList.toggle('got',t.checked);persist()}
   else if(d.done){if(t.checked)P().done[d.done]=1;else delete P().done[d.done];t.closest('.pl').classList.toggle('got',t.checked);persist()}});
  document.addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t)return;const d=t.dataset;
@@ -133,5 +158,6 @@ V.home=()=>drawParty();
   else if(t.id=='yClose'){$('#ySheet').hidden=true}});
  const ys=$('#ySheet');if(ys)ys.addEventListener('click',e=>{if(e.target.id=='ySheet')ys.hidden=true});
  const ra=$('#resetAll');if(ra)ra.addEventListener('click',()=>{S.party=PDEF();persist();route()});
- party();route();
+ addEventListener('hashchange',()=>setTimeout(drawIdeas,0));
+ party();route();drawIdeas();
 })();

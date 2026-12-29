@@ -9,14 +9,15 @@
 <div><label for="pserve">We eat at</label><input type="time" id="pserve"></div></div>
 <div class="two keep" style="margin-top:14px"><div><label for="pad">Adults</label><input id="pad" type="number" min="0" max="500" inputmode="numeric"></div>
 <div><label for="pkid">Kids</label><input id="pkid" type="number" min="0" max="500" inputmode="numeric"></div></div>
+<div style="margin-top:14px"><label for="ptheme">Theme, if you want one</label><select id="ptheme"></select></div>
 <label class="tick"><input type="checkbox" id="pveg"> Some guests do not eat meat</label>
-<p class="fine" id="pwhen" style="margin-top:12px"></p></div>
+<p class="fine" id="pwhen" style="margin-top:12px"></p><div id="pi1"></div></div>
 <div class="card"><h2><span class="stepn">2</span>What are you serving?</h2>
 <div class="pfind"><i data-ic="search"></i><input id="pq" type="search" placeholder="Search: chili, wings, punch…" autocomplete="off" aria-label="Search food and drinks"></div>
 <div class="chips" id="pcats"><button type="button" class="chip" data-pcat="main">Mains</button><button type="button" class="chip" data-pcat="side">Sides</button><button type="button" class="chip" data-pcat="game">Game day</button><button type="button" class="chip" data-pcat="breakfast">Breakfast</button><button type="button" class="chip" data-pcat="bake">Baking</button><button type="button" class="chip" data-pcat="punch">Punches</button><button type="button" class="chip" data-pcat="cocktail">Cocktails</button><button type="button" class="chip" data-pcat="free">No alcohol</button><button type="button" class="chip" data-pcat="hot">Warm drinks</button></div>
 <div class="lib" id="pres" hidden></div>
 <h3>On the menu</h3><div id="pmenu"></div>
-<div class="info" id="ptime" hidden></div></div>
+<div class="info" id="ptime" hidden></div><div id="pi2"></div></div>
 <div class="card"><h2><span class="stepn">3</span>Shopping list</h2>
 <p class="fine" style="margin-top:4px">The amounts already cover what you lose to peeling, trimming and cooking.</p>
 <div class="plossrow"><span>Peeling and cooking loss</span><div class="seg" id="ploss"><button type="button" data-loss="less">Less</button><button type="button" data-loss="more">More</button></div></div>
@@ -25,7 +26,7 @@
 <p id="pacts" hidden><button class="btn" id="pshare" type="button"><i data-ic="copy"></i>Send the list</button><button class="btn2" id="pcopy" type="button">Copy</button><button class="btn3" id="puncheck" type="button">Untick all</button></p>
 <p style="margin-top:6px"><button class="btn3 quiet" id="pyield" type="button">See the numbers behind the list</button></p></div>
 <div class="card"><h2><span class="stepn">4</span>Your countdown</h2>
-<p class="fine" style="margin-top:4px">From the invitations to the last hour. Tick things off as you go.</p><div id="pcount"></div></div>
+<p class="fine" style="margin-top:4px">From the invitations to the last hour. Tick things off as you go.</p><div id="pcount"></div><div id="pi4"></div></div>
 <div class="card"><h2>What this menu might need</h2><div id="pgear"></div></div>
 <a class="rowl more" href="#more"><span class="t"><i data-ic="grid"></i></span><span><b>More tools</b><span>Fix a dish that went wrong, brine, thaw, leftovers, oven check and more</span></span><i data-ic="chev"></i></a>
 <div class="card" id="andCard" hidden><h2>Get the Android app</h2><p style="margin-top:6px">The same planner as an app on your phone. This is a test build from outside the Play Store, so Android will ask you to allow the install.</p><p style="margin-top:14px"><a class="btn" href="https://github.com/milyenvala-design/gerzsi-start/releases/download/gerzsi-android/gerzsi.apk" rel="noopener"><i data-ic="play"></i>Download for Android</a></p></div>
