@@ -1,0 +1,483 @@
+521|Mexikói képes bingó. A bemondó kiénekli a lapokat, a jelölő babszem. Minden korosztálynak való.
+522|Mexikó
+523|Mexikó: taco est
+525|Közel-Kelet
+526|Tej
+528|Mini pillecukor
+529|Menta és lime a pohárba jéggel, aztán a szörp, a prosecco és a szóda.
+531|Mentás limonádé (limonana)
+532|Egyperces játékok
+533|Hiányzik még valami? Keress az Amazonon
+534|Keverd össze előző nap a bort, a brandyt, a gyümölcslevet, a cukrot és a felvágott gyümölcsöt. Tálalás előtt öntsd fel szódával.
+536|Mexikói kőmozsár (molcajete)
+537|Montreali fűszeres steak
+538|Jávorszarvastej (moose milk)
+539|Sok
+540|Sok veszteség
+541|További eszközök
+543|Tedd át a fagyott pulykát a hűtőbe. Egy {w} súlyú madárnak kb. {n} nap kell ott.
+544|Reszelt mozzarella
+545|Koktéltörőfa
+546|Bögrék a meleg italokhoz
+547|Forralt bor (Glühwein)
+548|Múmiatekerés
+549|Zene, mielőtt az első vendég csenget
+550|Zene az első perctől
+551|Szól a zene, mindenki táncol, elhallgat, mindenki megdermed. Nem kell hozzá semmi, hároméves kortól megy.
+552|Szoborjáték
+553|Mustár
+554|Mustárkészlet
+556|Névtáblák
+557|Nanaimo szelet
+558|Szalvéták
+560|Szilveszter
+561|Alkoholmentes
+562|Nincs téma
+563|Senkinek nem kell egész nap töltögetnie
+564|Éjfélkor senki nem mosogat
+565|Senki nem nézi a tévét, amíg a saját pizzája a sütőben van. Nyújts kis tésztalapokat, tedd tálkákba a feltéteket, és mindenki rakjon össze egyet. A gyerekek megeszik, amit maguk készítettek, és a főzés maga az esti program.
+566|Tapadásmentes lapos serpenyő
+567|Nincs beleszámolva, mert az appban nincs hozzá recept: {x}.
+568|Semmi nem törik el
+569|Még semmi nincs kiválasztva. Keress fent, vagy indulj egy kész menüből:
+570|A menün semmi nem húsmentes. Legyen egy étel, amivel a vegetáriánus vendégek is jóllaknak, például: {d}.
+571|Most
+572|Alkalmak
+573|Gyakran ez az egyetlen fűszer a húson
+575|Olívaolaj
+576|Meccsnapon az étel a második esemény. Kézzel ehető falatok, a kezdés előtt kitéve, hogy a házigazda is nézhesse a meccset, és mindenki három órán át csipeget. Az emberek a csapatuk színeit viselik, a reklámok és a félidei műsor pedig azoknak szól, akik a meccset nem követik.
+577|Aznap
+578|A menün
+579|Egy nagy lap az asztalon az elejétől, mellette tollak.
+580|Egy minden tányér mellé. A papírkorona a vacsora végéig a fejen marad.
+581|Az egyik szeletel, a másik tölt, egy gyerek csenget a desszerthez. Az emberek szívesen jönnek vissza oda, ahol szükség van rájuk.
+582|Egy ajándék, egy tipp
+583|Kancsónként egyféle lé, címke madzagon
+584|Egy hosszú asztal jobb, mint négy kicsi
+585|Az egyik a főételt készíti, a másik a desszertet, egy konyhában, egy zenére.
+586|Évszakonként egy új játék elég
+587|Óránként egy papírzacskó éjfélig, mindegyikben egy kis feladat. Azoknak a gyerekeknek, akik fenn akarnak maradni.
+588|Egy rész Pimm's és két rész citromos üdítő kancsóba, gyümölccsel, uborkával, mentával és sok jéggel.
+589|Az asztal minden sarkára egy, hogy senkinek ne kelljen átnyúlnia
+590|Mindenkinek egy kérdés
+591|Mindenki egy mondatot mond: mit kíván neki az évre. Rövidebb, mint egy beszéd, és többet ér.
+592|Csak a köretek húsmentesek. Az egyikből készíts annyit, hogy főételnek is elég legyen.
+593|Narancslé
+594|Narancslikőr
+595|Narancs
+596|Rendeld meg korán, hátha vissza kell küldeni
+597|Rendeld meg korán, a méreteket egy hét összeszedni
+598|Rendeld meg vagy foglald le a nagy húst: {x}. A jó darabok ünnepek előtt elfogynak.
+599|Rendeld meg két héttel előre, elfogynak
+600|Rendelnél? Add meg a buli dátumát a Buli képernyőn, és megmutatom az utolsó biztos rendelési napot.
+601|BBQ oldalas sütőben
+603|Pecsenyeszaft
+604|Palacsintabár
+605|Amerikai palacsinta
+606|Tartós élelmiszer
+607|Papel picado füzér
+608|Papírtálcák az ételhez
+609|A papírmeghívóra válaszolnak
+610|Papírtányérok és poharak
+611|Papír, olló, ragasztó. Mindenki készít egyet valakinek az asztalnál.
+612|Parmezán az asztalnál reszelve
+613|Reszelt parmezán
+614|Buli
+615|Ajándékzacskók
+616|Társasjáték felnőtteknek
+617|Papírcsákók és trombiták
+618|Rumos bólé
+619|Add tovább a csomagot
+620|Tészta
+621|Tésztás tányérok
+622|Őszibaracklé
+623|Őszibaracklé a pohárba, lassan rá a hideg prosecco.
+624|Kanadai sózott karaj (peameal bacon)
+625|Sült sózott karaj egyben
+626|Sózott karaj szeletben
+627|Pekándió
+628|Hámozd és vágd fel előző nap. A felvágott krumplit tartsd hideg víz alatt a hűtőben, a többi zöldséget lefedett dobozban.
+629|Pucolási és főzési veszteség
+630|Pepperoni szalámi
+631|Philadelphiai sajtos-steakes szendvics
+632|Telefonok a kosárba
+633|Fotóalbum
+634|Fotófal
+635|Válassz témát, és küldd el a meghívókat. Kérdezd meg, ki nem eszik húst, és kinek van allergiája.
+636|Válassz egy színt, és ismételd
+637|Pitetészta
+638|Piteforma
+639|Virsli tésztában
+641|Pimm's kancsó
+642|Ananászlé
+643|Friss ananász
+644|Pita
+645|Pizzavágó
+646|Pizzatészta
+647|Pizzalapát
+648|Pizzakő vagy sütőacél
+651|Ültetőkártyák
+652|Sima muffinok, krém, cukorszórás. Egyszerre program és desszert.
+653|Sima palacsinták és tálkákban a feltétek. A gyerekek díszítenek, a felnőttek zsűriznek.
+654|Natúr joghurt
+655|Műanyagok az erkélyre
+656|Tányérok és poharak
+657|Lengyelország
+658|Sertéskaraj csonttal
+659|Serpenyőben sült sertéskaraj
+660|Sült sertéskaraj egyben
+661|Sertéskaraj egyben, csont nélkül
+662|Sertésoldalas
+663|Sertéslapocka csonttal
+664|Sertésszűz
+665|Párolt marhasült
+666|Krumplinyomó
+667|Krumplisaláta
+668|Krumpli
+669|Poutine (sült krumpli sajttal és szafttal)
+670|Porcukor
+671|Jóslatok borítékban
+672|Nyomkodd össze a mentát a cukorral és a lime-mal, töltsd fel jéggel és szódával.
+673|Nyomkodd össze a mentát a cukorral és a lime-mal, add hozzá a rumot és a jeget, öntsd fel szódával.
+674|Nyomkodd össze a mentát a cukorral, tömd tele a poharat zúzott jéggel, és öntsd rá a bourbont.
+675|Perec madzagon
+676|A perecek egy zsinóron lógnak, a kéz hátul.
+677|Hátszín egyben, csonttal (prime rib)
+678|Hátszín egyben, 3 bordával
+679|Zöldség és gyümölcs
+681|Tépett sertéshús sütőben
+682|Tökfaragás
+683|Sütőtökös pite
+684|Sütőtökpüré, konzerv (kb. 425 g)
+685|Bólés tál merőkanállal
+686|Bólék
+687|Bólék és kancsós italok
+688|Állítsd össze előző nap, fedd le, és tartsd a hűtőben. Aznap süsd meg, és számolj 10–15 perccel többet, mert hidegen indul.
+689|Pâté chinois (québeci rakott hús)
+690|Meleg sajtmártogatós (queso)
+692|Mazsola
+693|Receptcsere
+694|Piros és fekete, faház egy mozdulattal
+695|Vörös sangria
+696|Vörösbor
+697|Törlés
+698|Rizs
+700|Mártsd a pohár peremét zellersóba, tegyél bele jeget, vodkát, Clamatót, csípős szószt és Worcestershire-szószt.
+701|Peremes tepsi
+702|Érett banán
+703|Sült krumpli
+704|Sült pulyka, 5,5–6,5 kg
+705|Sült zöldségek
+706|Sütőtepsi
+707|Sütőtepsi ráccsal
+708|Nyújtsátok együtt a tésztát
+709|Római vagy fejes saláta
+710|Sült pillecukros keksz (s'mores) szürkületkor
+711|Biztonságos a tökben és a jelmezek mellett
+712|Salátaöntet vagy mártogatós
+713|Salátacentrifuga
+714|Lazacfilé bőrrel
+716|Szószkóstoló
+717|Sózd be vagy tedd sós lébe előző nap. Hagyd éjszakára fedetlenül a hűtőben, hogy ropogós legyen a bőre.
+718|Ugyanott, ugyanúgy, minden alkalommal. Nyomtasd ki, és tedd az asztalra a legutóbbit.
+719|Szeletelt toastkenyér
+720|Szósz, sajt és hat feltét kis tálkákban, sorban. Mindenki kap egy negyed ív sütőpapírt a nevével.
+721|Lábas fedővel
+722|Mondd meg, mikor, hányan, és mit szeretnél adni. Gerzsi kiszámolja, mit vegyél és mikor kezdj.
+723|Tejszínes rakott krumpli
+724|Sörbetgombócok a tálba, tálalás előtt rá a gyümölcslé és az üdítő. A gyerekek erre emlékezni fognak.
+725|Pontozófüzetek
+726|Rántotta
+727|Keresés
+728|Keresés az Amazonon
+729|Keress ajándékot az Amazonon
+730|Keress bármit az Amazonon
+731|Keress az Amazonon ehhez a témához
+732|Keresés az Amazonon: lufi, felirat, ruha…
+733|Keresés az Amazonon: játék, hangszóró, ajándék…
+734|Keresés az Amazonon: asztali futó, gyertya, pohár…
+735|Keresés: chili, csirkeszárny, bólé…
+736|Nézd meg a teljes menetrendet
+737|Nézd meg a lista mögötti számokat
+738|A maradék menjen haza a vendégekkel
+739|Lista elküldése
+740|Csíkos mexikói asztali futó
+741|Tálalótálak
+742|Add meg a dátumot, és minden lenti teendő kap egy napot.
+743|A hangulat: terítő, dekoráció, ruha
+744|Teríts meg. Tedd ki a tálalóedényeket, és ragassz mindegyikre cetlit, hogy mi kerül bele.
+745|Rázd össze jéggel a szóda kivételével mindent, szűrd friss jégre, öntsd fel szódával.
+746|Rázd erősen friss, kihűlt eszpresszóval és jéggel, hogy habos legyen, aztán szűrd le.
+747|Rázd erősen jéggel, és szűrd le. Három hozzávaló, ezért a lime legyen friss.
+748|Rázd össze a gint, a citromlevet és a cukrot jéggel, szűrd a pohárba, öntsd fel pezsgővel.
+749|Rázd össze jéggel, és szűrd friss jégre.
+750|Rázd össze jéggel, és szűrd friss jégre. A pohár peremének csak a felére tegyél sót, hogy lehessen választani.
+751|Rázd össze jéggel, és szűrd le.
+752|Rázd össze jéggel, öntsd zúzott jégre, menta a tetejére.
+753|Vékonyra szeletelt marhahús
+754|Pásztorpite (krumplipürés húsos rakottas)
+755|Sörbet
+756|Sörbetes gyerekbólé
+758|Bevásárlólista
+759|Bevásárlólista {n} vendégre
+760|Rövid szár, hogy lássátok egymást
+761|Skót vajas keksz
+762|Kókuszreszelék
+763|Garnéla kukoricadarával
+764|Garnéla, tisztított, nyers
+765|Köretek
+766|Aszfaltkréta
+767|Főzd a hibiszkuszvirágot 10 percig, szűrd le, édesítsd, adj hozzá hideg vizet, és hűtsd be.
+768|Főzd a teát tört fűszerekkel és vízzel, add hozzá a tejet és a cukrot, forrald fel újra, és szűrd le.
+769|Szingapúr
+771|Hat papírra írt nyom a házban vagy a kertben, az utolsó a tortához vezet.
+772|Szeletelj és kínálj körbe
+773|Szeletelt gépsonka
+774|Miniszendvics-zsemlék
+775|Gond nélkül csúszik be és ki
+776|Sloppy joe (darált húsos szendvics)
+777|Lassúfőző
+778|Kis sütőtál
+779|A kis csésze olaszosan zárja az étkezést
+780|Apró ajándék a házigazdának
+781|Kicsi, olcsó, és hagyományt indít
+782|Füstölt kolbász
+783|Rágcsálós tálkák
+784|Sisak formájú rágcsástál
+785|Néhány vendég nem eszik húst
+786|Valami a házba, ne még egy üveg ital
+787|Valami apróság az ajtó mellé
+788|Valami apróság, amit haza lehet vinni
+789|Valami, amit felveszel
+790|Tejföl
+791|Források: USDA Agriculture Handbook 102, Food Yields; USDA Table of Cooking Yields for Meat and Poultry (2014); US Foods Produce Yields guide. Az adagok vendéglátós ökölszabályok, a gyerekek fél adaggal számolva. A te késed és a te sütőd kicsit eltér majd.
+792|Szójaszósz
+793|Spagetti húsgombóccal
+794|Spanyolország
+795|Csillagszóró
+796|Pezsgő
+797|Spenótos-articsókás mártogatós
+798|Sárgaborsóleves
+799|Tippnégyzetek
+800|Tornyozz tíz poharat, vigyél vattagolyót kanállal, tarts a levegőben egy lufit. Egy-egy perc, és hangos lesz.
+801|Készítsd el azokat az italokat, amelyeknek egy éjszaka kell a hűtőben: {x}.
+802|Steak est
+803|Steak, csont nélkül
+804|Serpenyőben sült steak
+805|Párolt brokkoli
+806|Áztass erős teát, még forrón keverd bele a cukrot, aztán adj hozzá hideg vizet, és hűtsd be.
+807|Korsótartás
+808|Még mindig ezt teszik el
+809|Keverj össze mindent a tálban a gyömbérüdítő kivételével, és hűtsd be. A gyömbérüdítőt és egy nagy tömb jeget akkor add hozzá, amikor megjönnek a vendégek.
+810|Keverd össze előre egy kancsóban a levet, a citromot és a fűszereket. A vodka a poharakba kerül, így aki vezet, kihagyhatja.
+811|Keverd el a cukrot és a bittert egy kevés vízzel, adj hozzá bourbont és egy nagy jégkockát, narancshéj a tetejére.
+812|Wokban pirított csirke zöldséggel
+813|Nagy fazék és szűrő
+814|Sajtos makaróni tűzhelyen
+815|Eper
+816|Eperbólé (Erdbeerbowle)
+817|Fényfüzér
+818|Fényfüzér vagy gyertyák
+819|Töltött paprika
+820|Kenyértöltelék (stuffing)
+821|Cukor
+822|Cukor és whiskey meleg pohárba, rá forró kávé, a tetejére lazán felvert tejszín.
+823|Cukrozd meg a felvágott epret, és áztasd a bor egy részében 2 órán át a hűtőben. A maradék hideg bort és a pezsgőt az utolsó pillanatban add hozzá.
+824|Vasárnapi családi ebéd
+825|Vasárnapi sült csirke
+826|Svédország
+827|Édes a fehér kolbászhoz, csípős a többihez
+828|Édes jeges tea
+829|Édesburgonya-rakottas
+830|Édesburgonya
+831|Édes vermut
+832|Cukrozott sűrített tej, konzerv
+834|Kiszínezhető terítő
+835|Asztali kvíz
+836|Terítő
+837|Terítő, ami ráfér a hosszú asztalra
+838|Terítő, dekoráció, valami, amit felveszel. Keress rá bármire, ami még hiányzik.
+839|Taco héj
+840|Elvihető dobozok
+841|Kosárkák (tésztából)
+842|Teaválogatás
+843|Kétfős csapatok és egy tekercs vécépapír. A leggyorsabb múmia nyer.
+844|Mondd meg, ki jön és mit szeretnél adni. Én számolok, te vendégül látsz.
+845|Tíz kérdés, kétfős csapatok, válaszok papíron. Egy kör szóljon magáról a családról.
+847|Tequila és lime jégre, rá grépfrútos üdítő, egy csipet só.
+848|Köszönőajándékok
+849|Hálaadó terítő
+850|Hálaadás
+851|Ez a dátum már elmúlt. Válassz újat.
+852|Kiolvasztás-tervező
+853|Az amerikai kerti grillezés szezonja május végétől szeptember elejéig tart, a közepén július negyedikével. Egy ember áll a grillnél, mindenki más hoz egy köretet vagy desszertet, a gyerekek pedig a locsoló alatt szaladgálnak. Megszokásból batyus buli: kérd meg a vendéget, hogy hozzon valamit, és boldogabb lesz tőle.
+854|A brit vasárnapi sült: sült hús, sült krumpli, zöldség és sok szaft, kora délután az asztalon. Karácsonykor minden tányér mellett van egy pukkanós szaloncukor: ketten széthúzzák, pukkan, és van benne papírkorona, apró ajándék és egy rossz vicc, amit fel kell olvasni. A koronát mindenki viseli az étkezés végéig.
+855|Az olasz vasárnapi ebéd hosszú, és fogásokban érkezik: előbb valami apróság, aztán a tészta, aztán a hús zöldséggel, aztán gyümölcs vagy édesség, végül kávé. A tészta külön fogás, nem köret. Evés előtt aperitivo jár: könnyű ital néhány olajbogyóval. Ebéd után eszpresszót isznak, a tejeskávé reggelre való.
+856|Az olasz családi bingó, karácsonykor játsszák aprópénzzel vagy babbal. A számoknak becenevük van, a bemondó viccesen adja elő.
+857|A mennyiségekben már benne van, amit a hámozás, a tisztítás és a főzés elvisz.
+858|A deszka a tálalóedény
+859|A faház serpenyője
+860|A tortán gyertyák égnek, évenként egy vagy egyetlen nagy, és elfújás előtt csendben kívánni kell. Hollandiában a vendégek az egész családnak gratulálnak, nem csak az ünnepeltnek. Mexikóban a „Las Mañanitas”-t éneklik, és az ünnepelt gyerek villa nélkül harap elsőként a tortába.
+861|A torta színpadot kap
+862|A sütemény az asztaldísz
+863|A lap, amit mindenki aláír
+864|A klasszikus vendégajándék
+865|Előző nap
+866|A rombuszminta elvégzi a munkát
+867|Vásári emlék, cukormázas felirattal
+868|A családi fotó
+869|A családfa fala
+870|A leggyorsabb módja, hogy más legyen a szoba
+871|Távol tartja a hívatlan vendégeket
+872|A házigazda minden évben használni fogja
+873|A gyerekek készítik az ültetőkártyákat, és ők döntik el, ki hol ül.
+874|A gyerekek versengeni fognak, ki csengessen
+875|Az utolsó kör édes: csokikrém, banán, néhány pillecukor. Ezt a gyerekek viszik.
+876|A lista mögötti számok
+877|A kézenfekvő ajándék, és mindig örülnek neki
+878|Más dísz nem kell az asztalra
+879|A tepsiből lesz a szaft
+880|A szalonjáték: mutass el egy filmet, könyvet vagy dalt, szó nélkül.
+881|A buli {n} nap múlva lesz. <b>Rendelj legkésőbb ekkor: {d}</b>, és vásárlás előtt minden terméknél nézd meg a szállítási napot.
+882|A buli ma van
+883|A buli holnap van
+884|Az este fotója
+885|A szoba megmondja, milyen nap van
+886|A szobából pizzéria lesz
+887|Az asztalból pálya lesz
+888|Az asztal már le van szedve, és mindenki ül. Egy játék, aztán haza.
+889|Vasárnap az asztal a szoba
+890|Maga az asztal köti le őket
+891|A vándorkupa
+892|A séta
+893|Az egész család elmegy sétálni, amíg a pulyka pihen.
+894|Téma, ha szeretnél
+895|Szaftból soha nincs elég az asztalon
+896|Véget vet a „hova üljek” tolongásnak
+897|Vastag üveg, nagy fül
+898|Három szósz az enyhétől a csípősig, számozva. Mindenki kitalálja, melyik melyik.
+899|Emeletes kínálótál
+900|Menetrend
+902|Ha <b>{a}</b>-kor esztek, az első teendő ekkor kezdődik: <b>{b}</b>.
+903|Ma
+904|Paradicsomlé
+905|Sűrített paradicsom
+906|Paradicsomleves melegszendviccsel
+907|Paradicsom
+908|Tombola (olasz bingó)
+909|Holnap
+910|Tonik
+911|A legtöbb szállításhoz ez már késő. Használd boltos bevásárlólistának.
+912|Feltétbár
+913|Tortillachips
+914|Tortillamelegítő
+915|Bajnokság a falon
+916|Tourtière (québeci húsos pite)
+917|Trattoria egy mozdulattal
+918|Jól bírja az utat, mindenki szereti
+919|Kincskeresés
+920|Édességes zacskók
+921|Tonhalas tésztarakottas
+922|Tonhal, konzerv (kb. 140 g)
+923|Pulykamell csonttal
+924|Pulykaséta
+925|Tizenkét szőlőszem
+926|Tizenkét szőlőszem pohárban minden vendégnek. Éjfélkor ütésenként egy, nehezebb, mint amilyennek hangzik.
+927|Húsz perc a háztömb körül a főétel és a desszert között. A desszert jobban esik, és senki nem alszik el a kanapén.
+928|Két tábla, nyolc babzsák. Minden amerikai kertben megvan.
+929|Két nap van hátra
+930|Kettő, az asztal mindkét végére egy
+931|Egyesült Királyság
+932|USA
+933|USA és Kanada: hálaadás
+934|USA: kerti grillezés
+935|USA: meccsnap
+936|Pipák törlése
+937|Tíz perc alatt fent van
+938|Valentin-nap
+939|Vaníliafagylalt
+940|Alkoholmentes mojito
+942|Vodka és lime jégre a bögrébe, rá gyömbérsör.
+943|Vodka jégre, rá szűretlen almalé, egy csipet fahéj.
+944|Meleg italok
+945|Meleg kéz, lassú este
+946|Melegítsd fahéjjal és narancsszeletekkel, és tartsd kis lángon.
+947|Melegítsd az almás italt fahéjjal lassúfőzőben. A bourbon a bögrékbe kerül, így a gyerekek és a sofőrök simát kapnak.
+948|Melegítsd a gyümölcsleveket gyümölcsteával és fahéjjal. Olyan az illata, mint a forralt boré, és mindenki ihatja.
+949|Melegítsd fel a tejet, keverd bele a kakaót, és tartsd melegen.
+950|Melegítsd a bort narancsszeletekkel, cukorral, fahéjjal és szegfűszeggel. Ne forrjon, mert elpárolog az alkohol.
+951|Melegítsd a bort a fűszerekkel és a cukorral, a végén add hozzá a vodkát, és mazsolával, mandulával a csészében kínáld.
+952|Vízibombák
+953|Görögdinnye
+954|Görögdinnyés üdítő (agua fresca)
+955|Ekkor eszünk
+956|Hétvégi családi brunch
+957|Amit a vendég egy kávézásra visz
+958|Mit szolgálsz fel?
+959|Ami ehhez a menühöz kellhet
+960|Mikor és hányan
+961|Keverd a szeszeket a tejbe, aztán forgasd bele a megpuhult fagylaltot. Reszelj rá szerecsendiót.
+965|Fehér rum
+966|Egész csirke
+967|Egészben sült csirke
+968|Egész pulyka
+969|Széles és lapos, a tészta meleg marad benne
+970|Csipeszekkel, hogy a szél ne vigye el
+971|Fa kínálódeszkák
+972|Gyapjúzokni
+973|Írd rá a neved, és hogy kinek a gyereke vagy
+974|Kerti játékok
+975|Vöröshagyma
+976|A visszaszámlálód
+977|Cukkini
+978|kb. {n} db
+979|üveg (1 liter)
+980|flakon (kb. 500 g)
+981|üveg (2 liter)
+982|üveg (kb. 0,95 liter)
+983|üveg (kb. 1,4 liter)
+984|flakon (kb. 1,4 liter)
+985|üveg (kb. 1,5 liter)
+986|üveg (kb. 1,9 liter)
+987|üveg (750 ml)
+988|doboz (355 ml)
+989|konzerv (kb. 800 g)
+990|doboz (kb. 1,4 liter)
+991|konzerv (kb. 170 g)
+992|előző nap elkezdhető
+993|doboz (1 liter)
+994|doboz (kb. 0,95 liter)
+995|doboz (kb. 0,95 liter)
+996|rézbögre
+997|koktélkehely
+998|pezsgőspohár
+999|üveg (kb. 450 g)
+1000|üveg (kb. 680 g)
+1001|kanna (kb. 3,8 liter)
+1002|fémpohár
+1003|bögre
+1004|ennyi kell: {x}
+1005|alkoholmentes
+1006|bóléscsésze
+1007|whiskys pohár
+1008|magas pohár
+1009|előző nap
+1010|ma
+1011|doboz (kb. 1,4 liter)
+1012|két nappal előtte
+1013|borospohár
+1014|{n} nappal előtte
+1015|{n} adag
+1016|{n} héttel előtte
+1017|{x} lekerült a menüről
+1018|{x} felkerült a menüre
+1019|Bevásárlólista {n} vendégre
+1020|{n} vendégre
+1021|Szokások mutatása
+1022|Az asztalra
+1023|Koppints rá, és a menübe kerül. A hozzávalók felkerülnek a bevásárlólistára.
+1024|Közös programok
+1025|Ami kell hozzá: kiegészítők és eszközök
+1026|Ajándékok és hazavihetők
+1027|Ilyen nevű nincs. Próbálj egy szót, például „csirke” vagy „bólé”. Saját ételt a <a href="#fire">menetrendnél</a> adhatsz hozzá.
+1028|Ellenőrizd, hogy van-e só, bors, olaj és a szokásos fűszerek.

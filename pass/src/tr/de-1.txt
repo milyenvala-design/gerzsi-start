@@ -1,0 +1,488 @@
+0|, Kinder zählen als halbe Portion
+1|1 Woche vorher
+2|Backform 20×20 cm
+3|Auflaufform 23×33 cm
+4|<b>Gläser:</b> {g}, wenn zwischendurch gespült wird, oder etwa {c} Einwegbecher. <b>Eis:</b> ein halbes Kilo pro Gast, und noch einmal die Hälfte, wenn Getränke auf Eis serviert werden. Es steht auf der Liste.
+5|<b>Nur noch {n} Tage.</b> Kauf nur, was spätestens an diesem Tag geliefert wird: {d}. Alles andere besorgst du im Laden.
+6|Ein brasilianisches Churrasco dauert den ganzen Nachmittag. Das Fleisch kommt nach und nach vom Grill, wird auf einem Brett aufgeschnitten und herumgereicht, und gegessen wird im Stehen am Feuer, mit einem Glas in der Hand. Reis, Kartoffelsalat und ein Tomaten-Zwiebel-Salat stehen daneben. Niemand setzt sich vor einen großen Teller.
+7|Ein britischer Klassiker: ein kleines Geschenk in vielen Lagen Papier, und bei jedem Musikstopp kommt eine Lage ab.
+8|Ein kanadisches Brettspiel: Holzscheiben werden zur Mitte eines runden Bretts geschnippt. In fünf Minuten gelernt.
+9|Ein Ball und zwei Paar Schuhe als Tore. Alle Altersgruppen, gemischte Teams.
+10|Ein Korb an der Tür, das Handy der Gastgeber kommt zuerst hinein. Zum Kaffee gibt es sie zurück.
+11|Eine große, an der Tür
+12|Ein großer Bogen Papier, die älteste Generation ganz oben. Jeder trägt sich selbst ein.
+13|Ein Brettspiel für jedes Alter
+14|Eine Schachtel Kreide in der Einfahrt beschäftigt die Kleinen eine Stunde lang.
+15|Das Lieblingsgeschenk für Hüttengastgeber
+16|Knuspriger Boden aus dem Haushaltsofen
+17|Eine handgeschriebene Karte
+18|Ein Glas an jedem Platz zum Mitnehmen
+19|Eine Aufgabe für jeden Gast
+20|Ein Holzklotz, ein paar Nägel, pro Runde ein Schlag mit der schmalen Seite des Hammers. Ein deutscher Partyklassiker für Erwachsene.
+21|Ein Stößel und zwei Gläser
+22|Eine Papiertischdecke und Stifte. Jeder schreibt oder malt etwas. Aufheben und nächstes Jahr wieder auflegen.
+23|Ein Rezept braucht ein Gewicht, das essfertig ist. Der Laden verkauft es mit Schale, Knochen und Wasser. Die Liste teilt das eine durch das andere. Die Prozentzahl zeigt, wie viel vom Gekauften auf dem Teller landet.
+24|Ein Familientreffen ist für die Menschen, die sich einmal im Jahr sehen. Namensschilder klingen albern und ersparen allen die Frage, wie der Mann der Cousine noch mal heißt. Setz die Ältesten und die Jüngsten an einen Tisch, und gib dem Tag einen Moment, den alle teilen, etwa ein Foto oder einen Trinkspruch.
+25|Ein alberner Pokal, den der Sieger mit nach Hause nimmt und beim nächsten Mal wieder mitbringen muss.
+26|Eine Samba- oder Bossa-Nova-Playlist, die schon läuft, bevor der erste Gast kommt.
+27|Eine Kleinigkeit an der Tür
+28|Eine Kleinigkeit, die auffällt
+29|Eine Schnur, Wäscheklammern und zwanzig ausgedruckte Fotos aus jedem Alter.
+30|Etwas Süßes für die Gastgeber
+31|Ein Raster aus zehn mal zehn Feldern auf Plakatkarton, jeder nimmt Felder, der Spielstand am Ende jedes Viertels bestimmt den Gewinner. Gespielt wird um Süßigkeiten.
+32|Ein Trinkspruch von jedem
+33|Nimm ein Getränk ohne Alkohol dazu. Irgendjemand fährt immer.
+34|Erwachsene
+35|Hibiskustee (Agua de Jamaica)
+36|Pommes aus der Heißluftfritteuse
+37|Mozzarella-Sticks aus der Heißluftfritteuse
+38|Weizenmehl
+39|Amaretti
+40|Amazon-Suchlinks.
+43|Naturtrüber Apfelsaft (Cider)
+44|Apfelsaft
+45|Apfelkuchen (Apple Pie)
+46|Apfelschorle
+48|Cocktailbitter, kleine Flasche
+49|Rund um die Welt
+50|Artischockenherzen, Dose (ca. 400 g)
+51|Bitte jede Familie, einen zu backen. Schneide kleine Stücke, damit man alle probieren kann.
+52|Am bayerischen Biertisch sagt man „Prost“, schaut dem Gegenüber in die Augen und stößt mit dem Boden der Krüge an, wo das Glas dick ist. Die Farben sind die weiß-blauen Rauten Bayerns. Man sitzt zusammen auf langen Bänken, auch mit Fremden, und das Essen ist einfach und salzig.
+53|Australien
+54|BBQ-Gewürz-Set
+55|BBQ-Soße
+56|Bacon
+57|Bacon aus dem Ofen
+58|Baguettes
+59|Baked Beans
+60|Baked Beans, Dose (ca. 800 g)
+61|Gebackener Kochschinken
+62|Überbackene Käsemakkaroni
+63|Ofenkartoffeln
+64|Gebackener Lachs
+65|Überbackene Mini-Sandwiches
+66|Überbackene Ziti
+67|Backwaren
+68|Gebäck
+69|Backäpfel
+70|Große Backkartoffeln
+71|Schneebesen
+72|Luftballons und Girlande
+73|Bananenbrot
+74|Girlande und Luftballons
+75|Bannock-Fladen
+76|LED-Kerzen
+77|Biberschwanz-Gebäck
+78|Rinderbrust
+79|Rinderbrust aus dem Ofen
+80|Rinderbraten aus der Schulter
+81|Rindereintopf
+82|Bierkrüge
+83|Bier, Flaschen oder Dosen
+84|Vor dem Auspacken wird geraten, was drin ist. Die falschen Tipps sind der Spaß.
+85|Paprika
+86|Große Paprika zum Füllen
+88|Abstimmung über die beste Pizza
+89|Große Servierplatte
+90|Bingokarten mit Dingen aus der Werbung: ein Hund, ein Pick-up, ein Promi. Hält auch die Nicht-Fans im Raum.
+91|Geburtstag
+92|Schwarze Bohnen, Dose (ca. 425 g)
+93|Schwarzer Tee, Beutel
+94|Zitronensaft, Zucker und Minzblätter mit Eis und etwas Wasser mixen, bis es cremig-eisig ist.
+95|Die Wassermelone mit etwa 100 ml Wasser pro Glas, Limette und Zucker mixen. Durchsieben und kühlen.
+96|Glatt mixen und kalt servieren.
+97|Mit einer Tasse Eis pro Drink glatt mixen.
+98|Standmixer
+100|Weiß-blaue Dekoration
+101|Bluetooth-Lautsprecher
+102|Brettspiel nach dem Kaffee
+104|Ahornsirup einkochen, bis ein Tropfen im kalten Wasser weich bleibt, in Streifen auf sauberen Schnee oder zerstoßenes Eis gießen und auf ein Holzstäbchen rollen. Erwachsene gießen, Kinder rollen.
+105|Gekauft
+107|Weinbrand
+108|Brasilien
+109|Brasilien: Churrasco
+110|Semmelbrösel
+111|Frühstück
+112|Frühstücksauflauf
+113|Frühstückswürstchen
+114|Großbritannien: Sonntagsbraten
+115|Brokkoli
+116|Brauner Zucker
+118|Brunch ist die einfachste Art, eine Familie einzuladen: Am frühen Nachmittag ist er vorbei, die Kinder sind in Bestform, und das meiste lässt sich am Vorabend vorbereiten. In den USA ist er der Klassiker zum Muttertag und zu Ostern.
+119|Seifenblasen
+120|Rot-schwarz karierte Tischdecke
+121|Buffalo Wings aus dem Ofen
+122|Burgerbrötchen
+123|Burger vom Grill
+124|Butter
+125|Butter Tarts (kanadische Törtchen)
+126|Buttermilch
+127|Buttermilch-Biscuits
+128|Mehr kaufen als die Zahl
+129|Kauf die Getränke und alles Haltbare: Dosen, Nudeln, Mehl, Zucker, Papierwaren.
+130|Kauf die frischen Sachen: Fleisch, Obst und Gemüse, Milchprodukte, Brot.
+131|Kauf das Eis oder fang an, welches zu machen. Stell die Flaschen kalt.
+132|Verschafft den Erwachsenen eine Stunde
+133|Weißkohl
+137|Caipirinha-Set
+138|Kuchenkerzen
+139|Kuchengabeln und kleine Teller
+140|Tortenständer
+142|Kanada
+143|Kanada: Abendessen in der Hütte
+144|Das kanadische Thanksgiving ist im Oktober, am zweiten Montag. Am langen Wochenende wird die Hütte winterfest gemacht, und die Familie kommt zu einem großen Essen zusammen. In Québec bedeutet Frühling Zuckerhütte: ein langer Tisch, ein Menü rund um Ahornsirup und heißer Sirup auf sauberem Schnee, der fest wird und auf ein Stäbchen gerollt wird.
+145|Kanadisches Abendessen
+146|Kerzen
+147|Süßigkeitenschale
+148|Dosentomaten
+149|Wok aus Karbonstahl
+150|Karten- und Würfelset
+151|Karten am Kamin
+152|Karten für die ganze Familie
+153|Möhren
+154|Am Tisch tranchieren, das gehört zur Show
+155|Tranchierbrett
+156|Tranchierbesteck
+157|Cassis ins Glas, mit kaltem Sekt auffüllen.
+158|Gusseiserne Pfanne
+159|Zedernholzbretter zum Grillen
+160|Lachs vom Zedernbrett
+161|Staudensellerie
+162|Tischdeko für die Mitte
+163|Warmhaltebehälter oder Schongarer
+164|Sektgläser
+165|Scharade
+166|Scharade aus dem Hut
+167|Günstiger und macht mehr Freude als Plastikspielzeug
+168|Vorher prüfen, ob er in den Ofen passt
+169|Karierte Tischdecke
+170|Cheddar, gerieben
+171|Käsebruch (Cheese Curds)
+172|Käsereibe
+173|Käsescheiben
+174|Kirschlikör
+175|Hähnchen-Alfredo-Pasta
+176|Hähnchenbrustfilet
+177|Hähnchenbrust aus der Pfanne
+178|Paniertes Rinderschnitzel mit Rahmsoße
+179|Hühnernudelsuppe
+180|Hühner- oder Rinderbrühe
+181|Hähnchen Parmigiana
+182|Hähnchenteile mit Knochen
+183|Hähnchen-Pie
+184|Hähnchenoberschenkel mit Knochen
+185|Hähnchenflügel
+186|Kinder ziehen verkleidet von Tür zu Tür und sagen „Süßes oder Saures“. Ein leuchtender Kürbis oder ein Licht an der Veranda heißt, dass es hier Süßigkeiten gibt. Das Kürbisschnitzen ist die Familienaufgabe in der Woche davor, und die gerösteten Kerne sind der Lohn für den Koch.
+187|Chili
+188|Chocolate Chip Cookies
+189|Schokotropfen
+190|Schokoladenverkostung
+191|Such das Essen und die Getränke aus, die Liste schreibt sich von selbst.
+192|Gehackte Venusmuscheln, Dose (ca. 185 g)
+193|Weihnachten
+194|Weihnachtstischdecke
+195|Zimtstangen
+196|Citronella-Kerzen
+197|Muschelsuppe (Clam Chowder)
+199|Stoff fürs Abendessen, Papier für viele Gäste
+200|Stoffservietten
+201|Sodawasser
+202|Grobes Salz
+203|Spinnweben und ein paar Fledermäuse reichen weit
+204|Cocktailwürstchen
+205|Cocktailshaker-Set
+206|Cocktails
+207|Kakaopulver
+208|Kaffee
+209|Kaffeelikör
+210|Kaffeekanne oder Thermoskanne
+211|Kalter Eierpunsch in die Schale, Bourbon oder Rum daneben, Muskat obendrauf.
+212|Erst der kalte Orangensaft, dann der Sekt. Nicht umrühren.
+213|Kalte Tortillas brechen
+214|Krautsalat (Coleslaw)
+215|Blattkohl (Collard Greens)
+216|Farbe mit einem Handgriff
+217|Werbe-Bingo
+218|Bestätige die Gästezahl. Mach Platz im Kühlschrank und im Gefrierfach.
+219|Am Vortag kochen und schonend aufwärmen. Eintöpfe und Schmorgerichte schmecken am zweiten Tag besser.
+220|Zusammen kochen
+221|Plätzchentausch
+222|Keksdose
+223|Kupferbecher
+224|Kopieren
+225|Kopieren ist hier gesperrt
+226|Maiskolben
+227|Maistortillas
+228|Maiskolben
+229|Maisbrot
+230|Cornhole (Sackwerfen)
+231|Cornhole, Ringewerfen, Sackhüpfen. Teams nach Familienzweig.
+232|Maismehl
+234|Kostümparade
+235|Zähl Teller, Gläser, Stühle und Servierschalen. Bestell jetzt, was fehlt, damit es rechtzeitig ankommt.
+236|Zähl die Plätze, bevor es die Gäste tun
+237|Countdown-Tüten
+238|Knallbonbons
+239|Cranberrysaft
+240|Frischkäse
+241|Kokoscreme, Dose (ca. 425 g)
+242|Pilzcremesuppe, Dose
+243|Rahmmais, Dose
+244|Croissant-Teig, Rolle
+245|Röstzwiebeln
+247|Arme kreuzen und mit beiden Nachbarn gleichzeitig ziehen. Die Witze werden vorgelesen, Stöhnen gehört dazu.
+248|Crème de Cassis
+249|Rinderminutensteak
+250|Gurken
+251|Tassen, Teller, Servietten nach eigener Art gefaltet. Ihre Arbeit ist den ganzen Nachmittag zu sehen.
+252|Schneide jede Pizza in kleine Quadrate, alle probieren und stimmen auf Zetteln ab. Wer gewinnt, sucht beim nächsten Mal den Nachtisch aus.
+253|Die Limette in Stücke schneiden, im Glas mit dem Zucker zerdrücken, mit Eis und Cachaça auffüllen.
+254|Scherenschnitt-Fähnchen quer durch den Raum
+256|Milchprodukte und Eier
+257|Brauner Rum
+258|Datum
+259|Tageslicht verzeiht Papier nicht
+260|Entscheide, was du anziehst, solange noch Zeit zum Bestellen oder Ändern ist.
+261|Cupcakes selbst verzieren
+262|Dekoration
+263|Frittierthermometer
+264|Dessertpizza
+265|Tomatenwürfel mit Chili, Dose (ca. 280 g)
+266|Tischglocke
+267|Brötchen
+268|Warme Brötchen
+269|Den Zucker in etwas heißem Wasser auflösen, den Zitronensaft und etwa 200 ml kaltes Wasser pro Glas dazugeben.
+270|Donair-Hackbraten
+271|Fertig
+272|Zeichne einen Turnierbaum auf einen großen Bogen Papier und kleb ihn an die Wand. Zweierteams, ein Erwachsener und ein Kind.
+273|Der Tisch: Servietten, Teller, Tischkarten
+274|Getrocknete Hibiskusblüten
+275|Getrocknete Schälerbsen
+276|Getränkespender
+277|Getränkespender mit Zapfhahn
+278|Getränkewanne
+279|Getränke und Eis
+280|Trockene Brotwürfel für die Füllung
+281|Nudeln
+282|Trockener Weißwein
+283|Schmortopf
+284|Jede Familie bringt ein Gericht und das Rezept auf einer Karte mit. Die Karten kommen in eine Schachtel, die zum Gastgeber des nächsten Jahres wandert.
+285|Jede Familie bringt drei Dutzend von einer Sorte mit. Jeder füllt sich eine gemischte Dose.
+286|Eierlauf
+287|Eiernudeln
+288|Eierpunsch (Eggnog)
+289|Eier
+290|Holunderblütensirup
+291|Räum die Spülmaschine und den Müll aus, bevor du mit dem Kochen anfängst. Dann folge dem <a href="#fire">Zeitplan</a>.
+292|Emaillebecher
+293|Enchilada-Soße
+295|Rotwein und Zitronenlimonade zu gleichen Teilen auf Eis, mit einer Zitronenscheibe.
+296|Zu gleichen Teilen, auf Eis gerührt, Orangenschale.
+297|Espressotassen
+299|Euchre ist das Hütten-Kartenspiel in Ontario. Vier Spieler, zwei Teams, ein Kartenspiel.
+300|Kondensmilch (ungesüßt), Dose (ca. 350 ml)
+301|In einem Kartenspiel steckt jedes Spiel, das du brauchst
+302|Beim Essen beantworten alle dieselbe Frage: das Beste dieser Woche, der schlimmste Job deines Lebens. Die Kinder wählen die Frage für nächste Woche.
+303|Jeder bringt einen Kuchen mit
+304|Jeder bringt ein Babyfoto mit. Häng sie mit Nummern auf und verteil Stifte.
+305|Jeder trägt sein eigenes
+306|Jeder geht mit einem Teller nach Hause
+307|Alle für fünfzehn Minuten raus mit einem Ball. Darauf haben die Kinder gewartet.
+308|Alle unterschreiben, die Kinder malen. In zehn Jahren ist es dein größter Schatz
+309|Alle laufen eine Runde durchs Wohnzimmer. Preise für das lustigste und das am meisten selbst gemachte Kostüm.
+310|Jeder schreibt drei Vorhersagen fürs Jahr auf. Zukleben und am nächsten 31. Dezember öffnen.
+311|Jeder schreibt drei Begriffe auf Zettel. Keine App, kein Bildschirm, nur eine Eieruhr.
+312|Herbstliche Tischdeko
+313|Familien-Spieleabend
+314|Familientreffen
+315|Großes Familientreffen
+316|Fetttrennkanne
+317|Weniger verlorene Drinks, weniger Gläser zu spülen
+318|Morgens füllen. Zu zweit werfen, nach jedem Fang einen Schritt zurück.
+319|Bei Amazon suchen
+320|Missratenes Gericht retten, Lake, Auftauen, Reste, Ofencheck und mehr
+321|Flache, damit sich das Fleisch nicht dreht
+322|Blumen in einer niedrigen Vase
+323|Klappstühle
+324|Klapptische
+325|Das Essen steht in der Mitte, alle reichen einander an
+326|Tischdecke im Fußballfeld-Look
+327|Für einen Kindergeburtstag reichen anderthalb bis zwei Stunden. Plane ein Spiel pro Viertelstunde, serviere das Essen in der Mitte und bring den Kuchen, bevor jemand müde wird. Schreib eine Endzeit auf die Einladung, die anderen Eltern werden es dir danken.
+328|Für nach dem Braten
+329|Für den Apfelpunsch und die heiße Schokolade
+330|Für den Aufschnitt und die Brezeln
+331|Für das Ende des Nachmittags
+332|Für den Abend: Musik, Spiele, Boxen zum Mitnehmen
+333|Für die erste Minute des Jahres
+334|Für den Gast, der es schärfer wollte
+335|Für die Kinder, die zur Party kommen
+336|Für die Flaute nach dem Nachtisch
+337|Für den am Grill
+338|Für die Party, nicht für die Küche
+339|Für den Raum
+340|Für den Tisch
+341|Für dieses Menü
+342|Für dich
+343|Für {n} Gast
+344|Vier Tafeln, von dunkel bis Vollmilch, in Stücke gebrochen. Ratet die Reihenfolge.
+345|Frankreich
+347|French Toast (Arme Ritter)
+348|Frische Minze, Bund
+349|Frische Pasta ist Mehl und Ei. Die Kinder drehen die Kurbel, alle essen, was sie geschnitten haben.
+350|Frittiertes Hähnchen
+351|Von den Einladungen bis zur letzten Stunde. Hak ab, was erledigt ist.
+352|Tiefkühlware
+353|TK-Spinat, gehackt
+354|TK-Okra, geschnitten
+355|TK-Pommes
+356|TK-Mozzarella-Sticks
+357|TK-Erbsen
+358|Tiefkühlpizza
+359|Tiefkühlpizzen
+360|Frittieröl
+361|Spieltag
+362|Ein Spieleabend funktioniert, wenn man das Essen mit einer Hand essen kann und die Spiele leicht genug für die Jüngsten und die Ältesten am Tisch sind. Misch die Teams nach Alter, halt die Runden kurz und spielt um etwas Albernes, zum Beispiel darum, wer nicht abwaschen muss.
+363|Knoblauchbrot
+364|Knoblauch, Knollen
+365|Deutschland
+366|Deutschland und Schweden: Kaffee und Kuchen
+367|Deutschland: Oktoberfest
+369|Gin Tonic
+370|Ginger Ale
+371|Ginger Ale auf Eis, Grenadine, eine Cocktailkirsche, wenn du eine hast.
+372|Ginger Beer
+373|Lebkuchenherz
+374|Gib einem größeren Kind die Zange und die Aufgabe, das Brett herumzutragen. Das ist der beste Job auf der Party.
+375|Glas voll Eis, Whisky, dann sehr kaltes Soda. Einmal sanft umrühren.
+376|Glasmarkierer
+378|Passen zum Kaffee
+379|Geht mit dem Sieger nach Hause
+380|Guter Kaffee
+381|Keksbrösel (Graham)
+382|Kekse, Schokolade und Marshmallows über der Glut. Der Grund, warum Kinder bis zum Dunkelwerden bleiben.
+383|Grapefruitlimonade
+384|Sauciere
+385|Grüne-Bohnen-Auflauf
+386|Grüne Bohnen
+387|Grüner Salat
+388|Grenadine
+389|Gegrillte Hähnchenbrust
+390|Maisgrieß (Grits)
+391|Rinderhackfleisch
+392|Tacos mit Rinderhack
+393|Gemahlener Kaffee
+394|Schweinehackfleisch
+395|Die Erwachsenen schneiden den Deckel, die Kinder höhlen aus und malen das Gesicht auf. LED-Kerze hinein.
+396|Guacamole, am Tisch gemacht
+397|Wer ist das Baby auf dem Foto?
+398|Gästebuch
+399|Gäste kommen. Hier ist der Plan.
+400|Gäste: {n}. Auf dem Menü: {c}. Die Liste steht unten, und solange ich aufpasse, geht niemandem das Eis aus.
+402|Halb naturtrüber Apfelsaft, halb Sprudel, beides kalt.
+403|Halb kaltes Helles, halb kalte Zitronenlimonade.
+404|Halb Eistee, halb Limonade.
+405|Ballwerfen in der Halbzeit
+407|Kochschinken mit Knochen
+408|Nagelklotz (Hammerschlagen)
+409|Um 23:55 Uhr austeilen
+410|Häng sie an einen Ast oder einen Besenstiel. Die Kleinsten zuerst, für sie ohne Augenbinde.
+411|Schlagsahne
+412|Lange Sandwichbrötchen
+413|Halte einen vollen Krug mit gestrecktem Arm vor dich. Wer am längsten durchhält, gewinnt. Kinder machen es mit einer kleinen Wasserflasche.
+414|Selbst gemachte Pizza
+415|Heißer Apfelpunsch
+416|Heiße Schokolade
+417|Trinkschokoladenpulver
+418|Heißer Kaffee für die zweite Tasse
+419|Hotdog-Brötchen
+420|Hotdog-Würstchen
+421|Hotdogs vom Grill
+422|Warmes Essen für vier Viertel
+423|Scharfe Soße
+424|Scharfe-Soßen-Set
+425|Heißer Apfelpunsch mit Bourbon
+426|Wie viele kommen? Die Liste braucht eine Zahl.
+428|Eis
+429|Eis und Flaschen, wo alle herankommen
+430|Eis ins Glas, dann Prosecco, Aperol und ein Schuss Soda. Orangenscheibe.
+431|In Deutschland und Österreich duften die Weihnachtsmärkte nach Glühwein, und die Kinder bekommen einen warmen Punsch ohne Alkohol. In Großbritannien zieht man am Tisch Knallbonbons. In Italien spielt man nach dem Essen Tombola. In den USA tauschen Familien Plätzchen: Jeder backt eine Sorte und geht mit einer gemischten Dose nach Hause.
+432|In Deutschland ist Kaffee und Kuchen der Besuch am Sonntagnachmittag: Gegen drei oder vier Uhr gibt es Kaffee und selbst gebackenen Kuchen, und die Familie setzt sich dazu. Schweden kennt die Fika, eine tägliche Pause mit Kaffee und etwas Süßem, bei der es um die Pause und die Gesellschaft geht. Beides ist die günstigste Art, Gäste zu haben: kein Abendessen zu kochen, und um sechs sind alle zu Hause.
+433|In Mexiko kommt das Essen in die Mitte, und jeder baut sich seinen Taco selbst. Maistortillas werden warm serviert, in ein Tuch gewickelt. An Geburtstagen schlagen die Kinder abwechselnd mit verbundenen Augen auf die Piñata, während die anderen singen. Nach dem Essen kommt die Sobremesa: Man bleibt am Tisch sitzen und redet, lange nachdem die Teller leer sind.
+434|In Spanien isst man um Mitternacht zwölf Trauben, eine zu jedem Glockenschlag. In Deutschland und Österreich gießen Freunde Wachs oder Zinn und lesen aus den Formen das kommende Jahr, und jedes Jahr läuft derselbe kurze Film. Im Süden der USA bringen Schwarzaugenbohnen am Neujahrstag Glück.
+435|In weiten Teilen Europas ist das Sonntagsessen der feste Punkt der Woche. Alle kennen die Uhrzeit, niemand braucht eine Einladung, und das Essen dauert lange, weil niemand es eilig hat, vom Tisch aufzustehen. Es funktioniert, weil es sich wiederholt: derselbe Tag, dieselbe Zeit und ein Gericht, mit dem alle irgendwann rechnen.
+436|In den USA ist es der vierte Donnerstag im November, in Kanada der zweite Montag im Oktober. In vielen Familien sagt reihum jeder, wofür er dankbar ist, bevor gegessen wird. Zwei ziehen am Gabelbein des Truthahns, und wer das größere Stück hat, darf sich etwas wünschen. Die Reste am nächsten Tag sind eine Tradition für sich.
+437|In den USA schenken Kinder jedem in der Klasse eine kleine Karte, damit niemand leer ausgeht. In Japan schenken Frauen am 14. Februar Schokolade und bekommen einen Monat später, am White Day, etwas zurück. In Finnland heißt der Tag Freundschaftstag und gilt Freunden genauso wie Paaren.
+438|Im Garten oder im Flur, nur mit hart gekochten Eiern. Großeltern sind erstaunlich gut darin.
+439|In {n} Tagen
+440|Indien
+441|Einstichthermometer
+442|Einladungen
+443|Irland
+444|Irish Coffee
+445|Irischer Whiskey
+446|So fühlt es sich nach einem Anlass an
+447|Italienische Bratwurst (Salsiccia)
+448|Italien
+449|Italien: Sonntagsessen
+450|Gefüllte Jalapeños
+451|Jalapeños
+452|Marmeladen- oder Honig-Set
+455|Barmaß
+456|Saftkaraffen
+457|Niedrig halten, damit man sich sieht
+459|Kicken im Garten
+460|Kidneybohnen, Dose (ca. 425 g)
+461|Kinder
+462|Es kommen Kinder, und jedes Getränk enthält Alkohol. Nimm eines aus „Ohne Alkohol“ dazu.
+463|Die Kinder decken den Tisch
+464|Kinderschürzen
+465|Kindergeburtstag
+466|Kinderpunsch
+467|Beschäftigung für den Kindertisch
+468|Kindertisch mit Aufgabe
+470|Großer Glaskrug
+471|Große Weingläser
+472|Lasagne
+473|Lasagneplatten
+474|Die Bilder vom letzten Jahr auf dem Tisch
+475|Boccia im Garten. Langsam genug für Großeltern, spannend genug für Teenager.
+476|Darin geht der übrige Kuchen nach Hause
+477|Dosen für die Reste
+478|Zitronensaft und Spirituose auf Eis, mit Soda auffüllen. Herb, nicht süß.
+480|Zitronenlimonade
+481|Limonade (selbst gemacht)
+482|Zitronen
+483|Wenig
+484|Wenig Verlust
+485|Wenig: Du schälst dünn und garst schonend. Viel: Du schneidest großzügig weg, magst Fleisch durchgebraten oder willst eine Reserve.
+486|Licht aus, Kerzen an
+487|Limette, Tomatensaft und scharfe Soße in ein Glas mit Salzrand auf Eis, dann das kalte Bier.
+488|Limetten
+489|Leinenservietten
+490|Liste kopiert
+491|Liste kopiert. Füg sie in eine Nachricht ein.
+492|Kastenform
+493|Lange Spieße
+495|Viel Eis, Gin, dann kaltes Tonic am Glasrand entlang.
+496|Bei gedämpftem Licht sieht jeder Tisch gut aus
+497|Wenig Licht, langer Abend
+498|Niedrig, damit man sich sieht
+499|Erstellt mit der Gerzsi-App, gerzsi.com
+501|Hauptgerichte
+502|Am Vortag zubereiten und abgedeckt aufbewahren. Eine Aufgabe weniger am Tag selbst.
+503|Pizzaabend zum Selberbelegen
+504|Macht aus einem Kuchentisch ein Café
+505|Mango-Lassi
+506|Mangopüree, Dose (ca. 850 g)
+507|Mangos
+508|Ahornsirup
+509|Ahornsirup-Karamell im Schnee
+510|Lachs mit Ahornglasur
+512|Tomatensoße (Marinara oder Pizzasoße)
+514|Kartoffelpüree
+515|Gleiche T-Shirts für alle
+516|Mayonnaise
+517|Fleisch und Fisch
+518|Hackbraten
+519|Schmelzkäse am Stück
+520|Mexikanische Trinkschokolade

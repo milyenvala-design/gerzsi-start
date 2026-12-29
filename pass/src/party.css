@@ -35,3 +35,4 @@ details.ideas[open]>summary .chev{transform:rotate(90deg)}details.ideas .chev{ma
 .shipn{display:flex;gap:10px;align-items:flex-start;background:color-mix(in srgb,var(--amber) 18%,var(--surf));border-radius:14px;padding:10px 14px;margin:10px 0;font-size:14.5px}.shipn .ic{width:20px;height:20px;flex:none;color:var(--pine);margin-top:1px}
 .act{padding:10px 0;border-top:1px solid var(--line)}.act b{display:block}.act span{color:var(--mut);font-size:15px}
 #pthemeCard .chip .ic{width:16px;height:16px}#pthemeCard .chip{padding:7px 13px;min-height:38px;font-size:14.5px}
+#plang{width:auto;min-height:44px;padding:6px 30px 6px 12px;border-radius:14px;font-size:14.5px;margin-left:auto;margin-right:8px;max-width:130px}

@@ -1,0 +1,483 @@
+521|Mexikanisches Bilder-Bingo. Der Ausrufer singt die Karten aus, Bohnen sind die Spielsteine. Für jedes Alter.
+522|Mexiko
+523|Mexiko: Taco-Abend
+525|Naher Osten
+526|Milch
+528|Mini-Marshmallows
+529|Minze und Limette mit Eis ins Glas, dann Sirup, Prosecco und Soda.
+531|Minzlimonade (Limonana)
+532|Ein-Minuten-Spiele
+533|Fehlt noch etwas? Bei Amazon suchen
+534|Wein, Weinbrand, Saft, Zucker und geschnittenes Obst am Vortag mischen. Kurz vor dem Servieren mit Sodawasser auffüllen.
+536|Mexikanischer Steinmörser (Molcajete)
+537|Steak nach Montreal-Art
+538|Moose Milk (kanadischer Milchpunsch)
+539|Viel
+540|Viel Verlust
+541|Weitere Werkzeuge
+543|Leg den gefrorenen Truthahn in den Kühlschrank. Ein Vogel von {w} braucht dort etwa {n} Tage.
+544|Mozzarella, gerieben
+545|Cocktailstößel
+546|Becher für die heißen Getränke
+547|Glühwein
+548|Mumienwickeln
+549|Musik, bevor der erste Gast klingelt
+550|Musik von der ersten Minute an
+551|Musik an, alle tanzen, Musik aus, alle erstarren. Ohne Material, klappt ab drei Jahren.
+552|Stopptanz
+553|Senf
+554|Senf-Set
+556|Namensschilder
+557|Nanaimo-Schnitten
+558|Servietten
+560|Silvester
+561|Ohne Alkohol
+562|Kein Motto
+563|Niemand muss den ganzen Tag einschenken
+564|Um Mitternacht spült niemand
+565|Niemand schaut fern, während die eigene Pizza im Ofen ist. Roll kleine Teigfladen aus, stell die Beläge in Schälchen hin und lass jeden eine belegen. Kinder essen, was sie selbst gemacht haben, und das Kochen ist das Abendprogramm.
+566|Antihaft-Grillplatte
+567|Nicht mitgezählt, weil die App kein Rezept dafür hat: {x}.
+568|Nichts geht kaputt
+569|Noch nichts ausgewählt. Such oben oder starte mit einem fertigen Menü:
+570|Auf dem Menü ist nichts ohne Fleisch. Nimm ein Gericht dazu, von dem vegetarische Gäste satt werden, zum Beispiel: {d}.
+571|Jetzt
+572|Anlässe
+573|Oft die einzige Würze am Fleisch
+575|Olivenöl
+576|Am Spieltag ist das Essen das zweite Ereignis. Es ist Fingerfood, das vor dem Anpfiff bereitsteht, damit auch die Gastgeber zuschauen können, und alle knabbern drei Stunden lang. Man trägt die Farben seines Teams, und die Werbespots und die Halbzeitshow gehören für alle dazu, die das Spiel nicht verfolgen.
+577|Am Tag selbst
+578|Auf dem Menü
+579|Eine große Karte von Anfang an auf dem Tisch, Stifte daneben.
+580|Eines an jedem Platz. Die Papierkrone bleibt das ganze Essen über auf.
+581|Einer tranchiert, einer schenkt ein, ein Kind läutet zum Nachtisch. Menschen kommen gern dorthin zurück, wo sie gebraucht werden.
+582|Ein Geschenk, ein Tipp
+583|Ein Saft pro Karaffe, Etikett an einer Schnur
+584|Ein langer Tisch schlägt vier kleine
+585|Einer macht das Hauptgericht, einer den Nachtisch, dieselbe Küche, eine Playlist.
+586|Ein neues Spiel pro Jahreszeit reicht
+587|Eine Papiertüte pro Stunde bis Mitternacht, in jeder eine kleine Aufgabe. Für Kinder, die aufbleiben wollen.
+588|Ein Teil Pimm's auf zwei Teile Zitronenlimonade in einem Krug, mit Obst, Gurke, Minze und viel Eis.
+589|Eine an jeder Tischecke, damit niemand hinüberlangen muss
+590|Eine Frage für alle
+591|Jeder einen Satz: was du ihm oder ihr fürs Jahr wünschst. Kürzer als eine Rede, bedeutet mehr.
+592|Nur die Beilagen sind ohne Fleisch. Mach eine davon so groß, dass sie als Mahlzeit reicht.
+593|Orangensaft
+594|Orangenlikör
+595|Orangen
+596|Früh bestellen, falls es zurückgehen muss
+597|Früh bestellen, die Größen einzusammeln dauert eine Woche
+598|Bestell oder reserviere das große Stück: {x}. Die guten sind vor Feiertagen schnell weg.
+599|Zwei Wochen vorher bestellen, sie sind schnell ausverkauft
+600|Online bestellen? Trag das Datum auf dem Party-Bildschirm ein, dann siehst du den letzten sicheren Bestelltag.
+601|BBQ-Rippchen aus dem Ofen
+603|Bratensoße
+604|Pancake-Bar
+605|Pancakes
+606|Vorrat
+607|Papel-Picado-Girlande
+608|Pappschalen fürs Essen
+609|Auf Papier wird geantwortet
+610|Pappteller und Becher
+611|Papier, Schere, Kleber. Jeder bastelt eine für jemanden am Tisch.
+612|Parmesan, am Tisch gerieben
+613|Parmesan, gerieben
+614|Party
+615|Mitgebseltüten
+616|Partyspiel
+617|Partyhüte und Tröten
+618|Rum-Bowle
+619|Päckchen weitergeben
+620|Nudeln
+621|Pastateller
+622|Pfirsichnektar
+623|Pfirsichnektar ins Glas, langsam mit kaltem Prosecco auffüllen.
+624|Peameal Bacon (kanadischer Pökelrücken)
+625|Pökelrücken am Stück gebraten
+626|Pökelrücken in Scheiben
+627|Pekannüsse
+628|Am Vortag schälen und schneiden. Geschnittene Kartoffeln im Kühlschrank unter kaltem Wasser aufbewahren, anderes Gemüse in geschlossenen Dosen.
+629|Schäl- und Garverlust
+630|Peperoni-Salami
+631|Philly Cheesesteak
+632|Handys in den Korb
+633|Fotoalbum
+634|Fotowand
+635|Such ein Motto aus und verschick die Einladungen. Frag, wer kein Fleisch isst und wer Allergien hat.
+636|Eine Farbe wählen und wiederholen
+637|Mürbeteigböden
+638|Pie- oder Tarteform
+639|Würstchen im Schlafrock
+641|Pimm's Cup
+642|Ananassaft
+643|Frische Ananas
+644|Pitabrote
+645|Pizzaschneider
+646|Pizzateig
+647|Pizzaschieber
+648|Pizzastein oder Backstahl
+651|Tischkarten
+652|Schlichte Cupcakes, Creme, Streusel. Es ist Beschäftigung und Nachtisch zugleich.
+653|Schlichte Pancakes und Schälchen mit Toppings. Die Kinder dekorieren, die Erwachsenen bewerten.
+654|Naturjoghurt
+655|Die aus Plastik für den Balkon
+656|Teller und Becher
+657|Polen
+658|Schweinekoteletts mit Knochen
+659|Schweinekoteletts aus der Pfanne
+660|Schweinerückenbraten
+661|Schweinerücken am Stück, ohne Knochen
+662|Schweinerippchen
+663|Schweineschulter mit Knochen
+664|Schweinefilet
+665|Schmorbraten
+666|Kartoffelpresse
+667|Kartoffelsalat
+668|Kartoffeln
+669|Poutine (Pommes mit Käse und Bratensoße)
+670|Puderzucker
+671|Vorhersagen im Umschlag
+672|Die Minze mit Zucker und Limette andrücken, mit Eis und Soda auffüllen.
+673|Die Minze mit Zucker und Limette andrücken, Rum und Eis dazu, mit Soda auffüllen.
+674|Die Minze mit dem Zucker andrücken, den Becher mit zerstoßenem Eis füllen, den Bourbon darübergießen.
+675|Brezel an der Schnur
+676|Die Brezeln hängen an einer Leine, Hände auf den Rücken.
+677|Hochrippe mit Knochen (Prime Rib)
+678|Hochrippe, 3 Rippen
+679|Obst und Gemüse
+681|Pulled Pork aus dem Ofen
+682|Kürbisschnitzen
+683|Kürbiskuchen (Pumpkin Pie)
+684|Kürbispüree, Dose (ca. 425 g)
+685|Bowleschale mit Kelle
+686|Bowlen
+687|Bowlen und Krüge
+688|Am Vortag zusammenstellen, abdecken und kalt stellen. Am Tag selbst backen und 10 bis 15 Minuten mehr einplanen, weil es kalt in den Ofen kommt.
+689|Pâté chinois (Hackauflauf aus Québec)
+690|Warmer Käsedip (Queso)
+692|Rosinen
+693|Rezepttausch
+694|Rot und schwarz, Hütte mit einem Handgriff
+695|Rote Sangria
+696|Rotwein
+697|Entfernen
+698|Reis
+700|Den Glasrand in Selleriesalz tauchen, Eis, Wodka, Clamato, scharfe Soße und Worcestersoße dazugeben.
+701|Backblech mit Rand
+702|Reife Bananen
+703|Röstkartoffeln
+704|Gebratener Truthahn, 5,5 bis 6,5 kg
+705|Ofengemüse
+706|Bräter
+707|Bräter mit Rost
+708|Pasta gemeinsam ausrollen
+709|Romana- oder Blattsalat
+710|S'mores in der Dämmerung
+711|Sicher im Kürbis und neben Kostümen
+712|Salatdressing oder Dip
+713|Salatschleuder
+714|Lachsfilet mit Haut
+716|Salsa-Verkostung
+717|Am Vortag salzen oder in Lake legen. Über Nacht offen im Kühlschrank lassen, dann wird die Haut knusprig.
+718|Gleicher Ort, gleiche Pose, jedes Mal. Ausdrucken und das vom letzten Mal auf den Tisch legen.
+719|Toastbrot, Scheiben
+720|Soße, Käse und sechs Beläge in Schälchen, in einer Reihe. Jeder bekommt ein Viertel Backpapier mit seinem Namen.
+721|Topf mit Deckel
+722|Sag wann, wie viele und was du servieren willst. Gerzsi rechnet aus, was du kaufen musst und wann du anfängst.
+723|Kartoffelgratin
+724|Sorbetkugeln in die Schale, kurz vor dem Servieren Saft und Limonade darübergießen. Daran erinnern sich Kinder.
+725|Spielblöcke
+726|Rührei
+727|Suchen
+728|Bei Amazon suchen
+729|Bei Amazon nach einem Geschenk suchen
+730|Bei Amazon nach allem suchen
+731|Bei Amazon zu diesem Motto suchen
+732|Bei Amazon suchen: Luftballons, Girlande, Kleid…
+733|Bei Amazon suchen: Spiele, Lautsprecher, Mitgebsel…
+734|Bei Amazon suchen: Tischläufer, Kerzen, Becher…
+735|Suchen: Chili, Wings, Bowle…
+736|Ganzen Zeitplan ansehen
+737|Die Zahlen hinter der Liste ansehen
+738|Gib den Gästen die Reste mit
+739|Liste senden
+740|Gestreifter mexikanischer Tischläufer
+741|Servierplatten
+742|Trag das Datum ein, dann bekommt jede Aufgabe unten ihren Tag.
+743|Die Stimmung: Tischdecke, Deko, Outfit
+744|Deck den Tisch. Stell die Servierschalen hin und kleb an jede einen Zettel mit dem Gericht, das hineinkommt.
+745|Alles außer dem Soda mit Eis schütteln, auf frisches Eis abseihen, mit Soda auffüllen.
+746|Kräftig mit frischem, abgekühltem Espresso und Eis schütteln, bis es schäumt, dann abseihen.
+747|Kräftig mit Eis schütteln und abseihen. Drei Zutaten, also muss die Limette frisch sein.
+748|Gin, Zitronensaft und Zucker mit Eis schütteln, ins Glas abseihen, mit Sekt auffüllen.
+749|Mit Eis schütteln und auf frisches Eis abseihen.
+750|Mit Eis schütteln und auf frisches Eis abseihen. Salz nur an den halben Rand, dann kann jeder wählen.
+751|Mit Eis schütteln und abseihen.
+752|Mit Eis schütteln, auf zerstoßenes Eis gießen, Minze obendrauf.
+753|Hauchdünn geschnittenes Rindfleisch
+754|Shepherd's Pie (Hackauflauf mit Kartoffelpüree)
+755|Sorbet
+756|Sorbet-Bowle für Kinder
+758|Einkaufsliste
+759|Einkaufsliste für {n} Gast
+760|Kurze Stiele, damit ihr euch seht
+761|Schottisches Buttergebäck
+762|Kokosraspel
+763|Garnelen mit Maisgrieß
+764|Garnelen, geschält, roh
+765|Beilagen
+766|Straßenkreide
+767|Die Hibiskusblüten 10 Minuten köcheln, abseihen, süßen, kaltes Wasser dazugeben und kühlen.
+768|Den Tee mit zerstoßenen Gewürzen und Wasser köcheln, Milch und Zucker dazugeben, noch einmal aufkochen und abseihen.
+769|Singapur
+771|Sechs Hinweise auf Papier im Haus oder im Garten, der letzte führt zum Kuchen.
+772|Aufschneiden und herumreichen
+773|Kochschinken, Scheiben
+774|Mini-Brötchen für Slider
+775|Schiebt sie ohne Drama rein und raus
+776|Sloppy Joes (Hackfleisch-Sandwich)
+777|Schongarer
+778|Kleine Auflaufform
+779|Kleine Tassen beenden das Essen auf italienische Art
+780|Kleines Gastgeschenk
+781|Klein, günstig, und der Anfang einer Tradition
+782|Räucherwurst
+783|Snackschalen
+784|Snack-Helm
+785|Einige Gäste essen kein Fleisch
+786|Etwas fürs Haus, nicht noch eine Flasche
+787|Etwas Kleines an der Tür
+788|Etwas Kleines zum Mitnehmen
+789|Etwas zum Anziehen
+790|Saure Sahne
+791|Quellen: USDA Agriculture Handbook 102, Food Yields; USDA Table of Cooking Yields for Meat and Poultry (2014); US Foods Produce Yields guide. Die Portionen sind Faustregeln aus dem Catering, Kinder zählen als halbe Portion. Dein Messer und dein Ofen weichen ein wenig ab.
+792|Sojasoße
+793|Spaghetti mit Fleischbällchen
+794|Spanien
+795|Wunderkerzen
+796|Sekt
+797|Spinat-Artischocken-Dip
+798|Erbsensuppe
+799|Tippfelder
+800|Zehn Becher stapeln, Wattebällchen mit dem Löffel tragen, einen Luftballon in der Luft halten. Je eine Minute, laut mit Absicht.
+801|Setz die Getränke an, die eine Nacht im Kühlschrank brauchen: {x}.
+802|Steak-Abend
+803|Steaks, ohne Knochen
+804|Steaks aus der Pfanne
+805|Gedämpfter Brokkoli
+806|Den Tee stark ziehen lassen, den Zucker heiß einrühren, dann kaltes Wasser dazugeben und kühlen.
+807|Maßkrugstemmen
+808|Immer noch die, die aufgehoben wird
+809|Alles außer dem Ginger Ale in der Schale verrühren und kühlen. Ginger Ale und einen großen Eisblock dazugeben, wenn die Gäste kommen.
+810|Saft, Zitrone und Gewürze vorab in einem Krug verrühren. Der Wodka kommt in jedes Glas, so können Fahrer ihn weglassen.
+811|Zucker und Bitter mit einem Schuss Wasser verrühren, Bourbon und einen großen Eiswürfel dazu, Orangenschale obendrauf.
+812|Wokpfanne mit Hähnchen und Gemüse
+813|Großer Topf und Sieb
+814|Käsemakkaroni vom Herd
+815|Erdbeeren
+816|Erdbeerbowle
+817|Lichterkette
+818|Lichterkette oder Kerzen
+819|Gefüllte Paprika
+820|Brotfüllung (Stuffing)
+821|Zucker
+822|Zucker und Whiskey in ein warmes Glas, heißer Kaffee, dann leicht geschlagene Sahne obenauf.
+823|Die geschnittenen Erdbeeren zuckern und 2 Stunden im Kühlschrank in etwas Wein ziehen lassen. Den restlichen kalten Wein und den Sekt im letzten Moment dazugeben.
+824|Sonntagsessen mit der Familie
+825|Sonntagshähnchen
+826|Schweden
+827|Süß zur Weißwurst, scharf zum Rest
+828|Süßer Eistee
+829|Süßkartoffelauflauf
+830|Süßkartoffeln
+831|Roter Wermut
+832|Gezuckerte Kondensmilch, Dose
+834|Tischdecke zum Ausmalen
+835|Tischquiz
+836|Tischdecke
+837|Tischdecke, die auf den langen Tisch passt
+838|Tischdecke, Deko, etwas zum Anziehen. Such nach allem, was noch fehlt.
+839|Taco-Schalen
+840|Boxen zum Mitnehmen
+841|Tartelette-Böden
+842|Teeauswahl
+843|Zweierteams und eine Rolle Toilettenpapier. Die schnellste Mumie gewinnt.
+844|Sag mir, wer kommt und was du servieren willst. Ich rechne, du bist Gastgeber.
+845|Zehn Fragen, Zweierteams, Antworten auf Papier. Eine Runde über die Familie selbst.
+847|Tequila und Limette auf Eis, mit Grapefruitlimonade auffüllen, eine Prise Salz.
+848|Kleine Dankeschöns
+849|Dankbarkeits-Tischdecke
+850|Thanksgiving
+851|Dieses Datum ist vorbei. Wähl ein neues.
+852|Auftauplaner
+853|Die amerikanische Grillsaison geht von Ende Mai bis Anfang September, mit dem 4. Juli in der Mitte. Einer steht am Grill, alle anderen bringen eine Beilage oder einen Nachtisch mit, und die Kinder rennen durch den Rasensprenger. Aus Gewohnheit bringt jeder etwas mit: Frag einen Gast, was er mitbringen kann, und er freut sich.
+854|Der britische Sonntagsbraten ist Braten, Röstkartoffeln, Gemüse und viel Soße, am frühen Nachmittag auf dem Tisch. An Weihnachten liegt an jedem Platz ein Knallbonbon: Zwei ziehen daran, es knallt, und darin sind eine Papierkrone, ein kleines Geschenk und ein schlechter Witz, der vorgelesen werden muss. Die Krone tragen alle bis zum Ende des Essens.
+855|Das italienische Sonntagsessen ist lang und kommt in Gängen: erst eine Kleinigkeit, dann die Pasta, dann das Fleisch mit Gemüse, dann Obst oder etwas Süßes, dann Kaffee. Die Pasta ist ein eigener Gang, keine Beilage. Vor dem Essen gibt es einen Aperitivo, ein leichtes Getränk mit ein paar Oliven. Nach dem Essen trinkt man Espresso; Milchkaffee gehört zum Morgen.
+856|Das italienische Familienbingo, an Weihnachten mit Kleingeld oder Bohnen gespielt. Die Zahlen haben Spitznamen, der Ausrufer macht sie lustig.
+857|In den Mengen ist schon enthalten, was beim Schälen, Putzen und Garen verloren geht.
+858|Das Brett ist die Servierplatte
+859|Die Hüttenpfanne
+860|Der Kuchen kommt mit Kerzen, eine pro Jahr oder eine große, und vor dem Auspusten wünscht man sich still etwas. In den Niederlanden gratulieren die Gäste der ganzen Familie, nicht nur dem Geburtstagskind. In Mexiko singt man „Las Mañanitas“, und das Geburtstagskind beißt als Erstes ohne Gabel in den Kuchen.
+861|Der Kuchen bekommt eine Bühne
+862|Der Kuchen ist die Tischdeko
+863|Die Karte, die alle unterschreiben
+864|Das klassische Mitbringsel
+865|Am Vortag
+866|Das Rautenmuster macht die Arbeit
+867|Das Souvenir vom Volksfest, mit einer Botschaft aus Zuckerguss
+868|Das Familienfoto
+869|Die Stammbaum-Wand
+870|Der schnellste Weg, einen Raum zu verändern
+871|Hält die ungebetenen Gäste fern
+872|Die Gastgeber benutzen ihn jedes Jahr
+873|Die Kinder basteln die Tischkarten und entscheiden, wer wo sitzt.
+874|Die Kinder werden sich darum streiten, wer läutet
+875|Die letzte Runde ist süß: Schokocreme, Banane, ein paar Marshmallows. Die machen die Kinder.
+876|Die Zahlen hinter der Liste
+877|Das Naheliegende, und immer willkommen
+878|Mehr Deko braucht der Tisch nicht
+879|Aus dem Bräter kommt die Soße
+880|Das Gesellschaftsspiel: einen Film, ein Buch oder ein Lied darstellen, ohne zu sprechen.
+881|Die Party ist in {n} Tagen. <b>Bestell spätestens an diesem Tag: {d}</b>, und prüf bei jedem Artikel das Lieferdatum, bevor du kaufst.
+882|Die Party ist heute
+883|Die Party ist morgen
+884|Das Foto des Abends
+885|Der Raum sagt, was heute für ein Tag ist
+886|Der Raum wird zur Pizzeria
+887|Der Tisch wird zum Spielfeld
+888|Der Tisch ist schon abgeräumt und alle sitzen. Ein Spiel, dann nach Hause.
+889|Am Sonntag ist der Tisch der Raum
+890|Der Tisch selbst beschäftigt sie
+891|Der Wanderpokal
+892|Der Spaziergang
+893|Die ganze Familie geht spazieren, während der Vogel ruht.
+894|Motto, wenn du magst
+895|Es ist nie genug Soße auf dem Tisch
+896|Schluss mit dem „Wo sitze ich“
+897|Dickes Glas, großer Henkel
+898|Drei Salsas, mild bis scharf, nummeriert. Alle raten, welche welche ist.
+899|Etagere
+900|Zeitplan
+902|Wenn ihr um <b>{a}</b> esst, beginnt die erste Aufgabe um <b>{b}</b>.
+903|Heute
+904|Tomatensaft
+905|Tomatenmark
+906|Tomatensuppe mit Käsetoast
+907|Tomaten
+909|Morgen
+910|Tonic Water
+911|Zu knapp für die meisten Lieferungen. Nimm das als Liste für den Laden.
+912|Belag-Bar
+913|Tortilla-Chips
+914|Tortillawärmer
+915|Turnier an der Wand
+916|Tourtière (Fleischpastete aus Québec)
+917|Trattoria mit einem Handgriff
+918|Übersteht jede Reise, mögen alle
+919|Schatzsuche
+920|Süßigkeitentüten
+921|Thunfisch-Nudel-Auflauf
+922|Thunfisch, Dose (ca. 140 g)
+923|Truthahnbrust mit Knochen
+924|Truthahn-Spaziergang
+925|Zwölf Trauben
+926|Zwölf Trauben in einem Becher für jeden Gast. Eine pro Glockenschlag um Mitternacht, schwerer als es klingt.
+927|Zwanzig Minuten um den Block zwischen Hauptgang und Nachtisch. Der Nachtisch schmeckt besser, und niemand schläft auf dem Sofa ein.
+928|Zwei Bretter, acht Säckchen. Das Spiel, das in jedem amerikanischen Garten steht.
+929|Noch zwei Tage
+930|Zwei, eine für jedes Tischende
+931|Großbritannien
+932|USA
+933|USA und Kanada: Thanksgiving
+934|USA: Grillfest im Garten
+935|USA: Spieltag
+936|Alle Haken entfernen
+937|In zehn Minuten aufgehängt
+938|Valentinstag
+939|Vanilleeis
+940|Alkoholfreier Mojito
+941|Wodka
+942|Wodka und Limette auf Eis in den Becher, mit Ginger Beer auffüllen.
+943|Wodka auf Eis, mit naturtrübem Apfelsaft auffüllen, eine Prise Zimt.
+944|Warme Getränke
+945|Warme Hände, langsamer Abend
+946|Mit Zimt und Orangenscheiben erwärmen und auf kleiner Stufe halten.
+947|Den Apfelsaft mit Zimt im Schongarer erwärmen. Der Bourbon kommt in jeden Becher, so bekommen Kinder und Fahrer ihn pur.
+948|Die Säfte mit Früchtetee und Zimt erwärmen. Es riecht wie Glühwein, und alle dürfen es trinken.
+949|Die Milch erwärmen, den Kakao einrühren, auf der Warmhaltestufe lassen.
+950|Den Wein mit Orangenscheiben, Zucker, Zimt und Nelken erwärmen. Nicht kochen lassen, sonst verfliegt der Alkohol.
+951|Den Wein mit den Gewürzen und dem Zucker erwärmen, am Ende den Wodka dazugeben und mit Rosinen und Mandeln in der Tasse servieren.
+952|Wasserbomben
+953|Wassermelone
+954|Wassermelonen-Agua-fresca
+955|Wir essen um
+956|Familienbrunch am Wochenende
+957|Was ein Gast zum Kaffeebesuch mitbringt
+958|Was servierst du?
+959|Was dieses Menü brauchen könnte
+960|Wann und wie viele
+961|Die Spirituosen in die Milch rühren, dann das weiche Eis unterheben. Muskat darüberreiben.
+965|Weißer Rum
+966|Ganzes Hähnchen
+967|Ganzes Brathähnchen
+968|Ganzer Truthahn
+969|Weit und flach, die Pasta bleibt heiß
+970|Mit Klammern, damit der Wind sie nicht mitnimmt
+971|Servierbretter aus Holz
+972|Wollsocken
+973|Schreib den Namen und wessen Kind du bist
+974|Gartenspiele
+975|Zwiebeln
+976|Dein Countdown
+977|Zucchini
+978|etwa {n} Stück
+979|Flasche (1 Liter)
+980|Flasche (ca. 500 g)
+981|Flasche (2 Liter)
+982|Flasche (ca. 0,95 Liter)
+983|Flasche (ca. 1,4 Liter)
+984|Flasche (ca. 1,4 Liter)
+985|Flasche (ca. 1,5 Liter)
+986|Flasche (ca. 1,9 Liter)
+987|Flasche (750 ml)
+988|Dose (355 ml)
+989|Dose (ca. 800 g)
+990|Dose (ca. 1,4 Liter)
+991|Dose (ca. 170 g)
+992|kann am Vortag begonnen werden
+993|Packung (1 Liter)
+994|Packung (ca. 0,95 Liter)
+995|Packung (ca. 0,95 Liter)
+996|Kupferbecher
+997|Cocktailschale
+998|Sektglas
+999|Glas (ca. 450 g)
+1000|Glas (ca. 680 g)
+1001|Kanister (ca. 3,8 Liter)
+1002|Metallbecher
+1003|Becher
+1004|benötigt: {x}
+1005|ohne Alkohol
+1006|Bowleglas
+1007|Tumbler
+1008|Longdrinkglas
+1009|am Vortag
+1010|heute
+1011|Becher (ca. 1,4 Liter)
+1012|zwei Tage vorher
+1013|Weinglas
+1014|{n} Tage vorher
+1015|{n} Portionen
+1016|{n} Wochen vorher
+1017|{x} ist vom Menü gestrichen
+1018|{x} steht auf dem Menü
+1019|Einkaufsliste für {n} Gäste
+1020|Für {n} Gäste
+1021|Bräuche anzeigen
+1022|Das kommt auf den Tisch
+1023|Antippen, und es steht auf dem Menü. Die Zutaten landen auf der Einkaufsliste.
+1024|Was ihr zusammen machen könnt
+1025|Was es braucht: Zubehör und Werkzeug
+1026|Geschenke und Mitgebsel
+1027|Nichts unter diesem Namen. Versuch ein Wort, etwa „Hähnchen“ oder „Bowle“. Ein eigenes Gericht kannst du im <a href="#fire">Zeitplan</a> hinzufügen.
+1028|Prüf, ob Salz, Pfeffer, Öl und die üblichen Gewürze im Haus sind.

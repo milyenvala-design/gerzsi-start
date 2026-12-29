@@ -1,0 +1,490 @@
+0|, los niños cuentan como media ración
+1|1 semana antes
+2|Molde de 20×20 cm
+3|Fuente de horno de 23×33 cm
+4|<b>Vasos:</b> {g} si vas lavando sobre la marcha, o unos {c} vasos desechables. <b>Hielo:</b> medio kilo por invitado, y la mitad más si las bebidas se sirven con hielo. Está en la lista.
+5|<b>Solo quedan {n} días.</b> Compra solo lo que llegue como muy tarde este día: {d}. Lo demás, cómpralo en una tienda.
+6|Un churrasco brasileño dura toda la tarde. La carne sale de la parrilla poco a poco, se corta en una tabla y se pasa, y la gente come de pie junto al fuego con una bebida en la mano. Arroz, ensaladilla de patata y una ensalada de tomate y cebolla esperan al lado. Nadie se sienta ante un plato grande.
+7|Un clásico británico: un regalito envuelto en muchas capas, y cada vez que para la música se quita una.
+8|Un juego de mesa canadiense: se lanzan discos de madera con el dedo hacia el centro de un tablero redondo. Se aprende en cinco minutos.
+9|Un balón y dos pares de zapatos como porterías. Todas las edades, equipos mezclados.
+10|Una cesta junto a la puerta, y el primer móvil que entra es el del anfitrión. Salen con el café.
+11|Uno grande, junto a la puerta
+12|Una hoja grande de papel, con la generación mayor arriba. Cada uno se añade.
+13|Un juego de mesa para todas las edades
+14|Una caja de tizas en la entrada entretiene a los pequeños una hora.
+15|El regalo favorito de quien recibe en una cabaña
+16|Base crujiente en un horno de casa
+17|Una tarjeta escrita a mano
+18|Un tarro junto a cada plato para llevar a casa
+19|Una tarea para cada invitado
+20|Un tronco, unos clavos, y cada jugador da un golpe por ronda con el lado estrecho del martillo. Un clásico de las fiestas alemanas para adultos.
+21|Un mortero de coctelería y dos vasos
+22|Un mantel de papel y rotuladores. Cada uno escribe o dibuja algo. Guárdalo y sácalo el año que viene.
+23|Una receta pide un peso listo para comer. La tienda lo vende con piel, hueso y agua. La lista divide uno entre otro. El porcentaje indica cuánto de lo que compras acaba en el plato.
+24|Una reunión familiar es para quienes se ven una vez al año. Las etiquetas con el nombre parecen una tontería y evitan tener que preguntar otra vez cómo se llama el marido de la prima. Sienta a los mayores y a los pequeños en la misma mesa, y dale al día un momento compartido, como una foto o un brindis.
+25|Un trofeo ridículo que el ganador se lleva a casa y tiene que traer la próxima vez.
+26|Una lista de samba o bossa nova, sonando antes de que llegue el primer invitado.
+27|Un detalle junto a la puerta
+28|Un detalle que la gente nota
+29|Una cuerda, pinzas y veinte fotos impresas de todas las edades.
+30|Algo dulce para el anfitrión
+31|Una cuadrícula de diez por diez en una cartulina, todos eligen casillas, y el marcador al final de cada cuarto decide quién gana. Se juega por caramelos.
+32|Un brindis de cada uno
+33|Añade una bebida sin alcohol. Siempre hay alguien que conduce.
+34|Adultos
+35|Agua de Jamaica
+36|Patatas fritas en freidora de aire
+37|Palitos de mozzarella en freidora de aire
+38|Harina de trigo
+39|Galletas amaretti
+40|Enlaces de búsqueda de Amazon.
+43|Zumo de manzana turbio (sidra sin alcohol)
+44|Zumo de manzana
+45|Tarta de manzana
+46|Zumo de manzana con gas (Apfelschorle)
+48|Amargo de angostura, botella pequeña
+49|Por el mundo
+50|Corazones de alcachofa, lata (aprox. 400 g)
+51|Pide a cada familia que hornee una. Corta porciones pequeñas para poder probarlas todas.
+52|En una mesa de cerveza bávara se brinda con «Prost», se mira a los ojos y se chocan las jarras por abajo, donde el vidrio es grueso. Los colores son los rombos azules y blancos de Baviera. La gente se sienta junta en bancos largos, también con desconocidos, y la comida es sencilla y salada.
+53|Australia
+54|Set de especias para barbacoa
+55|Salsa barbacoa
+56|Beicon
+57|Beicon al horno
+58|Baguettes
+59|Alubias guisadas (baked beans)
+60|Alubias guisadas, lata (aprox. 800 g)
+61|Jamón cocido al horno
+62|Macarrones con queso al horno
+63|Patatas asadas enteras
+64|Salmón al horno
+65|Mini bocadillos al horno
+66|Ziti al horno
+67|Panadería
+68|Repostería
+69|Manzanas para hornear
+70|Patatas grandes para asar
+71|Batidor de varillas
+72|Globos y guirnalda
+73|Pan de plátano
+74|Guirnalda y globos
+75|Pan bannock
+76|Velas de pilas
+77|Colas de castor (masa frita)
+78|Pecho de ternera
+79|Pecho de ternera al horno
+80|Aguja de ternera para asar
+81|Estofado de ternera
+82|Jarras de cerveza
+83|Cerveza, botellas o latas
+84|Antes de abrirlo, hay que adivinar qué es. Los fallos son lo divertido.
+85|Pimientos
+86|Pimientos grandes para rellenar
+88|Votación de la mejor pizza
+89|Fuente grande para servir
+90|Cartones de bingo con cosas que saldrán en los anuncios: un perro, una camioneta, un famoso. Mantiene en la sala a quienes no siguen el partido.
+91|Cumpleaños
+92|Frijoles negros, lata (aprox. 425 g)
+93|Té negro, bolsitas
+94|Tritura el zumo de limón, el azúcar y las hojas de menta con hielo y un poco de agua hasta que quede granizado.
+95|Tritura la sandía con unos 100 ml de agua por vaso, lima y azúcar. Cuela y enfría.
+96|Tritura hasta que quede fino y sirve frío.
+97|Tritura con una taza de hielo por bebida hasta que quede fino.
+98|Batidora de vaso
+100|Decoración azul y blanca
+101|Altavoz Bluetooth
+102|Juego de mesa después del café
+103|Petanca italiana (bocce)
+104|Hierve el jarabe de arce hasta el punto de bola blanda, viértelo en tiras sobre una bandeja de nieve limpia o hielo picado y enróllalo en un palito de madera. Los adultos vierten, los niños enrollan.
+105|Comprado
+107|Brandy
+108|Brasil
+109|Brasil: churrasco
+110|Pan rallado
+111|Desayuno
+112|Pastel de desayuno al horno
+113|Salchichas de desayuno
+114|Gran Bretaña: asado del domingo
+115|Brócoli
+116|Azúcar moreno
+118|El brunch es la forma más fácil de recibir a una familia: termina a primera hora de la tarde, los niños están en su mejor momento y casi todo se puede preparar la noche anterior. En Estados Unidos es el clásico del Día de la Madre y de Pascua.
+119|Pompas de jabón
+120|Mantel de cuadros rojos y negros
+121|Alitas Buffalo al horno
+122|Panes de hamburguesa
+123|Hamburguesas a la parrilla
+124|Mantequilla
+125|Tartaletas de mantequilla (butter tarts)
+126|Suero de mantequilla
+127|Panecillos de suero de mantequilla (biscuits)
+128|Compra más que el número
+129|Compra las bebidas y todo lo que aguanta: latas, pasta, harina, azúcar, artículos de papel.
+130|Compra lo fresco: carne, frutas y verduras, lácteos, pan.
+131|Compra el hielo o empieza a hacerlo. Enfría las botellas.
+132|Les regala una hora a los adultos
+133|Repollo
+137|Set de caipiriña
+138|Velas de tarta
+139|Tenedores de postre y platos pequeños
+140|Soporte para tartas
+142|Canadá
+143|Canadá: cena en la cabaña
+144|El Día de Acción de Gracias canadiense es en octubre, el segundo lunes, y el fin de semana largo sirve para cerrar la cabaña y reunir a la familia en una gran comida. En Quebec, la primavera es la cabaña de azúcar: una mesa larga, un menú en torno al jarabe de arce y jarabe caliente vertido sobre nieve limpia, que se endurece y se enrolla en un palito.
+145|Cena canadiense
+146|Velas
+147|Cuenco para caramelos
+148|Tomate en conserva
+149|Wok de acero al carbono
+150|Juego de cartas y dados
+151|Cartas junto al fuego
+152|Tarjetas para toda la familia
+153|Zanahorias
+154|Trincha en la mesa, es parte del espectáculo
+155|Tabla de trinchar
+156|Juego de trinchar
+157|Cassis en la copa, completa con cava frío.
+158|Sartén de hierro fundido
+159|Tablas de cedro para parrilla
+160|Salmón en tabla de cedro
+161|Apio
+162|Centro de mesa
+163|Calientaplatos u olla lenta
+164|Copas de cava
+165|Mímica
+166|Mímica con sombrero
+167|Más baratas y más alegres que los juguetes de plástico
+168|Comprueba antes que cabe en el horno
+169|Mantel de cuadros
+170|Cheddar rallado
+171|Queso en granos (cheese curds)
+172|Rallador de queso
+173|Queso en lonchas
+174|Licor de cereza
+175|Pasta Alfredo con pollo
+176|Pechuga de pollo sin hueso
+177|Pechugas de pollo a la sartén
+178|Filete de ternera empanado con salsa blanca
+179|Sopa de pollo con fideos
+180|Caldo de pollo o de ternera
+181|Pollo a la parmesana
+182|Pollo troceado con hueso
+183|Pastel de pollo
+184|Contramuslos de pollo con hueso
+185|Alitas de pollo
+186|Los niños van disfrazados de puerta en puerta y dicen «truco o trato». Una calabaza encendida o la luz del porche indican que en esa casa dan caramelos. Tallar la calabaza es la tarea familiar de la semana anterior, y las pipas tostadas son el premio del cocinero.
+187|Chili
+188|Galletas con pepitas de chocolate
+189|Pepitas de chocolate
+190|Cata de chocolate
+191|Elige la comida y las bebidas, y la lista se escribe sola.
+192|Almejas troceadas, lata (aprox. 185 g)
+193|Navidad
+194|Mantel navideño
+195|Canela en rama
+196|Velas de citronela
+197|Crema de almejas (clam chowder)
+199|De tela para una cena, de papel para mucha gente
+200|Servilletas de tela
+201|Soda
+202|Sal gruesa
+203|Con telarañas y unos murciélagos ya basta
+204|Salchichas de cóctel
+205|Set de coctelera
+206|Cócteles
+207|Cacao en polvo
+208|Café
+209|Licor de café
+210|Cafetera o termo
+211|Ponche de huevo frío en el bol, bourbon o ron al lado, nuez moscada por encima.
+212|Primero el zumo de naranja frío, luego el cava. No remuevas.
+213|Las tortillas frías se rompen
+214|Ensalada de col (coleslaw)
+215|Berza (collard greens)
+216|Color con un solo gesto
+217|Bingo de anuncios
+218|Confirma cuántos vienen. Haz sitio en la nevera y en el congelador.
+219|Cocínalo el día anterior y recaliéntalo con cuidado. Los guisos y estofados saben mejor al segundo día.
+220|Cocinadlo juntos
+221|Intercambio de galletas
+222|Lata para galletas
+223|Tazas de cobre
+224|Copiar
+225|Aquí no se puede copiar
+226|Mazorcas de maíz
+227|Tortillas de maíz
+228|Mazorcas de maíz
+229|Pan de maíz
+230|Cornhole (lanzamiento de saquitos)
+231|Cornhole, lanzamiento de aros, carrera de sacos. Equipos por rama de la familia.
+232|Harina de maíz
+234|Desfile de disfraces
+235|Cuenta platos, vasos, sillas y fuentes. Pide ya lo que falte, para que llegue a tiempo.
+236|Cuenta los asientos antes de que lo hagan los invitados
+237|Bolsas de cuenta atrás
+238|Petardos de mesa (crackers)
+239|Zumo de arándano rojo
+240|Queso crema
+241|Crema de coco, lata (aprox. 425 g)
+242|Crema de champiñones, lata
+243|Maíz en crema, lata
+244|Masa de cruasán refrigerada
+245|Cebolla frita crujiente
+247|Cruza los brazos y tira a la vez con los dos vecinos. Los chistes se leen en voz alta, y quejarse forma parte del juego.
+248|Crema de cassis
+249|Filete de ternera tiernizado
+250|Pepinos
+251|Tazas, platos, servilletas dobladas a su manera. Su trabajo se ve toda la tarde.
+252|Corta cada pizza en cuadraditos, todos prueban y votan en papel. Quien gana elige el postre la próxima vez.
+253|Corta la lima en gajos, májala con el azúcar en el vaso, llena de hielo y cachaza.
+254|Banderines de papel picado cruzando la sala
+256|Lácteos y huevos
+257|Ron añejo
+258|Fecha
+259|La luz del día no perdona las de papel
+260|Decide qué te vas a poner mientras aún hay tiempo para pedirlo o arreglarlo.
+261|Decora tu propio cupcake
+262|Decoración
+263|Termómetro para freír
+264|Pizza de postre
+265|Tomate troceado con chiles, lata (aprox. 280 g)
+266|Campanilla de mesa
+267|Panecillos
+268|Panecillos calientes
+269|Disuelve el azúcar en un poco de agua caliente, añade el zumo de limón y unos 200 ml de agua fría por vaso.
+270|Pastel de carne donair
+271|Listo
+272|Dibuja el cuadro del torneo en una hoja grande y pégala en la pared. Equipos de dos, un adulto y un niño.
+273|La mesa: servilletas, platos, tarjetas de sitio
+274|Flor de Jamaica seca
+275|Guisantes secos partidos
+276|Dispensador de bebidas
+277|Dispensador de bebidas con grifo
+278|Cubo para bebidas
+279|Bebidas y hielo
+280|Dados de pan seco para el relleno
+281|Pasta seca
+282|Vino blanco seco
+283|Cocotte de hierro fundido
+284|Cada familia trae un plato y la receta en una tarjeta. Las tarjetas van a una caja que viaja a casa del anfitrión del año siguiente.
+285|Cada familia trae tres docenas de una clase. Cada uno llena una caja con un surtido.
+286|Carrera del huevo y la cuchara
+287|Fideos de huevo
+288|Ponche de huevo
+289|Huevos
+290|Sirope de flor de saúco
+291|Vacía el lavavajillas y la basura antes de empezar a cocinar. Después sigue el <a href="#fire">horario</a>.
+292|Tazas esmaltadas
+293|Salsa para enchiladas
+295|Vino tinto y gaseosa de limón a partes iguales con hielo y una rodaja de limón.
+296|A partes iguales, removido con hielo, piel de naranja.
+297|Tazas de espresso
+299|El euchre es el juego de cartas de las cabañas de Ontario. Cuatro jugadores, dos equipos, una baraja.
+300|Leche evaporada, lata (aprox. 350 ml)
+301|En una baraja están todos los juegos que necesitas
+302|Durante la comida todos responden a la misma pregunta: lo mejor de la semana, el peor trabajo que has tenido. Los niños eligen la pregunta de la semana siguiente.
+303|Cada uno trae una tarta
+304|Cada uno trae una foto de bebé. Cuélgalas con números y reparte lápices.
+305|Cada uno lleva la suya
+306|Todos se van a casa con un plato
+307|Todos fuera quince minutos con un balón. Los niños lo estaban esperando.
+308|Todos firman, los niños dibujan. En diez años será lo mejor que tengas
+309|Todos dan una vuelta al salón. Premios al más gracioso y al más casero.
+310|Cada uno escribe tres predicciones para el año. Ciérralas y ábrelas el próximo 31 de diciembre.
+311|Cada uno escribe tres cosas en papelitos. Sin aplicación, sin pantalla, con un temporizador de cocina.
+312|Centro de mesa de otoño
+313|Noche de juegos en familia
+314|Reuniones familiares
+315|Reunión familiar
+316|Separador de grasa
+317|Menos bebidas perdidas, menos vasos que lavar
+318|Llénalos por la mañana. Lanzad por parejas, y un paso atrás después de cada parada.
+319|Búscalo en Amazon
+320|Arreglar un plato que salió mal, salmuera, descongelar, sobras, comprobar el horno y más
+321|Planas, para que la carne no gire
+322|Flores en un jarrón bajo
+323|Sillas plegables
+324|Mesas plegables
+325|La comida en el centro, y la gente se sirve entre sí
+326|Mantel de campo de fútbol americano
+327|Para una fiesta infantil basta con hora y media o dos horas. Planea un juego cada quince minutos, sirve la comida a mitad y saca la tarta antes de que nadie se canse. Pon una hora de fin en la invitación, y los otros padres te lo agradecerán.
+328|Para después del asado
+329|Para la sidra y el chocolate caliente
+330|Para los embutidos y los pretzels
+331|Para el final de la tarde
+332|Para la velada: música, juegos, cajas para llevar
+333|Para el primer minuto del año
+334|Para el invitado que pidió más picante
+335|Para los niños que vienen a la fiesta
+336|Para el bajón de después del postre
+337|Para quien está en la parrilla
+338|Para la fiesta, no para la cocina
+339|Para la sala
+340|Para la mesa
+341|Para este menú
+342|Para ti
+343|Para {n} invitado
+344|Cuatro tabletas, de negro a con leche, partidas en onzas. Adivinad el orden.
+345|Francia
+347|Torrijas (french toast)
+348|Menta fresca, manojos
+349|La pasta fresca es harina y huevo. Los niños giran la manivela, y todos comen lo que han cortado.
+350|Pollo frito
+351|De las invitaciones a la última hora. Ve marcando lo hecho.
+352|Congelados
+353|Espinacas picadas congeladas
+354|Okra troceada congelada
+355|Patatas fritas congeladas
+356|Palitos de mozzarella congelados
+357|Guisantes congelados
+358|Pizza congelada
+359|Pizzas congeladas
+360|Aceite para freír
+361|Día de partido
+362|La noche de juegos funciona cuando la comida se puede comer con una mano y los juegos son fáciles para el más pequeño y el más mayor de la mesa. Mezcla los equipos por edad, haz rondas cortas y jugad por algo tonto, como quién se libra de fregar.
+363|Pan de ajo
+364|Ajo, cabezas
+365|Alemania
+366|Alemania y Suecia: café y tarta
+367|Alemania: Oktoberfest
+368|Ginebra
+369|Gin-tonic
+370|Ginger ale
+371|Ginger ale con hielo, granadina y una cereza si tienes.
+372|Cerveza de jengibre
+373|Corazón de pan de jengibre
+374|Dale a un niño mayor las pinzas y el encargo de pasear la tabla. Es el mejor trabajo de la fiesta.
+375|Vaso lleno de hielo, whisky y soda muy fría. Una sola vuelta suave.
+376|Marcadores para copas
+378|Van con el café
+379|Se lo lleva a casa el ganador
+380|Buen café
+381|Galleta molida (graham)
+382|Galletas, chocolate y nubes sobre las brasas. La razón por la que los niños se quedan hasta que anochece.
+383|Refresco de pomelo
+384|Salsera
+385|Gratinado de judías verdes
+386|Judías verdes
+387|Ensalada verde
+388|Granadina
+389|Pechugas de pollo a la parrilla
+390|Sémola de maíz (grits)
+391|Carne picada de ternera
+392|Tacos de carne picada
+393|Café molido
+394|Carne picada de cerdo
+395|Los adultos cortan la tapa, los niños vacían y dibujan la cara. Velas de pilas dentro.
+396|Guacamole hecho en la mesa
+397|Adivina de quién es la foto de bebé
+398|Libro de visitas
+399|Vienen invitados. Aquí está el plan.
+400|Invitados: {n}. En el menú: {c}. La lista está abajo, y mientras yo vigile, a nadie le falta hielo.
+402|Mitad zumo de manzana turbio, mitad agua con gas, los dos fríos.
+403|Mitad cerveza rubia fría, mitad gaseosa de limón fría.
+404|Mitad té helado, mitad limonada.
+405|Pases en el descanso
+407|Jamón cocido con hueso
+408|Clavar el clavo
+409|Repártelos a las 23:55
+410|Cuélgala de una rama o de un palo de escoba. Primero los más pequeños, y a ellos sin venda.
+411|Nata para montar
+412|Panes de bocadillo
+413|Sostén una jarra llena con el brazo estirado hacia delante. Gana el último brazo en pie. Los niños lo hacen con una botellita de agua.
+414|Pizza casera
+415|Sidra de manzana caliente (sin alcohol)
+416|Chocolate caliente
+417|Cacao instantáneo
+418|Café caliente para la segunda taza
+419|Panes de perrito
+420|Salchichas para perritos
+421|Perritos calientes a la parrilla
+422|Comida caliente los cuatro cuartos
+423|Salsa picante
+424|Set de salsas picantes
+425|Sidra de manzana caliente con bourbon
+426|¿Cuántos vienen? La lista necesita un número.
+428|Hielo
+429|Hielo y botellas al alcance de todos
+430|Hielo en la copa, luego prosecco, Aperol y un chorrito de soda. Rodaja de naranja.
+431|En Alemania y Austria los mercados de Navidad huelen a vino caliente, y los niños toman un ponche caliente sin alcohol. En Gran Bretaña se tiran petardos de mesa. En Italia se juega a la tómbola después de cenar. En Estados Unidos las familias intercambian galletas: cada uno hornea una clase y vuelve a casa con una caja surtida.
+432|En Alemania, el Kaffee und Kuchen es la visita del domingo por la tarde: hacia las tres o las cuatro hay café y una tarta casera, y la familia se sienta. Suecia tiene la fika, una pausa diaria con café y algo dulce, y lo importante es la pausa y la compañía. Las dos son la forma más barata de tener invitados: no hay cena que cocinar, y a las seis todos están en casa.
+433|En México la comida va al centro y cada uno se arma su taco. Las tortillas de maíz se sirven calientes, envueltas en un paño. En los cumpleaños los niños se turnan para pegarle a la piñata con los ojos vendados mientras los demás cantan. Después de comer viene la sobremesa: quedarse en la mesa a charlar mucho después de que los platos estén vacíos.
+434|En España se toman doce uvas a medianoche, una por cada campanada. En Alemania y Austria los amigos funden cera o estaño y leen en las formas el año que viene, y cada año ven el mismo cortometraje. En el sur de Estados Unidos, las alubias de ojo negro del día de Año Nuevo dan suerte.
+435|En buena parte de Europa, la comida del domingo es el punto fijo de la semana. Todos saben la hora, nadie necesita invitación, y la comida se alarga porque nadie tiene prisa por levantarse. Funciona porque se repite: el mismo día, la misma hora y un plato que la gente acaba esperando.
+436|En Estados Unidos es el cuarto jueves de noviembre, en Canadá el segundo lunes de octubre. En muchas familias, antes de comer, cada uno dice algo por lo que da las gracias. Dos personas tiran del hueso de la suerte del pavo, y quien se queda con el trozo más grande pide un deseo. Las sobras del día siguiente son una tradición aparte.
+437|En Estados Unidos, los niños dan una tarjetita a cada compañero de clase, para que nadie se quede sin ella. En Japón, las mujeres regalan chocolate el 14 de febrero y reciben un regalo un mes después, en el Día Blanco. En Finlandia se llama Día del Amigo y es tanto para amigos como para parejas.
+438|En el jardín o en el pasillo, solo con huevos duros. Los abuelos son sorprendentemente buenos.
+439|En {n} días
+441|Termómetro de lectura rápida
+442|Invitaciones
+443|Irlanda
+444|Café irlandés
+445|Whiskey irlandés
+446|Parece una ocasión
+447|Salchicha italiana
+448|Italia
+449|Italia: comida del domingo
+450|Jalapeños rellenos
+451|Jalapeños
+452|Set de mermelada o miel
+454|Japón
+455|Medidor de coctelería
+456|Jarras para zumo
+457|Que sea bajo, para que la gente se vea
+459|Pachanga de fútbol
+460|Alubias rojas, lata (aprox. 425 g)
+461|Niños
+462|Vienen niños y todas las bebidas llevan alcohol. Añade una de «Sin alcohol».
+463|Los niños ponen la mesa
+464|Delantales infantiles
+465|Cumpleaños infantil
+466|Ponche infantil (Kinderpunsch)
+467|Actividades para la mesa de los niños
+468|Mesa de los niños con encargo
+470|Jarra grande de cristal
+471|Copas de vino grandes
+472|Lasaña
+473|Placas de lasaña
+474|Las fotos del año pasado en la mesa
+475|Petanca en el jardín. Lenta para los abuelos, competitiva para los adolescentes.
+476|En ella se va a casa la tarta que sobra
+477|Recipientes para las sobras
+478|Zumo de limón y destilado con hielo, completa con soda. Ácido, no dulce.
+480|Gaseosa de lima-limón
+481|Limonada
+482|Limones
+483|Poca
+484|Poca merma
+485|Poca: pelas fino y cocinas con suavidad. Mucha: recortas con generosidad, te gusta la carne muy hecha o quieres un margen.
+486|Luces abajo, velas encendidas
+487|Lima, zumo de tomate y salsa picante en un vaso con el borde de sal y hielo, luego la cerveza fría.
+488|Limas
+489|Servilletas de lino
+490|Lista copiada
+491|Lista copiada. Pégala en un mensaje.
+492|Molde de pan
+493|Brochetas largas
+495|Mucho hielo, ginebra y tónica fría por el borde de la copa.
+496|Con poca luz, cualquier mesa queda bien
+497|Poca luz, noche larga
+498|Bajo, para que la gente se vea
+499|Hecho con la app Gerzsi, gerzsi.com
+501|Platos principales
+502|Prepáralo el día anterior y guárdalo tapado. Una tarea menos ese día.
+503|Noche de pizzas para montar
+504|Convierte una mesa de dulces en una cafetería
+505|Lassi de mango
+506|Pulpa de mango, lata (aprox. 850 g)
+507|Mangos
+508|Jarabe de arce
+509|Caramelo de arce sobre nieve
+510|Salmón glaseado con arce
+512|Salsa de tomate (marinara o para pizza)
+514|Puré de patatas
+515|Camisetas iguales
+516|Mayonesa
+517|Carne y pescado
+518|Pastel de carne
+519|Queso fundente en bloque
+520|Chocolate caliente mexicano
