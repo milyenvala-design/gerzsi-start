@@ -30,6 +30,7 @@ s=re.sub(r'<title>.*?</title>','<title>Gerzsi – Guests Are Coming</title>',s,1
 s=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="Free party planner from Chef Tamás and Gerzsi the beaver: pick the food and drinks, get a shopping list that counts peeling and cooking loss, and a timeline so dinner lands hot.">',s,1)
 s=re.sub(r'<meta name="claude:search" content="[^"]*">','<meta name="claude:search" content="A party and dinner planner from gerzsi.com with Gerzsi the beaver. You set the date and the number of guests, search a library of dishes, punches and cocktails, and get a shopping list that allows for peeling and cooking loss, a countdown of jobs from three weeks out, and a timeline counted back from the time you eat. Also has kitchen helpers for fixing a dish, brining, thawing and leftovers.">',s,1)
 sub1('Use a thermometer for meat and poultry. Brining times are common ranges for the fridge.','Use a thermometer for meat and poultry. Brining times are common ranges for the fridge.<br>The app counts anonymous totals, like how often it is opened. No cookies, nothing about you.')
+s=s.replace('tag=gerzsi-20','tag=gerzsiapp-20')
 # styles, sheet, scripts
 i=s.index('</style>');s=s[:i]+'\n'+rd('party.css')+s[i:]
 sub1('<div class="toast" id="toast" hidden></div>',rd('sheet.html')+'<div class="toast" id="toast" hidden></div>')
