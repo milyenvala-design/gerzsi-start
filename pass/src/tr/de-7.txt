@@ -1,0 +1,16 @@
+1152|Gäste kommen
+1153|Einstellungen
+1154|Einstellungen
+1155|Aussehen
+1156|Automatisch
+1157|Hell
+1158|Dunkel
+1159|Einheiten
+1160|°F, Pfund, Quart
+1161|°C, kg, Liter
+1162|Backofen
+1163|1 Backofen
+1164|2 Backöfen
+1165|Kochfelder
+1166|Ansagen beim Kochen laut vorlesen
+1167|Gespeicherten Plan löschen

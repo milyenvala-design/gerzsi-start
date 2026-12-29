@@ -113,6 +113,8 @@ document.addEventListener('submit',e=>{const f=e.target.closest&&e.target.closes
 function applyStatic(){$$('[data-t]').forEach(e=>{if(!e.dataset.t)e.dataset.t=e.innerHTML.trim();e.innerHTML=T(e.dataset.t)});
  $$('[data-tp]').forEach(e=>{if(!e.dataset.tp)e.dataset.tp=e.placeholder;e.placeholder=T(e.dataset.tp)});
  const nav={home:'Party',kids:'Kids',toys:'Toys',fire:'Timeline',more:'More'};$$('a[data-tab]').forEach(a=>{const n=a.lastChild;if(n&&n.nodeType==3&&nav[a.dataset.tab])n.textContent=a.dataset.tab=='more'?({hu:'Egyéb',de:'Mehr',es:'Más'}[lang()]||'More'):T(nav[a.dataset.tab])});
+ ['.logo small','a.set','#setSheet h2','#setSheet label','#setSheet .seg button','#ovens option','#closeSet','#resetAll'].forEach(q=>$$(q).forEach(e=>{const n=e.lastChild;if(!n||n.nodeType!=3)return;if(!e.dataset.t0){e.dataset.t0=n.textContent.trim();e.dataset.t1=/^\s/.test(n.textContent)?' ':''}n.textContent=e.dataset.t1+T(e.dataset.t0)}));
+ $$('[data-open=set][aria-label]').forEach(e=>e.setAttribute('aria-label',T('Settings')));
  document.documentElement.lang=lang();
  let s=$('#plang');if(!s){s=document.createElement('select');s.id='plang';s.setAttribute('aria-label','Language');document.body.appendChild(s);
   s.addEventListener('change',()=>{S.lang=s.value;if(S.lang!='en')S.unit='si';track('lang-'+S.lang,1);persist();route();drawIdeas()})}
@@ -329,13 +331,13 @@ function drawKids(){const el=$('#kView');if(!el)return;const head=`<h2>${T('Kids
  if(!kB){el.innerHTML=head+`<p style="margin-top:10px">${chip}</p><h3 class="tq">${T('What is happening?')}</h3><div class="kgrid">${KB.map(x=>`<button type="button" class="ktile" data-kb="${x.k}"><span>${x.e}</span>${T(x.t)}</button>`).join('')}</div>`+kGen();return}
  const b=KB.find(x=>x.k==kB),n=kNow(b,kP);
  const vote=s=>`<span class="kv"><button type="button" data-kvote="${s}:y" aria-label="${T('Worked')}">👍 ${T('Worked')}</button><button type="button" data-kvote="${s}:n" aria-label="${T('Did not')}">👎 ${T('Did not')}</button></span>`;
- const sec=(cls,ic,h,body,s)=>`<div class="ksec ${cls}"><h3><i>${ic}</i>${T(h)}</h3>${body}${s?vote(s):''}</div>`;
+ const sec=(cls,ic,h,body,s,fold)=>fold?`<details class="ksec kfold ${cls}" data-kfold="${s}"><summary><i>${ic}</i><span>${T(h)}</span></summary>${body}${vote(s)}</details>`:`<div class="ksec ${cls}"><h3><i>${ic}</i>${T(h)}</h3>${body}${s?vote(s):''}</div>`;
  el.innerHTML=`<p><button type="button" class="kchip" data-kb="">← ${pl[1]} ${T(pl[2])} · ${T('Change')}</button></p><h2 class="kt"><span>${b.e}</span> ${esc(T(b.t))}</h2><p class="kwhy"><b>${T('Why it happens')}:</b> ${esc(T(b.y))}</p>`+
   sec('k1','⏱️','Now (30 seconds)',`<p><b>${T('Say')}:</b> “${esc(T(n.s))}”</p><p><b>${T('Do')}:</b> ${esc(T(n.d))}</p><p class="kskip"><b>${T('Skip this')}:</b> ${esc(T(b.x))}</p>`,'now')+
   sec('ku','🦫',"Gerzsi's surprise move",`<p>${esc(T(b.u))}</p>`,'trick')+
-  sec('k2','✌️','In 5 minutes: offer two yeses',`<p>“${esc(T(b.l))}”</p>`,'two')+
-  sec('k3','📅','So it happens less (this week)',`<p>${esc(T(b.h))}</p>`,'habit')+
-  sec('k4','🥄','Give them a job',`<p><b>${T('Ages 2–3')}:</b> ${esc(T(b.j1))}</p><p><b>${T('Ages 4–6')}:</b> ${esc(T(b.j2))}</p>`,'job')+
+  sec('k2','✌️','In 5 minutes: offer two yeses',`<p>“${esc(T(b.l))}”</p>`,'two',1)+
+  sec('k3','📅','So it happens less (this week)',`<p>${esc(T(b.h))}</p>`,'habit',1)+
+  sec('k4','🥄','Give them a job',`<p><b>${T('Ages 2–3')}:</b> ${esc(T(b.j1))}</p><p><b>${T('Ages 4–6')}:</b> ${esc(T(b.j2))}</p>`,'job',1)+
   `<p class="fine">${T("The votes are parents' own reports, not science.")}</p>`+
   `<div class="ksec k6"><h3><i>🛒</i>${T('What may help (optional)')}</h3>${kShop(b.p,b.b)}</div>`+
   `<div class="ksec k5"><h3><i>🩺</i>${T('When to talk to the doctor')}</h3><p>${esc(T(b.w||'This is ordinary behavior between ages 2 and 6. Talk to your pediatrician if it happens all day, every day, or if your child often hurts themselves or others.'))}</p><p class="fine">${T('Source')}: <a class="kread" href="${KREAD[b.src][1]}" target="_blank" rel="noopener" data-kread="1">${esc(KREAD[b.src][0])}</a></p></div>`+
@@ -348,6 +350,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t
  else if(t.id=='kshare'){track('kids-share');shareText(kShare(),T('Kids: what now?'),T('Card copied. Paste it into a message.'))}
  else if(d.kvote&&kB){const [s,v]=d.kvote.split(':'),id=kB+'-'+s;let seen={};try{seen=JSON.parse(sessionStorage.getItem('gz-kv')||'{}')}catch(_){}if(!seen[id]){seen[id]=1;try{sessionStorage.setItem('gz-kv',JSON.stringify(seen))}catch(_){}track('kv-'+id+'-'+v)}t.parentNode.classList.add('done');t.classList.add('on');toast(T('Thanks. That helps other parents.'))}
  if(d.kread)track('kids-read');});
+document.addEventListener('toggle',e=>{const d=e.target;if(d&&d.dataset&&d.dataset.kfold&&d.open)track('kids-open-'+d.dataset.kfold,1)},true);
 V.kids=()=>{drawKids();track('kids',1)};if((location.hash||'')=='#kids')route();
 
 /* ===== toy finder ===== */

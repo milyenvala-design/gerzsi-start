@@ -1,0 +1,16 @@
+1152|vendégek jönnek
+1153|Beállítások
+1154|Beállítások
+1155|Megjelenés
+1156|Automatikus
+1157|Világos
+1158|Sötét
+1159|Mértékegység
+1160|°F, font, quart
+1161|°C, kg, liter
+1162|Sütő
+1163|1 sütő
+1164|2 sütő
+1165|Főzőlap (hány égő)
+1166|Főzés közben mondja ki hangosan a teendőket
+1167|Mentett terv törlése

@@ -1,0 +1,16 @@
+1152|vienen invitados
+1153|Ajustes
+1154|Ajustes
+1155|Aspecto
+1156|Automático
+1157|Claro
+1158|Oscuro
+1159|Unidades
+1160|°F, libras, cuartos
+1161|°C, kg, litros
+1162|Hornos
+1163|1 horno
+1164|2 hornos
+1165|Fuegos de la cocina
+1166|Decir los avisos en voz alta mientras cocinas
+1167|Borrar mi plan guardado

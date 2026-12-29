@@ -97,3 +97,13 @@ body:not(.kon) .nav a[data-tab="kids"],body:not(.kon) #pkidsCard{display:none}
 .pn small.algq{display:block;margin-top:3px;font-style:italic}
 #palgBox>div{flex:1}.algd{margin-top:8px}.algd summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}.algd ul{margin:4px 0 8px 20px;padding:0}.algd li{margin:6px 0}
 .brow small.alg{opacity:1;color:var(--berry);font-weight:700;margin-top:3px}#palgShop>div,#palgGuest>div{flex:1;min-width:0}#palgShop{margin-top:0}#palgTellL[hidden]{display:none}
+
+/* kids card: the later parts open on a tap */
+.kfold>summary{display:flex;align-items:center;gap:8px;min-height:48px;margin:-6px 0;cursor:pointer;list-style:none;font-weight:700;font-size:17px;color:var(--ink)}
+.kfold>summary::-webkit-details-marker{display:none}
+.kfold>summary i{font-style:normal;flex:none;width:32px;height:32px;border-radius:10px;background:var(--surf);display:grid;place-items:center;font-size:17px}
+.kfold>summary span{flex:1;min-width:0}
+.kfold>summary::after{content:"";flex:none;width:10px;height:10px;margin:0 6px 4px 4px;border-right:2.5px solid var(--pine);border-bottom:2.5px solid var(--pine);transform:rotate(45deg);transition:transform .15s}
+.kfold[open]>summary::after{transform:rotate(-135deg);margin-bottom:-4px}
+.kfold[open]>summary{margin-bottom:2px}
+.kfold>summary:focus-visible{outline:3px solid var(--pine);outline-offset:4px;border-radius:10px}
