@@ -35,7 +35,7 @@ sub1("const AMZ=k=>'https://www.amazon.com/s?k='+encodeURIComponent(k)+'&tag=ger
 # timeline: recipe import sits right under the dish search, with the "not sure what to cook" helper
 a=s.index('<details style="margin-top:14px"><summary style="cursor:pointer;font-weight:700;color:var(--moss)"><i data-ic="link"></i> Import a recipe');b=s.index('</details>',a)+10
 imp=s[a:b];s=s[:a]+s[b:]
-sub1('autocomplete="off">\n      <div class="chips" id="cats" style="margin-top:10px"','autocomplete="off">\n      <div id="slotFire"><div id="findMore">'+imp.replace('<details style="margin-top:14px">','<details id="impD" style="margin-top:12px">')+'\n      <details class="fhelp" id="pickD"><summary id="pickSum">Not sure what to cook?</summary><div id="pickBox"></div></details></div></div>\n      <div class="chips" id="cats" style="margin-top:14px"')
+sub1('autocomplete="off">\n      <div class="chips" id="cats" style="margin-top:10px"','autocomplete="off">\n      <div id="slotFire"><div id="findMore">'+imp.replace('<details style="margin-top:14px">','<details id="impD" open style="margin-top:12px">')+'\n      <details class="fhelp" id="pickD"><summary id="pickSum">Not sure what to cook?</summary><div id="pickBox"></div></details></div></div>\n      <div class="chips" id="cats" style="margin-top:14px"')
 # styles, sheet, scripts
 i=s.index('</style>');s=s[:i]+'\n'+rd('party.css')+s[i:]
 sub1('<div class="toast" id="toast" hidden></div>',rd('sheet.html')+'<div class="toast" id="toast" hidden></div>')

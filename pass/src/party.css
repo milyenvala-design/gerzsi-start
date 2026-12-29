@@ -110,3 +110,11 @@ body:not(.kon) .nav a[data-tab="kids"],body:not(.kon) #pkidsCard{display:none}
 
 .pfold>summary{min-height:48px;display:flex;align-items:center;font-size:14px;font-weight:600;color:var(--mut)}
 .pfold>summary{list-style:none}.pfold>summary::-webkit-details-marker{display:none}.pfold>summary::before{content:'\25B8';margin-right:8px;font-size:16px}.pfold[open]>summary::before{content:'\25BE'}
+
+/* recipe link box: open from the start, with a soft pulse until the address field is used */
+@keyframes impPulse{0%,100%{box-shadow:0 0 0 0 rgba(194,38,75,0);border-color:var(--line,#d9d2c3)}50%{box-shadow:0 0 0 5px rgba(194,38,75,.16);border-color:rgba(194,38,75,.55)}}
+@keyframes impBlink{0%,100%{opacity:1}50%{opacity:.55}}
+#impD[open] #impUrl:placeholder-shown:not(:focus){animation:impPulse 2.2s ease-in-out infinite}
+#impD[open]>summary{animation:impBlink 2.2s ease-in-out infinite}
+#impD[open]:focus-within>summary{animation:none}
+@media (prefers-reduced-motion:reduce){#impD[open] #impUrl,#impD[open]>summary{animation:none!important}}
