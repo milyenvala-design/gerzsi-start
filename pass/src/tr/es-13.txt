@@ -1,0 +1,4 @@
+1196|Tus respuestas. Toca una para cambiarla.
+1197|Cambiar: {q}
+1198|Pregunta {n} de {m}
+1199|Dejar mi respuesta

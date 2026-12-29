@@ -23,3 +23,4 @@ Rebuild after changing anything in pass/src:
 The public privacy page (pass/privacy.html, the address Google Play asks for) is written by `python3 pass/src/gen_privacy.py` from the same sentences as the app's Privacy sheet. Run it again after changing those sentences or their translations.
     node pass/src/test/new-party.test.js pass/index.html # "Start a new party" under the menu: hidden while the plan is empty, asks once, clears the plan, keeps own recipes and the language
     node pass/src/test/fav.test.js pass/index.html       # Favourites: star on every menu row, starred dishes and drinks wait under the search, one tap puts them back; kept when the plan is cleared
+    node pass/src/test/toy-edit.test.js pass/index.html  # Toy finder: answers so far as buttons, one tap changes a single answer; step in words; Back from the change screen

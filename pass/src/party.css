@@ -131,3 +131,8 @@ body:not(.kon) .nav a[data-tab="kids"],body:not(.kon) #pkidsCard{display:none}
 /* favourites: star on the menu row, starred dishes under the search */
 .pf{width:44px;height:44px;border-radius:50%;background:transparent;color:var(--mut);font-size:24px;line-height:1;flex:none;margin-right:-6px}.pf.on{color:#d99a00}.pf:focus-visible{outline:2px solid var(--pine);outline-offset:2px}
 #pfav{margin-top:12px;align-items:center}#pfav .pfl{font-size:14.5px;font-weight:700;color:var(--mut);margin-right:2px}#pfav .chip{padding:7px 13px;min-height:44px;font-size:14.5px}#pfav .chip span{color:#d99a00}#pfav .pfm{background:transparent;box-shadow:none;text-decoration:underline}
+
+/* toy finder: the answers so far as small buttons, the step in words, the current answer marked while changing it */
+.tpos{align-self:center;margin-left:6px;font-size:13.5px;font-weight:700;color:var(--mut)}
+.tans{margin-top:14px}.tansl{display:block;font-size:14px;color:var(--mut);margin-bottom:8px}.tans .chips{display:flex;flex-wrap:wrap;gap:8px}.tans .chip{min-height:48px;padding:9px 16px;font-size:15px}
+.kbtn.on{background:var(--pine);color:var(--on-pine,#fff)}

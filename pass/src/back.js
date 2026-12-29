@@ -3,20 +3,20 @@
  /* bSheet (the guest view opened from an invitation link) is left alone: there Back leaves the page, as a guest expects */
  const SH=['setSheet','ySheet','tSheet','vSheet'],el=id=>document.getElementById(id);
  const openSheet=()=>{for(const id of SH){const e=el(id);if(e&&!e.hidden)return id}return ''};
- const snap=()=>({gz:1,sh:openSheet(),kp:kP,kb:kB,tf:JSON.stringify(TF)});
+ const snap=()=>({gz:1,sh:openSheet(),kp:kP,kb:kB,tf:JSON.stringify(TF),te:tEdit});
  const st=()=>{try{const s=history.state;return s&&s.gz?s:null}catch(_){return null}};
  const put=push=>{try{history[push?'pushState':'replaceState'](snap(),'')}catch(_){}};
  let pend=0;
  /* keep the history in step with what is on the screen: a sheet or a new step in Kids or Toys is one entry */
  function sync(){if(pend)return;const s=st(),c=snap();if(!s){put(0);return}
   if(s.sh!=c.sh){if(c.sh&&!s.sh)put(1);else if(!c.sh){pend=1;setTimeout(()=>{pend=0},700);try{history.back()}catch(_){pend=0}}else put(0);return}
-  if(s.kp!=c.kp||s.kb!=c.kb||s.tf!=c.tf)put(1)}
+  if(s.kp!=c.kp||s.kb!=c.kb||s.tf!=c.tf||(s.te||'')!=c.te)put(1)}
  function closeSheet(id){if(id=='tSheet'&&typeof closeTut=='function')closeTut();else{const e=el(id);if(e)e.hidden=true}}
  addEventListener('popstate',()=>{pend=0;const s=st(),o=openSheet();
   if(o&&(!s||s.sh!=o)){closeSheet(o);track('back-sheet',1)}
   if(!s){put(0);return}
   if(s.kp!=kP||s.kb!=kB){kP=s.kp||'';kB=s.kb||'';drawKids();track('back-step',1)}
-  if(s.tf!=JSON.stringify(TF)){try{TF=JSON.parse(s.tf)||{}}catch(_){TF={}}tRank=[];drawToys();track('back-step',1)}
+  if(s.tf!=JSON.stringify(TF)||(s.te||'')!=tEdit){const same=s.tf==JSON.stringify(TF);try{TF=JSON.parse(s.tf)||{}}catch(_){TF={}}tEdit=s.te||'';if(!same)tRank=[];drawToys();track('back-step',1)}
   if(s.sh!=openSheet())put(0)});
  const later=()=>setTimeout(sync,0);
  document.addEventListener('click',later);addEventListener('hashchange',later);

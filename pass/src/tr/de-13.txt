@@ -1,0 +1,4 @@
+1196|Deine Antworten. Tippe auf eine, um sie zu ändern.
+1197|Ändern: {q}
+1198|Frage {n} von {m}
+1199|Antwort behalten

@@ -1,0 +1,4 @@
+1196|A válaszaid. Koppints arra, amelyiket átírnád.
+1197|Módosítás: {q}
+1198|{n}. kérdés a {m}-ból
+1199|Marad a válaszom
