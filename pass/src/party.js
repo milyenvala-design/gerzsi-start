@@ -123,7 +123,7 @@ function applyStatic(){$$('[data-t]').forEach(e=>{if(!e.dataset.t)e.dataset.t=e.
  s.value=lang()}
 
 /* ---------- search ---------- */
-let pCat='';
+let pCat='',pDr=false;const PDR=['punch','cocktail','free','hot'];
 const PCATS=[['main','Mains'],['side','Sides'],['game','Game day'],['breakfast','Breakfast'],['bake','Baking'],['punch','Punches'],['cocktail','Cocktails'],['free','No alcohol'],['hot','Warm drinks']];
 function findAll(){const raw=($('#pq')?.value||'').toLowerCase().trim(),words=raw.split(/\s+/).filter(Boolean);
  const food=LIB.concat(mine().map(x=>({...x,cat:'mine'}))).map(x=>({kind:'food',name:x.name,cat:x.cat,hay:(x.name+' '+T(x.name)+' '+(CATS.find(c=>c[0]==x.cat)||['',''])[1]+' '+(x.co=='ca'?'canada canadian':'')+' '+(MEATLESS.has(x.name)?'vegetarian meatless':'')).toLowerCase(),sub:dur(x.prep+x.cook+x.rest)+(x.co=='ca'?' · '+T('Canada'):'')}));
@@ -131,7 +131,8 @@ function findAll(){const raw=($('#pq')?.value||'').toLowerCase().trim(),words=ra
  let L=food.concat(drink);if(words.length)L=L.filter(x=>words.every(w=>x.hay.includes(w)));else if(pCat)L=L.filter(x=>x.cat==pCat);else L=[];
  return{L,raw}}
 function drawFind(){const el=$('#pres');if(!el)return;const {L,raw}=findAll(),p=party(),on=new Set(S.dishes.map(d=>d.name).concat(p.drinks));
- $$('#pcats .chip').forEach(c=>c.classList.toggle('on',!raw&&c.dataset.pcat==pCat));
+ if(!raw&&PDR.includes(pCat))pDr=true;$$('#pcats .chip[data-pcat],#pcatsD .chip').forEach(c=>c.classList.toggle('on',!raw&&c.dataset.pcat==pCat));
+ {const b=$('#pcatDr'),g=$('#pcatsD');if(b&&g){g.hidden=!pDr;b.setAttribute('aria-expanded',pDr?'true':'false');b.classList.toggle('open',pDr)}}
  if(!raw&&!pCat){el.innerHTML='';el.hidden=true;return}el.hidden=false;
  el.innerHTML=L.slice(0,60).map(x=>`<button type="button" data-padd="${esc(x.name)}" data-kind="${x.kind}" class="${on.has(x.name)?'has':''}">${I(on.has(x.name)?'check':'plus')}<span>${esc(T(x.name))}<small>${esc(x.sub)}</small></span></button>`).join('')||`<p class="fine" style="grid-column:1/-1">${T('Nothing by that name. Try one word, like "chicken" or "punch". You can add your own dish on the <a href="#fire">timeline</a>.')}</p>`}
 
@@ -211,6 +212,7 @@ V.home=()=>drawParty();
   else if(d.done){if(t.checked&&d.done=='first')track('first-bite',1);if(t.checked)P().done[d.done]=1;else delete P().done[d.done];t.closest('.pl').classList.toggle('got',t.checked);persist()}});
  document.addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t)return;const d=t.dataset;
   if(d.pcat){pCat=pCat==d.pcat?'':d.pcat;const i=$('#pq');if(i)i.value='';drawFind()}
+  else if(t.id=='pcatDr'){pDr=!pDr;if(!pDr&&PDR.includes(pCat))pCat='';if(pDr)track('cat-drinks',1);drawFind()}
   else if(d.pactmore){const k=P().theme;ACTOFF[k]=(ACTOFF[k]||0)+3;drawTheme();track('acts-more')}
   else if(d.padd){const p=P();if(d.kind=='drink'){if(p.drinks.includes(d.padd)){p.drinks=p.drinks.filter(x=>x!=d.padd);toast(T('{x} is off the menu',{x:T(d.padd)}))}else{p.drinks.push(d.padd);toast(T('{x} is on the menu',{x:T(d.padd)}))}}
    else{const has=S.dishes.find(x=>x.name==d.padd);if(has){S.dishes=S.dishes.filter(x=>x!==has);toast(T('{x} is off the menu',{x:T(d.padd)}))}else{const x=fromLib(d.padd);if(x){S.dishes.push(x);toast(T('{x} is on the menu',{x:T(d.padd)}))}}}upd()}
@@ -262,8 +264,7 @@ const bWord=(c,m)=>!c?T('free'):!m?T('taken'):c==1?T('1 guest brings it'):T('{n}
 function drawBring(){const el=$('#pbring');if(!el)return;const p=party(),L=partyList(),pl=$('#pplace');if(pl&&document.activeElement!==pl)pl.value=p.place;
  const open=el.querySelector('details')?.open,ch=bringRows(),R=L.rows.filter(r=>BOK(r.g)),un=bUntil(),closed=un&&daysTo(un)<0;
  const row=(k,name,big)=>{const it=p.bring.items[k];return `<div class="pb"><label class="pl"><input type="checkbox" data-bring="${k}"${it?' checked':''}><span class="pn">${esc(T(name))}</span><b>${big}</b></label>${it?`<label class="tick pbm"><input type="checkbox" data-bmulti="${k}"${it.m?' checked':''}> <span>${T('more than one guest can bring it')}</span></label>`:''}</div>`};
- el.innerHTML=`<details class="pbd"${open?' open':''}><summary>${T('What can guests bring? {n} chosen',{n:ch.length})}</summary><p class="fine">${T('Only things that are opened at the party: drinks, ice, snacks. Not the turkey.')}</p>`+(R.length?`<h3>${T('From your shopping list')}</h3>`+R.map(r=>row(r.g.k,r.g.n,r.big)).join(''):'')+`<h3>${T('Extras guests often bring')}</h3>`+Object.keys(BX).map(k=>row(k,BX[k][0],'')).join('')+`</details>`+
- `<div style="margin-top:14px"><label for="pbuntil">${T('Guests can choose until')}</label><input type="date" id="pbuntil" value="${un}"></div>`+
+ el.innerHTML=`<details class="pbd"${open?' open':''}><summary>${T('What can guests bring? {n} chosen',{n:ch.length})}</summary><p class="fine">${T('Only things that are opened at the party: drinks, ice, snacks. Not the turkey.')}</p>`+(R.length?`<h3>${T('From your shopping list')}</h3>`+R.map(r=>row(r.g.k,r.g.n,r.big)).join(''):'')+`<h3>${T('Extras guests often bring')}</h3>`+Object.keys(BX).map(k=>row(k,BX[k][0],'')).join('')+`<div class="pbu"><label for="pbuntil">${T('Guests can choose until')}</label><input type="date" id="pbuntil" value="${un}"></div></details>`+(ch.length&&un?`<p class="fine pbul">${T('Guests can choose until')}: <b>${esc(dateLabel(un))}</b></p>`:'')+
  (p.bring.id&&ch.length?`<div class="pbs"><h3>${T('What guests are bringing')}</h3>`+(bErr?`<p class="fine">${T('Could not reach the list right now. Try again in a minute.')}</p>`:ch.map(r=>{const c=bStat[r.k]||0;return `<div class="pbr"><span>${esc(T(r.n))}</span><b class="${c?'on':''}">${bWord(c,p.bring.items[r.k].m)}</b></div>`}).join(''))+`<p style="margin-top:10px"><button class="btn2" id="pbrefresh" type="button">${T('Refresh')}</button> <button class="btn3" id="pbtick" type="button">${T('Tick these off my list')}</button></p>`+(closed?`<div class="info">${I('info')}<div>${T('Choosing has closed. What is still free is yours to buy.')}</div></div>`:`<p class="fine">${T('Only what shows as taken is covered. The rest stays on your shopping list.')}</p>`)+`<p class="fine">${T('Send the invitation again if you change the list.')}</p></div>`:'')}
 async function bRefresh(){const p=party(),ch=bringRows();if(!p.bring.id||!ch.length||bBusy)return;bBusy=true;try{bStat=await bLoad(p.bring.id,ch.map(r=>r.k));bErr=false}catch(_){bErr=true}bBusy=false;drawBring()}
 function inviteText(){const p=party(),t=THEME(p.theme),ch=bringRows(),out=[(t?T(t.n)+'. ':'')+T('You are invited!'),dateLabel(p.date)+', '+timeLabel(S.serve)];if(p.place)out.push(p.place);

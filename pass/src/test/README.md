@@ -18,3 +18,6 @@ Rebuild after changing anything in pass/src:
     node pass/src/test/shell.test.js pass/index.html     # Kids card folds (three later parts closed), header + side menu + settings sheet in all four languages
     node pass/src/test/home-trim.test.js pass/index.html # Party step 3: one line while the menu is empty, loss explanation folded; footer in four languages; "before the first guest" job in the countdown
     node pass/src/test/back.test.js pass/index.html      # Back button and gesture: closes sheets, steps back in Kids and Toys, Android App-plugin listener; Privacy sheet in four languages
+    node pass/src/test/step2.test.js pass/index.html     # Party step 2: drink categories open from one "Drinks" chip; the invitation's closing date inside the guest list fold; the public privacy page in four languages
+
+The public privacy page (pass/privacy.html, the address Google Play asks for) is written by `python3 pass/src/gen_privacy.py` from the same sentences as the app's Privacy sheet. Run it again after changing those sentences or their translations.

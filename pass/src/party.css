@@ -120,3 +120,7 @@ body:not(.kon) .nav a[data-tab="kids"],body:not(.kon) #pkidsCard{display:none}
 @media (prefers-reduced-motion:reduce){#impD[open] #impUrl,#impD[open]>summary{animation:none!important}}
 /* footer link to the Privacy sheet: looks like a link, 48px tall to tap */
 .plink{background:none;border:0;font:inherit;color:inherit;text-decoration:underline;min-height:48px;padding:0 16px;cursor:pointer}
+
+/* step 2: the four drink categories open from one chip */
+#pcatsD{margin-top:8px;padding:10px;border-radius:18px;background:var(--soft)}#pcatDr .pcv{width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:-4px 2px 0 4px;transition:transform .15s}#pcatDr.open .pcv{transform:rotate(-135deg);margin-top:4px}
+.pbu{margin-top:14px;padding-bottom:6px}.pbul{margin-top:8px}
