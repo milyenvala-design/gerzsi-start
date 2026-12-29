@@ -1,0 +1,6 @@
+1184|Neue Party
+1185|Diesen Plan löschen?
+1186|Menü, Datum, Gästeliste und Häkchen werden gelöscht. Deine eigenen Rezepte bleiben.
+1187|Ja, löschen
+1188|Behalten
+1189|Gelöscht. Bereit für die nächste Party.

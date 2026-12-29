@@ -1,0 +1,6 @@
+1184|Nueva fiesta
+1185|¿Borrar este plan?
+1186|Se borran el menú, la fecha, la lista de invitados y las marcas. Tus recetas se quedan.
+1187|Sí, bórralo
+1188|Conservarlo
+1189|Borrado. Listo para la próxima fiesta.

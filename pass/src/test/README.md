@@ -21,3 +21,4 @@ Rebuild after changing anything in pass/src:
     node pass/src/test/step2.test.js pass/index.html     # Party step 2: drink categories open from one "Drinks" chip; the invitation's closing date inside the guest list fold; the public privacy page in four languages
 
 The public privacy page (pass/privacy.html, the address Google Play asks for) is written by `python3 pass/src/gen_privacy.py` from the same sentences as the app's Privacy sheet. Run it again after changing those sentences or their translations.
+    node pass/src/test/new-party.test.js pass/index.html # "Start a new party" under the menu: hidden while the plan is empty, asks once, clears the plan, keeps own recipes and the language

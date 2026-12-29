@@ -1,0 +1,6 @@
+1184|Új buli
+1185|Törlöd ezt a tervet?
+1186|Törlődik a menü, a dátum, a vendégeknek szánt lista és a pipák. A saját receptjeid megmaradnak.
+1187|Igen, töröld
+1188|Maradjon
+1189|Törölve. Jöhet a következő buli.

@@ -384,3 +384,18 @@ V.toys=()=>{drawToys();track('toys',1)};if((location.hash||'')=='#toys')route();
 /* kids tab stays hidden until Tamas has reviewed it: type "gyerek" in the search box to preview */
 document.body.classList.add('kon');
 document.addEventListener('input',e=>{const t=e.target;if(t.id=='pq'&&['gyerek','kids'].includes(t.value.trim().toLowerCase())){t.value='';S.kidsOn=1;persist();document.body.classList.add('kon');location.hash='#kids'}});
+
+/* ---------- "Start a new party": clears the plan from the Party screen, after one question ---------- */
+let pNewAsk=false;
+function planUsed(){const p=party(),b=p.bring||{};return !!(S.dishes.length||p.drinks.length||p.date||p.theme||p.place||Object.keys(p.got||{}).length||Object.keys(p.done||{}).length||Object.keys(b.items||{}).length)}
+function drawNew(){const el=$('#pnewBox');if(!el)return;const u=planUsed();if(!u)pNewAsk=false;el.hidden=!u;
+ el.innerHTML=!u?'':pNewAsk?`<div class="info pnewq" role="alertdialog" aria-labelledby="pnewT"><div><b id="pnewT">${T('Clear this plan?')}</b><p class="fine">${T('The menu, the date, the guest list and the ticks are cleared. Your own recipes stay.')}</p><p style="margin-top:10px"><button type="button" class="btn" id="pnewYes">${T('Yes, clear it')}</button> <button type="button" class="btn2" id="pnewNo">${T('Keep it')}</button></p></div></div>`
+  :`<p class="pnewp"><button type="button" class="btn2" id="pnew">${I('plus')}<span>${T('Start a new party')}</span></button></p>`}
+{const dp=drawParty;drawParty=function(){dp.apply(this,arguments);drawNew()};
+ document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('#pnew,#pnewYes,#pnewNo');
+  if(!t){setTimeout(drawNew,0);return}
+  if(t.id=='pnew'){pNewAsk=true;drawNew();const y=$('#pnewYes');if(y)y.focus()}
+  else if(t.id=='pnewNo'){pNewAsk=false;drawNew()}
+  else{pNewAsk=false;S.dishes=[];S.party=PDEF();pCat='';pDr=false;const q=$('#pq');if(q)q.value='';persist();track('new-party');drawParty();drawFind();toast(T('Cleared. Ready for the next party.'));const d=$('#pdate');if(d&&d.scrollIntoView)try{d.closest('.card').scrollIntoView({behavior:'smooth',block:'start'})}catch(_){}}});
+ document.addEventListener('change',()=>setTimeout(drawNew,0));drawNew()}
+
