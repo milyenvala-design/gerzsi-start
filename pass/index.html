@@ -464,7 +464,7 @@ details.ideas[open]>summary .chev{transform:rotate(90deg)}details.ideas .chev{ma
   </div>
 </section>
 <div id="extraViews"></div>
-<footer>Made by Chef Tamás and Gerzsi the beaver at <a href="https://gerzsi.com/?utm_source=tools&utm_campaign=gerzsi-app">gerzsi.com</a>.<br>Cook times vary by oven, pan and size. Use a thermometer for meat and poultry. Brining times are common ranges for the fridge.</footer>
+<footer>Made by Chef Tamás and Gerzsi the beaver at <a href="https://gerzsi.com/?utm_source=tools&utm_campaign=gerzsi-app">gerzsi.com</a>.<br>Cook times vary by oven, pan and size. Use a thermometer for meat and poultry. Brining times are common ranges for the fridge.<br>The app counts anonymous totals, like how often it is opened. No cookies, nothing about you.</footer>
 </main>
 </div>
 
@@ -1742,6 +1742,14 @@ function drawTheme(){const el=$('#pthemeCard');if(!el)return;const p=party(),t=T
 
 const shop0=shop;shop=function(items,ph){return shop0(items,ph).replace('<form class="amz">',shipNote()+'<form class="amz">')};
 
+/* ---------- anonymous counter: no cookies, no ids, only totals ---------- */
+const CNT='https://abacus.jasoncameron.dev/hit/gerzsi-app/',seen={};
+function wk(){const d=new Date(),t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()));t.setUTCDate(t.getUTCDate()+4-(t.getUTCDay()||7));const y=t.getUTCFullYear();return y+'w'+pad(Math.ceil(((t-Date.UTC(y,0,1))/864e5+1)/7))}
+function track(ev,once){try{if(once){if(seen[ev])return;seen[ev]=1;try{if(sessionStorage.getItem('gz-'+ev))return;sessionStorage.setItem('gz-'+ev,'1')}catch(_){}}
+ if(location.protocol=='file:'&&!window.__gzTrack)return;[ev,ev+'-'+wk()].forEach(k=>fetch(CNT+k,{mode:'no-cors',keepalive:true,credentials:'omit'}).catch(()=>{}))}catch(_){}}
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href*="amazon.com"]');if(a){track('amz');track(a.closest('.ideas,.pany,#pthemeCard')?'amz-party':'amz-kitchen')}},true);
+document.addEventListener('submit',e=>{const f=e.target.closest&&e.target.closest('form.amz');if(f&&f.querySelector('input').value.trim()){track('amz');track('amz-search')}},true);
+
 /* ---------- search ---------- */
 let pCat='';
 const PCATS=[['main','Mains'],['side','Sides'],['game','Game day'],['breakfast','Breakfast'],['bake','Baking'],['punch','Punches'],['cocktail','Cocktails'],['free','No alcohol'],['hot','Warm drinks']];
@@ -1810,7 +1818,7 @@ function drawPGear(){const el=$('#pgear');if(!el)return;const all=[];const push=
 
 function drawParty(){const p=party();const set=(id,v)=>{const e=$('#'+id);if(e&&document.activeElement!==e)e.value=v};
  set('pdate',p.date);set('pserve',S.serve);set('pad',p.ad);set('pkid',p.kid);const ts=$('#ptheme');if(ts){if(!ts.options.length)ts.innerHTML='<option value="">No theme</option>'+Object.keys(TGROUP).map(g=>`<optgroup label="${TGROUP[g]}">${THEMES.filter(t=>t.g==g).map(t=>`<option value="${t.k}">${esc(t.n)}</option>`).join('')}</optgroup>`).join('');if(document.activeElement!==ts)ts.value=p.theme}const v=$('#pveg');if(v)v.checked=p.veg;
- drawFind();drawMenu();drawShop();drawCount();drawPGear();drawIdeas();drawTheme();
+ drawFind();drawMenu();drawShop();drawCount();drawPGear();drawIdeas();drawTheme();if(S.dishes.length+p.drinks.length){track('menu',1);if(guests().n)track('list',1)}if(p.theme)track('theme',1);if(p.date)track('date',1);
  $('#remCard').hidden=!S.rems.length;$('#rems').innerHTML=S.rems.sort((a,b)=>a.at-b.at).map(r=>{const d=new Date(r.at),dd=Math.round((new Date(r.at).setHours(0,0,0,0)-new Date().setHours(0,0,0,0))/864e5);return `<div class="rem"><span><b>${clockOf(d.getHours()*60+d.getMinutes())}${dd==0?' today':dd==1?' tomorrow':dd>1?' in '+dd+' days':' (past)'}</b> · ${esc(r.label)}</span><button class="btn3" type="button" data-rem="${r.id}">Remove</button></div>`}).join('');
  const n=guests().n,c=S.dishes.length+p.drinks.length;
  gz('partySay',!c?'stern':'proud',!c?'<b>Gerzsi:</b> Tell me who is coming and what you want to serve. I do the counting, you do the hosting.':`<b>Gerzsi:</b> ${n} ${n==1?'guest':'guests'}, ${c} ${c==1?'thing':'things'} on the menu. The list is below, and nobody runs out of ice on my watch.`)}
@@ -1835,7 +1843,7 @@ V.home=()=>drawParty();
   else if(d.pdrop){e.preventDefault();const p=P();p.drinks=p.drinks.filter(x=>x!=d.pdrop);upd()}
   else if(d.pmenu){S.dishes=MENUS[d.pmenu].map(fromLib).filter(Boolean);toast(d.pmenu+' is on the menu');upd()}
   else if(d.loss){P().loss=d.loss;upd()}
-  else if(t.id=='pshare'){const txt=listText();(async()=>{try{if(navigator.share){await navigator.share({title:'Shopping list',text:txt});return}}catch(_){if(_&&_.name=='AbortError')return}try{await navigator.clipboard.writeText(txt);toast('List copied. Paste it into a message.')}catch(_){toast('Copying is blocked here')}})()}
+  else if(t.id=='pshare'){track('share');const txt=listText();(async()=>{try{if(navigator.share){await navigator.share({title:'Shopping list',text:txt});return}}catch(_){if(_&&_.name=='AbortError')return}try{await navigator.clipboard.writeText(txt);toast('List copied. Paste it into a message.')}catch(_){toast('Copying is blocked here')}})()}
   else if(t.id=='pcopy'){(async()=>{try{await navigator.clipboard.writeText(listText());toast('List copied')}catch(_){toast('Copying is blocked here')}})()}
   else if(t.id=='puncheck'){P().got={};upd()}
   else if(t.id=='pyield'){drawYield();$('#ySheet').hidden=false}
@@ -1843,7 +1851,7 @@ V.home=()=>drawParty();
  const ys=$('#ySheet');if(ys)ys.addEventListener('click',e=>{if(e.target.id=='ySheet')ys.hidden=true});
  const ra=$('#resetAll');if(ra)ra.addEventListener('click',()=>{S.party=PDEF();persist();route()});
  addEventListener('hashchange',()=>setTimeout(drawIdeas,0));
- party();route();drawIdeas();
+ party();route();drawIdeas();track('open',1);try{if(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform())track('open-android',1)}catch(_){}
 })();
 
 </script><script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));</script>
