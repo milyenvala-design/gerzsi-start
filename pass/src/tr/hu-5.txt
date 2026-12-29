@@ -1,0 +1,23 @@
+1122|Van vendég, aki ételallergiás
+1123|Koppints arra, amit nem ehet. A lenti menü megjelöli, amiben ez általában benne van.
+1124|Búza (glutén)
+1125|Földimogyoró
+1126|Diófélék
+1127|Hal
+1128|Rákfélék, kagylók
+1129|Szója
+1130|Szezám
+1131|Általában van benne: {a}
+1132|Saját recept: nincs ellenőrizve
+1133|Általában tartalmazza: {n} tétel a menüd {t} tételéből. Fent meg vannak jelölve.
+1134|A menüdön egyik tételnek sem fő hozzávalója: {a}.
+1135|Az app csak a fő hozzávalókat ismeri. A kenyérben, szószokban, kolbászban és alaplében gyakran van tej, tojás, búza vagy szója. Olvasd el minden csomag címkéjét, minden alkalommal, és kérdezd meg a vendéget, mennyire kell vigyáznod.
+1136|A saját és a beolvasott recepteket az app nem ellenőrzi.
+1137|Ha ételallergiás vendégnek főzöl
+1138|Kérdezd meg előre, mire érzékeny és mennyire. Egy nyomnyi mennyiség is elég lehet.
+1139|Az ő ételét főzd meg először, tiszta deszkával, edénnyel és kanállal, és tartsd lefedve.
+1140|Tedd el a csomagolást, hogy a vendég el tudja olvasni a címkét.
+1141|Ajánld fel, hogy hozhat saját ételt. Sokszor ez a legbiztosabb.
+1142|Forrás: {a} és {b}. Ez nem orvosi tanács.
+1143|Az ételallergiára a meghívó is kérdezzen rá
+1144|Ételallergiád van, vagy valamit nem eszel? Szólj, mielőtt bevásárolok.

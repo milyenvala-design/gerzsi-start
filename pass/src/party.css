@@ -92,3 +92,7 @@ body:not(.kon) .nav a[data-tab="kids"],body:not(.kon) #pkidsCard{display:none}
 .pkq{margin-top:14px}.pkq>b{display:block;margin-bottom:8px;font-size:14.5px}
 .pkout{margin-top:16px}.pkout .lib{max-height:none;overflow:visible}
 #slotHome{margin:2px 0 12px}#slotHome summary,#slotFire summary{cursor:pointer;font-weight:700;color:var(--moss)}
+/* food allergy marks on the menu */
+.pn small.alg{display:block;color:var(--berry);font-weight:700;margin-top:3px}.pn small.alg .ic{width:14px;height:14px;vertical-align:-2px;margin-right:4px}
+.pn small.algq{display:block;margin-top:3px;font-style:italic}
+#palgBox>div{flex:1}.algd{margin-top:8px}.algd summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}.algd ul{margin:4px 0 8px 20px;padding:0}.algd li{margin:6px 0}

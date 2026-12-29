@@ -1,0 +1,23 @@
+1122|Un invitado tiene alergia alimentaria
+1123|Toca lo que no puede comer. El menú de abajo marca lo que suele llevarlo.
+1124|Trigo (gluten)
+1125|Cacahuetes
+1126|Frutos secos
+1127|Pescado
+1128|Mariscos
+1129|Soja
+1130|Sésamo
+1131|Suele llevar: {a}
+1132|Receta propia: sin comprobar
+1133|Suelen llevarlo: {n} de las {t} cosas de tu menú. Están marcadas arriba.
+1134|Nada de tu menú lo lleva como ingrediente principal: {a}.
+1135|La app solo conoce los ingredientes principales. El pan, las salsas, las salchichas y el caldo a menudo esconden leche, huevo, trigo o soja. Lee cada etiqueta, cada vez, y pregunta a tu invitado cuánto cuidado hace falta.
+1136|Las recetas propias e importadas no se comprueban.
+1137|Cocinar para un invitado con alergia alimentaria
+1138|Pregunta antes a qué reacciona y con qué intensidad. Una traza puede bastar.
+1139|Cocina primero su plato, con tablas, ollas y cucharas limpias, y mantenlo tapado.
+1140|Guarda los envases para que tu invitado pueda leer las etiquetas.
+1141|Ofrécele traer su propio plato. Muchas veces es lo más seguro.
+1142|Fuentes: {a} y {b}. Esto no es un consejo médico.
+1143|Preguntar por alergias alimentarias en la invitación
+1144|¿Alergia alimentaria, o algo que no comes? Dímelo antes de que haga la compra.

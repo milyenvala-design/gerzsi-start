@@ -1,0 +1,23 @@
+1122|Ein Gast hat eine Lebensmittelallergie
+1123|Tippe an, was der Gast nicht essen darf. Das Menü unten markiert, was es meist enthält.
+1124|Weizen (Gluten)
+1125|Erdnüsse
+1126|Schalenfrüchte (Nüsse)
+1127|Fisch
+1128|Krebs- und Weichtiere
+1129|Soja
+1130|Sesam
+1131|Enthält meist: {a}
+1132|Eigenes Rezept: nicht geprüft
+1133|Enthalten es meist: {n} von {t} Posten auf deinem Menü. Sie sind oben markiert.
+1134|Nichts auf deinem Menü hat es als Hauptzutat: {a}.
+1135|Die App kennt nur die Hauptzutaten. In Brot, Soßen, Würsten und Brühe stecken oft Milch, Ei, Weizen oder Soja. Lies jedes Etikett, jedes Mal, und frag deinen Gast, wie vorsichtig du sein musst.
+1136|Eigene und importierte Rezepte werden nicht geprüft.
+1137|Kochen für einen Gast mit Lebensmittelallergie
+1138|Frag vorher, worauf der Gast reagiert und wie stark. Schon eine Spur kann reichen.
+1139|Koch sein Gericht zuerst, mit sauberen Brettern, Töpfen und Löffeln, und halte es abgedeckt.
+1140|Heb die Verpackungen auf, damit dein Gast die Etiketten lesen kann.
+1141|Biete an, dass der Gast sein eigenes Essen mitbringt. Das ist oft der sicherste Weg.
+1142|Quellen: {a} und {b}. Das ist kein medizinischer Rat.
+1143|In der Einladung nach Lebensmittelallergien fragen
+1144|Lebensmittelallergie, oder etwas, das du nicht isst? Sag mir Bescheid, bevor ich einkaufe.

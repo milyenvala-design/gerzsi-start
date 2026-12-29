@@ -13,3 +13,4 @@ Rebuild after changing anything in pass/src:
     # then bump the cache name in pass/sw.js (gerzsi-vNN) and copy index.html + sw.js to www/ on the the-pass-app branch
 
     node pass/src/test/pick.test.js pass/index.html      # "Not sure what to cook?" helper on the Timeline
+    node pass/src/test/allergy.test.js pass/index.html   # "A guest has a food allergy": marks on the menu, invitation question
