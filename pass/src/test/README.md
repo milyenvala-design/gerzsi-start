@@ -11,3 +11,5 @@ Rebuild after changing anything in pass/src:
     git show 256c42e:pass/index.html > /tmp/base.html
     python3 pass/src/build.py /tmp/base.html pass/index.html
     # then bump the cache name in pass/sw.js (gerzsi-vNN) and copy index.html + sw.js to www/ on the the-pass-app branch
+
+    node pass/src/test/pick.test.js pass/index.html      # "Not sure what to cook?" helper on the Timeline

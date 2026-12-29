@@ -1,0 +1,20 @@
+1094|Nem tudod, mit főzz?
+1095|Válaszd ki, mire van szükséged, és kapsz három ötletet. A másik két kérdéssel szűkítheted.
+1096|Mire van szükséged?
+1097|Főétel
+1098|Köret
+1099|Falatok sok embernek
+1100|Valami édes
+1101|Mennyi időd van?
+1102|45 percnél kevesebb
+1103|Legfeljebb másfél óra
+1104|Legfeljebb 3 óra
+1105|Ráér egész nap
+1106|Hol szeretnéd elkészíteni?
+1107|Mindegy
+1108|Sütő
+1109|Tűzhely
+1110|Grill
+1111|Koppints egy ötletre, és felkerül a menüre.
+1112|Erre a három válaszra nincs találat. Változtass meg egyet.
+1113|A sütőd már foglalt, ezért elöl azok az ötletek állnak, amikhez nem kell sütő.

@@ -87,3 +87,7 @@ body:not(.kon) .nav a[data-tab="kids"],body:not(.kon) #pkidsCard{display:none}
 .ksec.ku{border-left-color:#b5651d;background:linear-gradient(135deg,color-mix(in srgb,#e9a23b 18%,var(--soft)),var(--soft))}
 .ksec.k6{border-left-color:#c9a227}.ksec.k6 .gear{margin-top:8px}.ksec.k6 .gear a{background:var(--surf)}
 .ksec.k6 .fine{font-size:13.5px!important}
+/* timeline helper: not sure what to cook */
+.fhelp{margin-top:10px}.fhelp>summary{cursor:pointer;font-weight:700;color:var(--moss)}
+.pkq{margin-top:14px}.pkq>b{display:block;margin-bottom:8px;font-size:14.5px}
+.pkout{margin-top:16px}.pkout .lib{max-height:none;overflow:visible}

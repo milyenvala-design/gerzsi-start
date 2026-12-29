@@ -1,0 +1,20 @@
+1094|¿No sabes qué cocinar?
+1095|Elige lo que necesitas y verás tres ideas. Las otras dos preguntas las acotan.
+1096|¿Qué necesitas?
+1097|Un plato principal
+1098|Una guarnición
+1099|Picoteo para muchos
+1100|Algo dulce
+1101|¿Cuánto tiempo tienes?
+1102|Menos de 45 minutos
+1103|Hasta una hora y media
+1104|Hasta 3 horas
+1105|Tengo todo el día
+1106|¿Dónde quieres cocinarlo?
+1107|Da igual
+1108|Horno
+1109|Fogones
+1110|Parrilla
+1111|Toca una idea para añadirla al menú.
+1112|Nada encaja con las tres respuestas. Cambia una.
+1113|Tu horno ya está ocupado, así que primero van las ideas que no lo necesitan.

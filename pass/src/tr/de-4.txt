@@ -1,0 +1,20 @@
+1094|Keine Idee, was du kochen sollst?
+1095|Wähle, was du brauchst, und du bekommst drei Ideen. Mit den anderen beiden Fragen grenzt du sie ein.
+1096|Was brauchst du?
+1097|Ein Hauptgericht
+1098|Eine Beilage
+1099|Snacks für viele Gäste
+1100|Etwas Süßes
+1101|Wie viel Zeit hast du?
+1102|Unter 45 Minuten
+1103|Bis zu anderthalb Stunden
+1104|Bis zu 3 Stunden
+1105|Es darf den ganzen Tag dauern
+1106|Wo willst du es zubereiten?
+1107|Egal
+1108|Backofen
+1109|Herd
+1110|Grill
+1111|Tippe auf eine Idee, dann kommt sie auf das Menü.
+1112|Zu allen drei Antworten passt nichts. Ändere eine davon.
+1113|Dein Backofen ist schon belegt, deshalb stehen Ideen ohne Backofen vorn.
