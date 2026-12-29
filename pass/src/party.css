@@ -107,3 +107,6 @@ body:not(.kon) .nav a[data-tab="kids"],body:not(.kon) #pkidsCard{display:none}
 .kfold[open]>summary::after{transform:rotate(-135deg);margin-bottom:-4px}
 .kfold[open]>summary{margin-bottom:2px}
 .kfold>summary:focus-visible{outline:3px solid var(--pine);outline-offset:4px;border-radius:10px}
+
+.pfold>summary{min-height:48px;display:flex;align-items:center;font-size:14px;font-weight:600;color:var(--mut)}
+.pfold>summary{list-style:none}.pfold>summary::-webkit-details-marker{display:none}.pfold>summary::before{content:'\25B8';margin-right:8px;font-size:16px}.pfold[open]>summary::before{content:'\25BE'}

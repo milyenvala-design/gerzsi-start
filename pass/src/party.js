@@ -115,6 +115,7 @@ function applyStatic(){$$('[data-t]').forEach(e=>{if(!e.dataset.t)e.dataset.t=e.
  const nav={home:'Party',kids:'Kids',toys:'Toys',fire:'Timeline',more:'More'};$$('a[data-tab]').forEach(a=>{const n=a.lastChild;if(n&&n.nodeType==3&&nav[a.dataset.tab])n.textContent=a.dataset.tab=='more'?({hu:'Egyéb',de:'Mehr',es:'Más'}[lang()]||'More'):T(nav[a.dataset.tab])});
  ['.logo small','a.set','#setSheet h2','#setSheet label','#setSheet .seg button','#ovens option','#closeSet','#resetAll'].forEach(q=>$$(q).forEach(e=>{const n=e.lastChild;if(!n||n.nodeType!=3)return;if(!e.dataset.t0){e.dataset.t0=n.textContent.trim();e.dataset.t1=/^\s/.test(n.textContent)?' ':''}n.textContent=e.dataset.t1+T(e.dataset.t0)}));
  $$('[data-open=set][aria-label]').forEach(e=>e.setAttribute('aria-label',T('Settings')));
+ const ft=$('footer');if(ft)ft.innerHTML=T('Made by Chef Tamás and Gerzsi the beaver at <a href="https://gerzsi.com/?utm_source=tools&utm_campaign=gerzsi-app">gerzsi.com</a>.')+'<br>'+T('Cook times vary by oven, pan and size. Use a thermometer for meat and poultry. Brining times are common ranges for the fridge.')+'<br>'+T('The app counts anonymous totals, like how often it is opened. No cookies, nothing about you.');
  document.documentElement.lang=lang();
  let s=$('#plang');if(!s){s=document.createElement('select');s.id='plang';s.setAttribute('aria-label','Language');document.body.appendChild(s);
   s.addEventListener('change',()=>{S.lang=s.value;if(S.lang!='en')S.unit='si';track('lang-'+S.lang,1);persist();route();drawIdeas()})}
@@ -150,6 +151,7 @@ function drawMenu(){const el=$('#pmenu');if(!el)return;const p=party(),{n}=guest
 /* ---------- shopping list ---------- */
 function drawShop(){const el=$('#plist');if(!el)return;const p=party(),L=partyList(),{n}=guests();
  $$('#ploss button').forEach(b=>b.classList.toggle('on',b.dataset.loss==p.loss));
+ const lb=$('#plossBox'),cv=$('#pcover');if(lb)lb.hidden=!L.rows.length;if(cv)cv.hidden=!L.rows.length;
  if(!L.rows.length){el.innerHTML='<p class="fine">'+T('Choose the food and the drinks, and the list writes itself.')+'</p>';$('#pacts').hidden=true;$('#pglass').innerHTML='';return}
  $('#pacts').hidden=false;
  el.innerHTML=Object.keys(AISLE).map(a=>{const R=L.rows.filter(r=>r.g.a==a);if(!R.length)return'';return `<h3>${T(AISLE[a])}</h3>`+R.map(r=>{const k=listKey(r);return `<label class="pl${p.got[k]?' got':''}"><input type="checkbox" data-got="${k}"${p.got[k]?' checked':''}><span class="pn">${esc(T(r.g.n))}${r.sub?`<small>${esc(r.sub)}</small>`:''}</span><b>${r.big}</b></label>`}).join('')}).join('')+
@@ -174,6 +176,7 @@ function steps(){const p=party(),{E}=guests(),L=[],names=S.dishes.map(d=>d.name)
  if(dp.some(o=>/sangria|Erdbeerbowle|Jamaica|iced tea/i.test(o.d.name)))L.push([1,'soak',T('Start the drinks that need a night in the fridge: {x}.',{x:dp.filter(o=>/sangria|Erdbeerbowle|Jamaica|iced tea/i.test(o.d.name)).map(o=>T(o.d.name)).join(', ')})]);
  L.push([1,'table',T('Set the table. Put out the serving dishes and stick a note on each one with the food that goes in it.')]);
  L.push([0,'day',T('Empty the dishwasher and the trash before you start cooking. Then follow the <a href="#fire">timeline</a>.')]);
+ L.push([0,'first',T('Before the first guest arrives, put out a drink and something small to eat. Nobody should wait hungry.')]);
  return L.sort((a,b)=>b[0]-a[0])}
 function drawCount(){const el=$('#pcount');if(!el)return;const p=party(),L=steps(),left=p.date?daysTo(p.date):null;
  const lab=d=>{if(left==null)return d==0?T('On the day'):d==1?T('The day before'):d==7?T('1 week before'):d%7==0?T('{n} weeks before',{n:d/7}):T('{n} days before',{n:d});
@@ -205,7 +208,7 @@ V.home=()=>drawParty();
   else if(t.id=='ptheme'){P().theme=t.value;upd()}
   else if(t.id=='pcustoms'){P().customs=t.checked;upd()}
   else if(d.got){if(t.checked)P().got[d.got]=1;else delete P().got[d.got];t.closest('.pl').classList.toggle('got',t.checked);persist()}
-  else if(d.done){if(t.checked)P().done[d.done]=1;else delete P().done[d.done];t.closest('.pl').classList.toggle('got',t.checked);persist()}});
+  else if(d.done){if(t.checked&&d.done=='first')track('first-bite',1);if(t.checked)P().done[d.done]=1;else delete P().done[d.done];t.closest('.pl').classList.toggle('got',t.checked);persist()}});
  document.addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t)return;const d=t.dataset;
   if(d.pcat){pCat=pCat==d.pcat?'':d.pcat;const i=$('#pq');if(i)i.value='';drawFind()}
   else if(d.pactmore){const k=P().theme;ACTOFF[k]=(ACTOFF[k]||0)+3;drawTheme();track('acts-more')}
@@ -350,7 +353,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t
  else if(t.id=='kshare'){track('kids-share');shareText(kShare(),T('Kids: what now?'),T('Card copied. Paste it into a message.'))}
  else if(d.kvote&&kB){const [s,v]=d.kvote.split(':'),id=kB+'-'+s;let seen={};try{seen=JSON.parse(sessionStorage.getItem('gz-kv')||'{}')}catch(_){}if(!seen[id]){seen[id]=1;try{sessionStorage.setItem('gz-kv',JSON.stringify(seen))}catch(_){}track('kv-'+id+'-'+v)}t.parentNode.classList.add('done');t.classList.add('on');toast(T('Thanks. That helps other parents.'))}
  if(d.kread)track('kids-read');});
-document.addEventListener('toggle',e=>{const d=e.target;if(d&&d.dataset&&d.dataset.kfold&&d.open)track('kids-open-'+d.dataset.kfold,1)},true);
+document.addEventListener('toggle',e=>{const d=e.target;if(d&&d.dataset&&d.dataset.kfold&&d.open)track('kids-open-'+d.dataset.kfold,1);if(d&&d.id=='plossWhy'&&d.open)track('loss-why',1)},true);
 V.kids=()=>{drawKids();track('kids',1)};if((location.hash||'')=='#kids')route();
 
 /* ===== toy finder ===== */
