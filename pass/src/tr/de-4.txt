@@ -18,3 +18,11 @@
 1111|Tippe auf eine Idee, dann kommt sie auf das Menü.
 1112|Zu allen drei Antworten passt nichts. Ändere eine davon.
 1113|Dein Backofen ist schon belegt, deshalb stehen Ideen ohne Backofen vorn.
+1114|Rezept von einer Webseite einlesen
+1115|Adresse der Rezeptseite
+1116|Einlesen
+1117|Die Seite wird über einen öffentlichen Vermittlungsdienst gelesen. Gespeichert werden nur Name, Zeiten, Temperatur und Link, auf diesem Gerät.
+1118|Gespeichert werden nur Name, Zeiten, Temperatur und Link, auf diesem Gerät.
+1119|Oder füge den Rezepttext ein
+1120|Eingefügten Text einlesen
+1121|Lieber den Text einfügen

@@ -18,3 +18,11 @@
 1111|Koppints egy ötletre, és felkerül a menüre.
 1112|Erre a három válaszra nincs találat. Változtass meg egyet.
 1113|A sütőd már foglalt, ezért elöl azok az ötletek állnak, amikhez nem kell sütő.
+1114|Recept beolvasása weboldalról
+1115|A receptoldal címe
+1116|Beolvasás
+1117|Az oldalt egy nyilvános közvetítő szolgáltatáson át olvassuk be. Csak az étel neve, az idők, a hőfok és a link marad meg, ezen az eszközön.
+1118|Csak az étel neve, az idők, a hőfok és a link marad meg, ezen az eszközön.
+1119|Vagy illeszd be a recept szövegét
+1120|A beillesztett szöveg beolvasása
+1121|Inkább beillesztem a szöveget

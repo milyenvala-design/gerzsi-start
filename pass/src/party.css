@@ -91,3 +91,4 @@ body:not(.kon) .nav a[data-tab="kids"],body:not(.kon) #pkidsCard{display:none}
 .fhelp{margin-top:10px}.fhelp>summary{cursor:pointer;font-weight:700;color:var(--moss)}
 .pkq{margin-top:14px}.pkq>b{display:block;margin-bottom:8px;font-size:14.5px}
 .pkout{margin-top:16px}.pkout .lib{max-height:none;overflow:visible}
+#slotHome{margin:2px 0 12px}#slotHome summary,#slotFire summary{cursor:pointer;font-weight:700;color:var(--moss)}

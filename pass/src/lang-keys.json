@@ -1112,5 +1112,13 @@
 "Grill",
 "Tap an idea to put it on the menu.",
 "Nothing fits all three answers. Change one of them.",
-"Your oven is already busy, so ideas that stay out of it come first."
+"Your oven is already busy, so ideas that stay out of it come first.",
+"Import a recipe from a web page",
+"Recipe page address",
+"Read it",
+"The page is read through a public relay service. Only the dish name, times, temperature and link are kept, on this device.",
+"Only the dish name, times, temperature and link are kept, on this device.",
+"Or paste the recipe text",
+"Read the pasted text",
+"Paste the text instead"
 ]

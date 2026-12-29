@@ -15,12 +15,17 @@ function drawPick(){const box=$('#pickBox');if(!box)return;$('#pickSum').innerHT
  let h=`<p class="fine" style="margin-top:10px">${T('Pick what you need and three ideas show up. The other two questions narrow them down.')}</p>`;
  h+=PKQ.map(q=>`<div class="pkq"><b>${T(q[1])}</b><div class="chips">${q[2].map(o=>`<button type="button" class="chip${PK[q[0]]==o[0]?' on':''}" data-pkq="${q[0]}:${o[0]}">${T(o[1])}</button>`).join('')}</div></div>`).join('');
  if(PK.n){const {L,busy}=pickPool();if(PK.off>=L.length)PK.off=0;const now=L.slice(PK.off,PK.off+3);
-  h+='<div class="pkout">'+(now.length?`<p class="fine">${T('Tap an idea to put it on the menu.')}${busy?' '+T('Your oven is already busy, so ideas that stay out of it come first.'):''}</p><div class="lib">${now.map(x=>`<button type="button" data-add="${esc(x.name)}" data-pkadd="1">${I(WHERE[x.where][1])}<span>${esc(T(x.name))}<small>${dur(x.prep+x.cook+x.rest)}</small></span></button>`).join('')}</div>${L.length>3?`<p style="margin-top:10px"><button type="button" class="btn2" data-pkmore="1">${T('Another three')}</button></p>`:''}`
+  h+='<div class="pkout">'+(now.length?`<p class="fine">${T('Tap an idea to put it on the menu.')}${busy?' '+T('Your oven is already busy, so ideas that stay out of it come first.'):''}</p><div class="lib">${now.map(x=>`<button type="button" data-padd="${esc(x.name)}" data-kind="food" data-pkadd="1">${I(WHERE[x.where][1])}<span>${esc(T(x.name))}<small>${dur(x.prep+x.cook+x.rest)}</small></span></button>`).join('')}</div>${L.length>3?`<p style="margin-top:10px"><button type="button" class="btn2" data-pkmore="1">${T('Another three')}</button></p>`:''}`
    :`<p class="fine">${T('Nothing fits all three answers. Change one of them.')}</p>`)+'</div>'}
  box.innerHTML=h}
 document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;const d=t.dataset;
  if(d.pkq){const [k,v]=d.pkq.split(':');PK[k]=v;drawPick();if(k=='n')track('pick-'+v)}
  else if(d.pkmore){PK.off+=3;drawPick();track('pick-more')}
- else if(d.pkadd){track('pick-add');t.disabled=true;setTimeout(drawPick,0)}});
+ else if(d.pkadd){track('pick-add');t.disabled=true;setTimeout(()=>{drawPick();drawDishes();drawOut()},0)}
+ else if(t.closest('#impOut'))setTimeout(()=>{if(typeof drawParty=='function')drawParty()},0)});
+/* the recipe import and the helper sit under the search of whichever screen is open: Party or Timeline */
+const IMPT=[['#impD summary','Import a recipe from a web page','link'],['label[for=impUrl]','Recipe page address'],['#impGo','Read it'],['#impNote',''],['label[for=impTxt]','Or paste the recipe text'],['#impParse','Read the pasted text'],['#impShowPaste','Paste the text instead']];
+function findMore(view){const b=$('#findMore'),sl=$(view=='fire'?'#slotFire':'#slotHome');if(b&&sl&&b.parentNode!==sl)sl.appendChild(b);
+ IMPT.forEach(([q,en,ic])=>{const e=$(q);if(!e)return;if(!e.dataset.en)e.dataset.en=en||e.textContent.trim();e.innerHTML=(ic?I(ic)+' ':'')+esc(T(e.dataset.en))});drawPick()}
 {const d=$('#pickD');if(d)d.addEventListener('toggle',()=>{if(d.open){drawPick();track('pick-open',1)}});
- const f=V.fire;V.fire=()=>{f();drawPick()};drawPick()}
+ const f=V.fire,h=V.home;V.fire=()=>{f();findMore('fire')};V.home=()=>{h();findMore('home')};findMore((location.hash||'')=='#fire'?'fire':'home')}

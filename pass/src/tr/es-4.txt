@@ -18,3 +18,11 @@
 1111|Toca una idea para añadirla al menú.
 1112|Nada encaja con las tres respuestas. Cambia una.
 1113|Tu horno ya está ocupado, así que primero van las ideas que no lo necesitan.
+1114|Importar una receta de una página web
+1115|Dirección de la página de la receta
+1116|Leer
+1117|La página se lee a través de un servicio público de retransmisión. Solo se guardan el nombre, los tiempos, la temperatura y el enlace, en este dispositivo.
+1118|Solo se guardan el nombre, los tiempos, la temperatura y el enlace, en este dispositivo.
+1119|O pega el texto de la receta
+1120|Leer el texto pegado
+1121|Mejor pego el texto
