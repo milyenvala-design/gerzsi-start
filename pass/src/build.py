@@ -34,6 +34,6 @@ i=s.index('</style>');s=s[:i]+'\n'+rd('party.css')+s[i:]
 sub1('<div class="toast" id="toast" hidden></div>',rd('sheet.html')+'<div class="toast" id="toast" hidden></div>')
 tail="<script>if('serviceWorker' in navigator)"
 assert s.count(tail)==1
-s=s.replace(tail,'<script>\n'+rd('party-data.js')+'\n'+rd('party.js')+'\n</script>'+tail)
+s=s.replace(tail,'<script>\n'+rd('party-data.js')+'\n'+rd('party-themes.js')+'\n'+rd('party.js')+'\n</script>'+tail)
 open(sys.argv[2],'w',encoding='utf-8').write(s)
 print('ok',len(s))
