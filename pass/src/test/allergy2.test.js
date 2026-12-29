@@ -8,7 +8,7 @@ const mk=(url,ls)=>{const hits=[];const vc=new VirtualConsole();vc.on('jsdomErro
  return{w:dom.window,hits}};
 const BASE='https://milyenvala-design.github.io/gerzsi-start/pass/';
 const A=mk(BASE+'#home'),w=A.w,ev=s=>w.eval(s),D=w.document;
-const UNTR=/lines on this list|No line on this list|Read the label on everything|One of the guests has|A guest has a food allergy:|Tell the guests which/;
+const UNTR=/Why read every|lines on this list|No line on this list|Read the label on everything|One of the guests has|A guest has a food allergy:|Tell the guests which/;
 let rowsChecked=0,links=[];
 setTimeout(()=>{
  ev(`S.dishes=LIB.map(x=>fromLib(x.name));S.party.drinks=DRINKS.map(d=>d.name);S.party.ad=10;S.party.kid=2;S.party.date='2027-03-20';S.alg={on:false,k:['m'],ask:true};drawParty()`);
@@ -32,6 +32,7 @@ setTimeout(()=>{
    if(/\bsafe\b|biztonságos|sicher\b|seguro\b/i.test(box.textContent))errs.push(l+' list box says safe');
    if(!box.querySelector('a[href^="https://www.fda.gov/"]')||!box.querySelector('a[href="https://www.foodallergy.org/food-labels"]'))errs.push(l+' list box sources');
    if(box.querySelector('a[href*="amazon"]'))errs.push('amazon link in the list box');
+   const dt=box.querySelector('details');if(!dt||dt.open)errs.push(l+' list box: the long text must start folded');else if(box.textContent.replace(dt.textContent,'').length>160)errs.push(l+' list box shows too much text: '+box.textContent.replace(dt.textContent,'').length);
    // the list that is sent
    const txt=ev('listText()'),lines=txt.split('\n').filter(x=>x.startsWith('- '));if(lines.length!=total)errs.push(l+' sent list lines');
    if(lines.filter(x=>x.includes('[')&&x.includes(name)).length!=hit)errs.push(`${l} ${k} sent list marks ${lines.filter(x=>x.includes('[')).length} vs ${hit}`);

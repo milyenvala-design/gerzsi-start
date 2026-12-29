@@ -4,3 +4,4 @@
 1148|In keiner Zeile dieser Liste ist es eine Hauptzutat: {a}.
 1149|Lies bei allem Verpackten das Etikett. Der Hinweis „Kann Spuren enthalten“ ist freiwillig. Fehlt er, ist das keine Garantie.
 1150|Ein Gast hat eine Lebensmittelallergie: {a}. Wenn du Essen mitbringst, wähle bitte etwas ohne und bring die Verpackung mit.
+1151|Warum jedes Etikett lesen?

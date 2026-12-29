@@ -4,3 +4,4 @@
 1148|A lista egyik sorában sem fő hozzávaló: {a}.
 1149|Minden csomagolt terméken olvasd el a címkét. A „nyomokban tartalmazhat” felirat önkéntes, ezért ha nincs ráírva, az nem garancia.
 1150|Az egyik vendég ételallergiás: {a}. Ha ételt hozol, kérlek, olyat válassz, amiben ez nincs, és hozd el a csomagolást is.
+1151|Miért olvassak el minden címkét?
