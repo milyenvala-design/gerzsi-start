@@ -1,0 +1,13 @@
+# Tests for the Gerzsi app
+
+    npm i jsdom            # anywhere outside the repo, then set NODE_PATH to its node_modules
+    node pass/src/test/kids-toys.test.js pass/index.html
+
+Walks the Kids tab (4 languages x 6 places x 12 cards) and the toy finder (every age x interest x budget),
+checks for errors, untranslated strings, the right Amazon store and tag per language, five toy picks and a price band from 50 up.
+
+Rebuild after changing anything in pass/src:
+
+    git show 256c42e:pass/index.html > /tmp/base.html
+    python3 pass/src/build.py /tmp/base.html pass/index.html
+    # then bump the cache name in pass/sw.js (gerzsi-vNN) and copy index.html + sw.js to www/ on the the-pass-app branch
