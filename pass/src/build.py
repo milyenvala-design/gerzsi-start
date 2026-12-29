@@ -36,6 +36,8 @@ sub1("const AMZ=k=>'https://www.amazon.com/s?k='+encodeURIComponent(k)+'&tag=ger
 a=s.index('<details style="margin-top:14px"><summary style="cursor:pointer;font-weight:700;color:var(--moss)"><i data-ic="link"></i> Import a recipe');b=s.index('</details>',a)+10
 imp=s[a:b];s=s[:a]+s[b:]
 sub1('autocomplete="off">\n      <div class="chips" id="cats" style="margin-top:10px"','autocomplete="off">\n      <div id="slotFire"><div id="findMore">'+imp.replace('<details style="margin-top:14px">','<details id="impD" open style="margin-top:12px">')+'\n      <details class="fhelp" id="pickD"><summary id="pickSum">Not sure what to cook?</summary><div id="pickBox"></div></details></div></div>\n      <div class="chips" id="cats" style="margin-top:14px"')
+# the recipe address works without https:// in front
+sub1("async function runImport(){const u=$('#impUrl').value.trim(),out=$('#impOut');","async function runImport(){let u=$('#impUrl').value.trim().replace(/^\\s+|\\s+$/g,'');const out=$('#impOut');if(u&&!/^https?:\\/\\//i.test(u)){u='https://'+u.replace(/^\\/+/,'');$('#impUrl').value=u}")
 # styles, sheet, scripts
 i=s.index('</style>');s=s[:i]+'\n'+rd('party.css')+s[i:]
 sub1('<div class="toast" id="toast" hidden></div>',rd('sheet.html')+'<div class="toast" id="toast" hidden></div>')
