@@ -138,3 +138,30 @@ body:not(.kon) .nav a[data-tab="kids"],body:not(.kon) #pkidsCard{display:none}
 .kbtn.on{background:var(--pine);color:var(--on-pine,#fff)}
 
 .pkeep{display:flex;gap:8px;align-items:center;margin-top:10px}.pkeep .btn2{flex:1;min-height:48px;justify-content:flex-start;text-align:left}
+/* ===== narrow phones: the language pill no longer covers the name ===== */
+@media(max-width:419px){.logo small{display:none}}
+@media(max-width:345px){#plang{font-size:13px;padding:6px 24px 6px 10px;max-width:106px;right:66px}}
+/* ===== See your table (3D) ===== */
+#ptable{margin-top:14px}
+.tb3go{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:56px;padding:12px 20px;border:0;border-radius:18px;font:inherit;font-weight:800;font-size:17px;color:#fff;cursor:pointer;background:linear-gradient(135deg,#153b2e,#24594a 55%,#7d2f3c);box-shadow:0 12px 24px -14px rgba(21,59,46,.95);position:relative;overflow:hidden}
+.tb3go:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 38%,rgba(255,255,255,.2) 50%,transparent 62%);transform:translateX(-100%);animation:tb3sh 5s ease-in-out infinite}
+@keyframes tb3sh{0%,62%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+.tb3ic{display:inline-flex;gap:4px;align-items:flex-end;height:22px}.tb3ic i{display:block;width:5px;border-radius:2px 2px 1px 1px;background:#f7efdc;position:relative;height:12px}.tb3ic i:nth-child(2){height:16px}.tb3ic i:nth-child(3){height:10px}
+.tb3ic i:before{content:"";position:absolute;left:50%;top:-7px;width:5px;height:7px;margin-left:-2.5px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:#ffc66e;animation:tb3fl 1.3s ease-in-out infinite}.tb3ic i:nth-child(2):before{animation-delay:.4s}.tb3ic i:nth-child(3):before{animation-delay:.8s}
+@keyframes tb3fl{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.8,1.15);opacity:.8}}
+.tb3{position:fixed;inset:0;z-index:70;background:#0d1a16;color:#fff;display:flex;flex-direction:column}.tb3[hidden]{display:none}
+#zBody{display:flex;flex-direction:column;flex:1;min-height:0}
+.tb3stage{position:relative;flex:1;min-height:0;touch-action:none;overflow:hidden;background:radial-gradient(ellipse at 50% 60%,#1c3a30,#0d1a16 70%)}
+#zCan{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+#zLab{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.tb3lab{position:absolute;left:0;top:0;white-space:nowrap;background:rgba(253,251,245,.96);color:#153b2e;font-weight:800;font-size:13px;padding:5px 11px;border-radius:999px;box-shadow:0 6px 16px rgba(0,0,0,.4);opacity:0;transition:opacity .35s;will-change:transform}
+.tb3load{position:absolute;inset:0;display:grid;place-items:center;margin:0;font-weight:700;color:#e9dfc8;padding:24px;text-align:center}
+.tb3x{position:absolute;top:calc(12px + env(safe-area-inset-top));right:12px;width:46px;height:46px;border-radius:50%;border:0;background:rgba(253,251,245,.94);color:#153b2e;font-size:26px;line-height:1;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.35)}
+.tb3hint{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);margin:0;font-size:12.5px;font-weight:700;color:rgba(255,255,255,.8);background:rgba(0,0,0,.3);padding:5px 12px;border-radius:999px;transition:opacity .4s;white-space:nowrap;pointer-events:none}.tb3hint.off{opacity:0}
+.tb3cap{padding:14px 18px calc(16px + env(safe-area-inset-bottom));background:linear-gradient(#12251e,#0d1a16)}
+.tb3cap h2{color:#fff;margin:0;font-size:22px}.tb3cap>p{margin:4px 0 0;color:#cfd9d2;font-size:14px}
+.tb3chips{display:flex;gap:8px;overflow-x:auto;margin:12px -18px 0;padding:0 18px 4px;scrollbar-width:none}.tb3chips::-webkit-scrollbar{display:none}
+.tb3chip{flex:none;border:0;border-radius:999px;padding:9px 14px;min-height:42px;font:inherit;font-weight:700;font-size:14px;background:rgba(255,255,255,.11);color:#fff;cursor:pointer}
+.tb3cap>p.tb3act{display:flex;gap:10px;margin-top:14px}.tb3act .btn{flex:1}.tb3act .btn2{background:rgba(255,255,255,.13);color:#fff}
+@media(min-width:900px){.tb3cap{padding-left:max(18px,calc(50vw - 420px));padding-right:max(18px,calc(50vw - 420px))}.tb3chips{margin-left:0;margin-right:0;padding-left:0;padding-right:0}}
+@media(prefers-reduced-motion:reduce){.tb3go:after,.tb3ic i:before{animation:none}}

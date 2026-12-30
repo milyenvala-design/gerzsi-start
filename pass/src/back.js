@@ -1,7 +1,7 @@
 /* ===== Back button and back gesture: one step back inside the app. Privacy sheet. ===== */
 (function(){
  /* bSheet (the guest view opened from an invitation link) is left alone: there Back leaves the page, as a guest expects */
- const SH=['setSheet','ySheet','tSheet','vSheet'],el=id=>document.getElementById(id);
+ const SH=['setSheet','ySheet','tSheet','vSheet','zSheet'],el=id=>document.getElementById(id);
  const openSheet=()=>{for(const id of SH){const e=el(id);if(e&&!e.hidden)return id}return ''};
  const snap=()=>({gz:1,sh:openSheet(),kp:kP,kb:kB,tf:JSON.stringify(TF),te:tEdit});
  const st=()=>{try{const s=history.state;return s&&s.gz?s:null}catch(_){return null}};
