@@ -443,6 +443,54 @@ body:not(.kon) .nav a[data-tab="kids"],body:not(.kon) #pkidsCard{display:none}
 .tb3cap>p.tb3act{display:flex;gap:10px;margin-top:14px}.tb3act .btn{flex:1}.tb3act .btn2{background:rgba(255,255,255,.13);color:#fff}
 @media(min-width:900px){.tb3cap{padding-left:max(18px,calc(50vw - 420px));padding-right:max(18px,calc(50vw - 420px))}.tb3chips{margin-left:0;margin-right:0;padding-left:0;padding-right:0}}
 @media(prefers-reduced-motion:reduce){.tb3go:after,.tb3ic i:before{animation:none}}
+
+/* ===== Outdoors: one drawn scene as the menu, four small tools ===== */
+body[data-view=out],body[data-view=turn],body[data-view=cast],body[data-view=sos],body[data-view=foot]{--acc:#1f7a8c;--acc2:#0f4c5c;--glow:#ffb347}
+.oscene{position:relative;border-radius:28px;overflow:hidden;box-shadow:var(--shadow);background:#9fd3e8;margin-top:12px;isolation:isolate}
+.oscene>svg{display:block;width:100%;height:auto}
+.opin{position:absolute;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:8px 14px;border-radius:999px;background:#fffdf7;color:#153b2e;font-weight:700;font-size:15px;line-height:1.1;text-decoration:none;white-space:nowrap;box-shadow:0 8px 18px -6px rgba(0,0,0,.55)}
+.opin i{width:10px;height:10px;border-radius:50%;background:#c2264b;flex:none;animation:opulse 2s ease-out infinite}
+@keyframes opulse{0%{box-shadow:0 0 0 0 rgba(194,38,75,.6)}80%,100%{box-shadow:0 0 0 12px rgba(194,38,75,0)}}
+.ospot{position:absolute;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;display:grid;place-items:center;color:#fff;font:700 17px var(--body)}
+.ospot::before{content:"";position:absolute;inset:7px;border-radius:50%;background:#c2264b;border:2.5px solid #fff;box-shadow:0 4px 10px rgba(0,0,0,.4);z-index:-1;transition:transform .2s}
+.ospot.on::before{transform:scale(1.28);background:#153b2e}
+.ospot:focus-visible,.opin:focus-visible{outline:3px solid #ffb347;outline-offset:2px;border-radius:999px}
+@keyframes osway{0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}
+@keyframes owave{to{transform:translateX(-60px)}}
+@keyframes ofish{0%{transform:translateX(0)}100%{transform:translateX(-430px)}}
+@keyframes otwirl{50%{transform:scaleX(.25)}}
+@keyframes onib{0%,100%{transform:translate(0,0)}25%{transform:translate(1px,5px)}60%{transform:translate(-1px,1px)}80%{transform:translate(1px,6px)}}
+.osw{animation:osway 3s ease-in-out infinite}.owv{animation:owave 5s linear infinite}
+.ofi{animation:ofish 17s linear infinite}.ofi.b{animation-duration:26s;animation-delay:-9s}
+.oq{margin-top:16px}.oq>b,.oq>label{display:block;margin-bottom:8px;font-size:15.5px;font-weight:700;color:var(--ink)}
+.oq .chip{min-height:46px}
+.ostep{display:flex;align-items:center;gap:12px}.ostep button{width:52px;height:52px;border-radius:50%;background:var(--soft);color:var(--pine);font-size:26px;line-height:1;flex:none}
+.ostep output{min-width:96px;text-align:center;font:500 25px/1 var(--mono);letter-spacing:-.04em;color:var(--pine)}
+.osl{padding:4px 2px 0}.osl input{width:100%}.osl p{display:flex;justify-content:space-between;gap:12px;font-weight:700;font-size:15.5px}.osl time{font-family:var(--mono);font-weight:500;white-space:nowrap}
+.ohave{margin-top:6px}.oit{display:flex;align-items:center;gap:12px;border-top:1px solid var(--line);padding:6px 0;min-height:60px}.oit:first-child{border-top:0}
+.oit label{flex:1;display:flex;align-items:center;gap:12px;margin:0;min-height:48px;font-size:16px;font-weight:700;color:var(--ink);line-height:1.25;cursor:pointer;min-width:0}
+.oit label input{width:24px;height:24px;min-height:24px;flex:none;accent-color:var(--moss);padding:0}
+.oit label small{display:block;font-weight:500;color:var(--mut);font-size:14px}
+.oit.got label span{opacity:.5;text-decoration:line-through}.oit.got a{visibility:hidden}
+.oit a{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:46px;padding:8px 14px;border-radius:999px;background:var(--soft);color:var(--pine);font-weight:700;font-size:14.5px;text-decoration:none}
+.orig{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}.orig li{display:flex;gap:12px;line-height:1.4}.orig li>i{font:700 14px/26px var(--body);width:26px;height:26px;border-radius:50%;background:#c2264b;color:#fff;text-align:center;flex:none}
+.obig{width:100%;margin-top:14px;min-height:60px;font-size:18px}
+.omsg{margin-top:12px;font-weight:700;font-size:17px;min-height:3em;text-align:center}
+.ofix{margin-top:14px;padding:16px 18px;border-radius:20px;background:var(--soft)}.ofix h3{font:700 21px/1.15 var(--disp);letter-spacing:-.02em;text-transform:none;color:var(--pine);margin:0 0 8px}
+.ofix p{font-size:17px;margin-top:8px}.ofix ol{margin:8px 0 0;padding-left:24px;font-size:17px}.ofix li{margin:9px 0}
+.ofix .cnt{font-size:14px;font-weight:700;color:var(--mut)}.ofix .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.ofix .acts>*{flex:1 1 130px}
+.ofix.red{background:color-mix(in srgb,var(--berry) 12%,var(--surf));box-shadow:inset 0 0 0 2px var(--berry)}
+.owhy{font-size:15.5px!important;color:var(--mut)}
+.okn{display:grid;gap:8px}.okn svg{width:100%;height:auto;background:#eaf5f7;border-radius:20px}
+.okn .dr{stroke-dasharray:1;stroke-dashoffset:1;animation:odraw 1.5s ease forwards}@keyframes odraw{to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.okn .dr{stroke-dashoffset:0}}
+.oknb{display:grid;grid-template-columns:1fr 1.4fr;gap:10px;margin-top:10px}.okt{min-height:3.2em;font-size:17px;margin-top:8px}
+.odone{animation:opop .4s var(--spring)}@keyframes opop{from{transform:scale(.6);opacity:0}}
+.ohome{display:block;color:inherit;text-decoration:none;padding:0;overflow:hidden}.ohome .oscene{border-radius:0;margin:0;box-shadow:none}.ohome .ot{padding:16px 20px 20px}.ohome .btn2{margin-top:12px}
+#moreOut{margin-top:18px}
+@media(max-width:380px){.opin{font-size:13px;padding:7px 9px;gap:5px}}
+@media(min-width:900px){.oscene{max-width:760px;margin-left:auto;margin-right:auto}}
+:root[data-theme=dark] #plang{color:var(--on-pine)}
 </style></head><body>
 <div class="shell">
 <nav class="nav" aria-label="Sections">
@@ -1930,7 +1978,7 @@ function drawIdeas(){const box=(id,title,k,ph)=>{const el=$('#'+id);if(!el)retur
  box('pi1','Set the scene: tablecloth, decorations, outfit','scene','Search Amazon: balloons, banner, dress…');
  box('pi2','Dress the table: napkins, plates, place cards','table','Search Amazon: runner, candles, cups…');
  box('pi4','For the evening: music, games, take-home boxes','evening','Search Amazon: games, speaker, favors…');
- $$('.view').forEach(v=>{if(v.id=='v-home'||v.id=='v-kids'||v.id=='v-toys')return;const w=v.querySelector('.wrap');if(!w)return;let c=w.querySelector('.pany');if(!c){c=document.createElement('div');c.className='card pany';w.appendChild(c)}
+ $$('.view').forEach(v=>{if(v.id=='v-home'||v.id=='v-kids'||v.id=='v-toys'||v.classList.contains('vout'))return;const w=v.querySelector('.wrap');if(!w)return;let c=w.querySelector('.pany');if(!c){c=document.createElement('div');c.className='card pany';w.appendChild(c)}
   c.innerHTML='<h2>'+T('For the party, not the kitchen')+'</h2><p class="fine" style="margin:4px 0 10px">'+T('Tablecloth, decorations, something to wear. Search for anything that is still missing.')+'</p>'+ideaShop(IDEAS.any(),'Search Amazon for anything')})}
 /* things to do: the theme's own ideas first, then the 32 that fit any party; three at a time */
 const ACTOFF={};
@@ -1955,7 +2003,7 @@ const CNT='https://abacus.jasoncameron.dev/hit/gerzsi-app/',seen={};
 function wk(){const d=new Date(),t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()));t.setUTCDate(t.getUTCDate()+4-(t.getUTCDay()||7));const y=t.getUTCFullYear();return y+'w'+pad(Math.ceil(((t-Date.UTC(y,0,1))/864e5+1)/7))}
 function track(ev,once){try{if(once){if(seen[ev])return;seen[ev]=1;try{if(sessionStorage.getItem('gz-'+ev))return;sessionStorage.setItem('gz-'+ev,'1')}catch(_){}}
  if(location.protocol=='file:'&&!window.__gzTrack)return;[ev,ev+'-'+wk()].forEach(k=>fetch(CNT+k,{mode:'no-cors',keepalive:true,credentials:'omit'}).catch(()=>{}))}catch(_){}}
-document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href*="amazon."]');if(a){track('amz');track(a.closest('#kView')?'amz-kids':a.closest('#tView')?'amz-toys':a.closest('#bBody')?'amz-guest':a.closest('.ideas,.pany,#pthemeCard')?'amz-party':'amz-kitchen')}},true);
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href*="amazon."]');if(a){track('amz');track(a.closest('#kView')?'amz-kids':a.closest('#tView')?'amz-toys':a.closest('#bBody')?'amz-guest':a.closest('.vout')?'amz-out':a.closest('.ideas,.pany,#pthemeCard')?'amz-party':'amz-kitchen')}},true);
 document.addEventListener('submit',e=>{const f=e.target.closest&&e.target.closest('form.amz');if(f&&f.querySelector('input').value.trim()){track('amz');track('amz-search')}},true);
 
 /* ---------- language ---------- */
@@ -2713,6 +2761,438 @@ function algGuestRow(k){if(!algReady||!GV||!GV.a)return'';const c=algCodes(k,GV.
    dispose(){dead=true;cancelAnimationFrame(raf);try{scene.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material){(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>{if(m.map)m.map.dispose();m.dispose()})}});R.dispose();R.forceContextLoss&&R.forceContextLoss()}catch(_){}}}}
  window.gzTableScene=()=>SC;
  drawBtn();
+})();
+
+/* ===== Outdoors texts: [English, Hungarian, German, Spanish] ===== */
+[
+["Outdoors","Szabadban","Draußen","Aire libre"],
+["Fishing and hiking without the usual trouble. Tap the picture.","Horgászat és túra a szokásos bajok nélkül. Koppints a képre.","Angeln und Wandern ohne den üblichen Ärger. Tippe aufs Bild.","Pesca y senderismo sin los líos de siempre. Toca el dibujo."],
+["Dinner is planned. Now go outside.","A vacsora megvan. Most irány a szabadba.","Das Essen ist geplant. Jetzt raus.","La cena está lista. Ahora, afuera."],
+["Four small helpers for a day at the lake or on the trail.","Négy kis segítő egy naphoz a tónál vagy az ösvényen.","Vier kleine Helfer für einen Tag am See oder auf dem Weg.","Cuatro ayudas para un día en el lago o en el sendero."],
+["Take me outside","Irány a szabad","Raus mit mir","Vamos afuera"],
+["Turn back","Fordulj!","Umkehren","Dar la vuelta"],
+["First cast","Első dobás","Erster Wurf","Primer lance"],
+["Help!","Segítség!","Hilfe!","¡Ayuda!"],
+["Sore foot","Fáj a lábam","Fuß drückt","Me roza el pie"],
+["Turn-Back Clock","Fordulj vissza-óra","Umkehr-Uhr","El reloj de vuelta"],
+["The last moment to turn around, so you are home in daylight.","Az utolsó pillanat, amikor még vissza kell fordulnod, hogy világosban hazaérj.","Der letzte Moment zum Umkehren, damit du bei Tageslicht zurück bist.","El último momento para dar la vuelta y llegar con luz."],
+["First Cast","Első dobás","Erster Wurf","Primer lance"],
+["What to tie on and where to throw it. Then practice the bite.","Mit köss fel és hová dobd. Utána gyakorold be a kapást.","Was an die Schnur kommt und wohin damit. Dann übst du den Biss.","Qué atar y dónde lanzarlo. Luego practicas la picada."],
+["Outdoor SOS","Bajban a szabadban","Hilfe draußen","SOS al aire libre"],
+["Stuck, tangled, lost? Tap the trouble, get one step at a time.","Beakadt, összegubancolódott, eltévedtél? Koppints a bajra, lépésenként segítünk.","Hänger, Knoten, verlaufen? Tippe aufs Problem und geh Schritt für Schritt.","¿Enganchado, enredado, perdido? Toca el problema y ve paso a paso."],
+["Hot Spot","Hol dörzsöl?","Wo reibt es?","¿Dónde roza?"],
+["Tap where it rubs, before it turns into a blister.","Koppints oda, ahol dörzsöl, mielőtt vízhólyag lesz belőle.","Tippe dahin, wo es reibt, bevor eine Blase daraus wird.","Toca donde roza, antes de que salga una ampolla."],
+["How long is the walk, there and back?","Milyen hosszú az út oda-vissza?","Wie lang ist der Weg, hin und zurück?","¿Cuánto mide la ruta, ida y vuelta?"],
+["mi","mérföld","Meilen","millas"],
+["Shorter","Rövidebb","Kürzer","Más corta"],
+["Longer","Hosszabb","Länger","Más larga"],
+["What is the way like?","Milyen az út?","Wie ist der Weg?","¿Cómo es el camino?"],
+["Flat","Sík","Flach","Llano"],
+["Hilly","Dombos","Hügelig","Con cuestas"],
+["Steep up","Meredeken fel","Steil bergauf","Subida fuerte"],
+["Down first, then back up","Előbb le, aztán vissza fel","Erst runter, dann rauf","Primero baja, luego sube"],
+["Who is coming?","Kik mennek?","Wer kommt mit?","¿Quién va?"],
+["Adults","Felnőttek","Erwachsene","Adultos"],
+["Kids too","Gyerekek is","Auch Kinder","También niños"],
+["Hot day","Nagy meleg lesz","Heißer Tag","Día de calor"],
+["We start at","Indulunk","Start um","Salimos a las"],
+["Sunset","Naplemente","Sonnenuntergang","Puesta de sol"],
+["The sunset is our guess for today. Check your weather app and correct it.","A naplemente a mai napra becsült érték. Nézd meg az időjárás-appodban, és írd át.","Der Sonnenuntergang ist für heute geschätzt. Sieh in deiner Wetter-App nach und trag ihn ein.","La puesta de sol es un cálculo para hoy. Mírala en tu app del tiempo y corrígela."],
+["Turn back at the latest by","Legkésőbb ekkor fordulj vissza","Spätestens umkehren um","Da la vuelta como muy tarde a las"],
+["Even if the end is around the next bend.","Akkor is, ha a cél már csak egy kanyarra van.","Auch wenn das Ziel hinter der nächsten Kurve liegt.","Aunque el final esté tras la próxima curva."],
+["At the far end","A túlsó végén","Am Ziel","En el punto final"],
+["Back at the car","Vissza az autónál","Zurück am Auto","De vuelta en el coche"],
+["Water for each person","Víz fejenként","Wasser pro Person","Agua por persona"],
+["This walk does not fit into the day.","Ez az út nem fér bele a napba.","Diese Tour passt nicht mehr in den Tag.","Esta ruta no cabe en el día."],
+["Start by {t}, or pick a shorter one.","Indulj el legkésőbb {t}-kor, vagy válassz rövidebbet.","Starte bis {t} oder nimm eine kürzere.","Sal antes de las {t} o elige una más corta."],
+["Pick a shorter one, or go another day.","Válassz rövidebbet, vagy menj másik nap.","Nimm eine kürzere oder geh an einem anderen Tag.","Elige una más corta o ve otro día."],
+["Play the day","Játszd le a napot","Tag abspielen","Ver el día"],
+["Slide through the day","Húzd végig a napot","Durch den Tag schieben","Desliza por el día"],
+["On the way out","Úton odafelé","Auf dem Hinweg","De ida"],
+["On the way back","Úton visszafelé","Auf dem Rückweg","De vuelta"],
+["Back at the car, boots off","Az autónál, bakancs le","Am Auto, Schuhe aus","En el coche, botas fuera"],
+["Out in the dark","Sötétben, úton","Im Dunkeln unterwegs","De noche en el camino"],
+["Tell someone when you will be back","Szólj valakinek, mikor érsz vissza","Sag jemandem, wann du zurück bist","Avisa a alguien de cuándo vuelves"],
+["I am going for a walk. Start: {a}. I turn back by {b} at the latest and should be at the car around {c}. If you hear nothing from me by {d}, call me. If I do not answer, call for help.","Túrázni megyek. Indulás: {a}. Legkésőbb {b}-kor visszafordulok, és {c} körül az autónál leszek. Ha {d}-ig nem jelentkezem, hívj fel. Ha nem veszem fel, kérj segítséget.","Ich gehe wandern. Start: {a}. Spätestens um {b} kehre ich um, gegen {c} bin ich am Auto. Wenn du bis {d} nichts von mir hörst, ruf mich an. Wenn ich nicht abhebe, hol Hilfe.","Salgo a caminar. Salida: {a}. Doy la vuelta como muy tarde a las {b} y estaré en el coche sobre las {c}. Si a las {d} no sabes nada de mí, llámame. Si no contesto, pide ayuda."],
+["Add the name of the trail before you send it.","Küldés előtt írd bele az útvonal nevét.","Schreib vor dem Senden noch den Namen des Weges dazu.","Antes de enviarlo, añade el nombre del sendero."],
+["Message copied. Paste it and add the trail.","Az üzenet a vágólapon. Illeszd be, és írd hozzá az útvonalat.","Nachricht kopiert. Einfügen und den Weg ergänzen.","Mensaje copiado. Pégalo y añade el sendero."],
+["How is this counted?","Hogyan számoljuk?","Wie wird das gerechnet?","¿Cómo se calcula?"],
+["An estimate: 3 miles (5 km) an hour, one hour more for every 2,000 feet (600 m) of climbing, plus 10 minutes of rest an hour. With kids we count half as much time again. You are back one hour before sunset. Water: half a liter an hour, one liter in the heat. The trail, the weather and your legs can change all of this.","Becslés: óránként 5 km, minden 600 méter emelkedő után egy órával több, és óránként 10 perc pihenő. Gyerekekkel másfélszeres idővel számolunk. Naplemente előtt egy órával vagy vissza. Víz: óránként fél liter, nagy melegben egy liter. Az ösvény, az időjárás és a lábad mindezt felülírhatja.","Eine Schätzung: 5 km pro Stunde, eine Stunde mehr je 600 Höhenmeter und 10 Minuten Pause pro Stunde. Mit Kindern rechnen wir die anderthalbfache Zeit. Zurück bist du eine Stunde vor Sonnenuntergang. Wasser: ein halber Liter pro Stunde, bei Hitze ein Liter. Weg, Wetter und Beine können alles ändern.","Es un cálculo: 5 km por hora, una hora más por cada 600 m de subida y 10 minutos de descanso por hora. Con niños contamos la mitad más de tiempo. Vuelves una hora antes de la puesta de sol. Agua: medio litro por hora, un litro con calor. El sendero, el tiempo y tus piernas pueden cambiarlo todo."],
+["What is still missing?","Mi hiányzik még?","Was fehlt noch?","¿Qué falta todavía?"],
+["Tick what you already have.","Pipáld ki, ami már megvan.","Hake ab, was du schon hast.","Marca lo que ya tienes."],
+["All packed. Nothing to buy.","Minden megvan. Nem kell semmit venni.","Alles gepackt. Nichts zu kaufen.","Todo listo. No hay que comprar nada."],
+["Something else? Search Amazon","Valami más? Keresd az Amazonon","Noch etwas? Suche bei Amazon","¿Algo más? Busca en Amazon"],
+["Tested by people who used it:","Akik ki is próbálták:","Von Leuten getestet, die es benutzt haben:","Probado por gente que lo usó:"],
+["Rechargeable headlamp","Tölthető fejlámpa","Wiederaufladbare Stirnlampe","Linterna frontal recargable"],
+["Leaves both hands free","Mindkét kezed szabad marad","Beide Hände bleiben frei","Te deja las manos libres"],
+["Hydration backpack","Ivótasakos hátizsák","Trinkrucksack","Mochila de hidratación"],
+["You drink more when you need not stop","Többet iszol, ha nem kell megállni","Man trinkt mehr, wenn man nicht anhalten muss","Bebes más si no hay que parar"],
+["Packable rain jacket","Összehajtható esőkabát","Leichte Regenjacke","Chubasquero plegable"],
+["Weather turns faster than you do","Az idő gyorsabban fordul, mint te","Das Wetter dreht schneller um als du","El tiempo cambia más rápido que tú"],
+["Power bank","Külső akkumulátor","Powerbank","Batería externa"],
+["Maps empty a phone fast","A térkép gyorsan lemeríti a telefont","Karten leeren den Akku schnell","Los mapas gastan la batería"],
+["Hiking first aid kit","Elsősegélycsomag túrához","Erste-Hilfe-Set Wandern","Botiquín de senderismo"],
+["Small one, always in the pack","Kicsi, mindig a táskában","Klein, immer im Rucksack","Pequeño, siempre en la mochila"],
+["Emergency whistle","Vészjelző síp","Notfallpfeife","Silbato de emergencia"],
+["Three blasts mean help","Három sípszó: segítség","Drei Pfiffe heißen Hilfe","Tres pitidos piden ayuda"],
+["Who is fishing?","Ki horgászik?","Wer angelt?","¿Quién pesca?"],
+["Me","Én","Ich","Yo"],
+["Me and a kid","Én és egy gyerek","Ich und ein Kind","Yo y un niño"],
+["Where?","Hol?","Wo?","¿Dónde?"],
+["Pond or lake shore","Tópart","Teich oder Seeufer","Orilla de un lago"],
+["Dock","Stég","Steg","Muelle"],
+["River","Folyó","Fluss","Río"],
+["What is on the hook?","Mi legyen a horgon?","Was kommt an den Haken?","¿Qué va en el anzuelo?"],
+["Worm","Giliszta","Wurm","Lombriz"],
+["Bread","Kenyér","Brot","Pan"],
+["No live bait","Élő csali nélkül","Kein lebender Köder","Sin cebo vivo"],
+["Tie this on","Ezt kösd fel","Das kommt an die Schnur","Ata esto"],
+["Small bobber, about an inch wide. Slide it up so the bait hangs 2 to 3 feet deep.","Kis úszó, kb. 2,5 cm-es. Told fel annyira, hogy a csali 60–90 cm mélyen lógjon.","Kleine Pose, etwa 2,5 cm. Schieb sie so hoch, dass der Köder 60 bis 90 cm tief hängt.","Boya pequeña, de unos 2,5 cm. Súbela para que el cebo cuelgue a 60 o 90 cm."],
+["One small split shot, a hand's width above the hook.","Egy kis ólomsörét, egy tenyérnyire a horog fölött.","Ein kleines Klemmblei, eine Handbreit über dem Haken.","Un plomo pequeño, a un palmo del anzuelo."],
+["Hook size 8. Smaller hook, more bites.","8-as horog. Kisebb horog, több kapás.","Haken Größe 8. Kleiner Haken, mehr Bisse.","Anzuelo del 8. Más pequeño, más picadas."],
+["Hook size 10. Smaller hook, more bites.","10-es horog. Kisebb horog, több kapás.","Haken Größe 10. Kleiner Haken, mehr Bisse.","Anzuelo del 10. Más pequeño, más picadas."],
+["Half a worm, threaded on so little is left dangling.","Fél giliszta, felhúzva úgy, hogy alig lógjon le a vége.","Ein halber Wurm, aufgezogen, sodass wenig herunterhängt.","Media lombriz, ensartada para que cuelgue poco."],
+["Bread squeezed into a ball the size of a pea.","Borsó nagyságú golyóvá gyúrt kenyér.","Brot, zu einer erbsengroßen Kugel geknetet.","Pan apretado en una bolita como un guisante."],
+["Small inline spinner, 1/8 ounce. No bobber, no weight.","Kis körforgó villantó, kb. 3 gramm. Úszó és ólom nem kell.","Kleiner Spinner, etwa 3 Gramm. Keine Pose, kein Blei.","Cucharilla giratoria pequeña, de unos 3 gramos. Sin boya ni plomo."],
+["Line of 4 to 6 pounds.","2–3 kilós zsinór.","Schnur mit 2 bis 3 kg Tragkraft.","Línea de 2 a 3 kilos."],
+["Cast, count to two, then reel just fast enough that the blade spins.","Dobd be, számolj kettőig, aztán csak olyan gyorsan tekerd, hogy a lapka pörögjön.","Auswerfen, bis zwei zählen, dann nur so schnell kurbeln, dass sich das Blatt dreht.","Lanza, cuenta hasta dos y recoge justo lo rápido que haga girar la pala."],
+["Where to throw it","Hová dobd","Wohin damit","Dónde lanzarlo"],
+["Not to the middle. Stay near the shore, next to weeds, a fallen tree or shade.","Ne a közepére. Maradj a part közelében, növények, bedőlt fa vagy árnyék mellett.","Nicht in die Mitte. Bleib ufernah, bei Pflanzen, einem umgestürzten Baum oder Schatten.","Al centro no. Quédate cerca de la orilla, junto a plantas, un árbol caído o sombra."],
+["Straight down, beside the posts. Fish sit in the shade under your feet.","Egyenesen le, az oszlopok mellé. A halak a talpad alatt, az árnyékban állnak.","Gerade hinunter, neben die Pfosten. Die Fische stehen im Schatten unter dir.","Recto hacia abajo, junto a los postes. Los peces están a la sombra, bajo tus pies."],
+["Into the slow water beside the current or behind a big rock.","A lassú vízbe, a sodrás szélére vagy egy nagy kő mögé.","Ins ruhige Wasser neben der Strömung oder hinter einen großen Stein.","Al agua lenta, junto a la corriente o detrás de una roca grande."],
+["How long","Meddig","Wie lange","Cuánto tiempo"],
+["No bite in 20 minutes? Walk a little and try the next spot.","Húsz perce nincs kapás? Sétálj odébb, és próbáld a következő helyet.","20 Minuten kein Biss? Geh ein Stück und versuch die nächste Stelle.","¿20 minutos sin picada? Camina un poco y prueba otro sitio."],
+["Fish for 30 minutes, then snacks. Go home while it is still fun. Life jacket on near the water.","Harminc perc horgászat, aztán nasi. Menjetek haza, amíg még élvezi. A víznél legyen rajta mentőmellény.","30 Minuten angeln, dann ein Snack. Geht heim, solange es noch Spaß macht. Am Wasser Schwimmweste an.","30 minutos de pesca y luego merienda. Volved a casa cuando aún es divertido. Junto al agua, chaleco salvavidas."],
+["Check the fishing license and the size rules where you live before you go.","Indulás előtt nézd meg, milyen engedély kell nálatok, és mekkora halat szabad megtartani.","Sieh vorher nach, welchen Angelschein und welche Mindestmaße es bei dir gibt.","Antes de ir, mira qué licencia y qué tallas mínimas rigen en tu zona."],
+["Practice the bite","Gyakorold be a kapást","Übe den Biss","Practica la picada"],
+["Cast. When the bobber only trembles, wait. When it goes under, pull.","Dobj. Ha az úszó csak remeg, várj. Ha elmerül, húzd.","Wirf aus. Zittert die Pose nur, warte. Taucht sie ab, zieh an.","Lanza. Si la boya solo tiembla, espera. Si se hunde, tira."],
+["Cast","Dobás","Auswerfen","Lanzar"],
+["Pull!","Húzd!","Anschlag!","¡Tira!"],
+["Cast again","Dobj újra","Noch mal werfen","Lanzar otra vez"],
+["Watch the bobber…","Figyeld az úszót…","Achte auf die Pose…","Mira la boya…"],
+["Just a nibble. Wait…","Csak kóstolgatja. Várj…","Nur ein Zupfen. Warte…","Solo está probando. Espera…"],
+["It went under! Now!","Elmerült! Most!","Sie ist weg! Jetzt!","¡Se hundió! ¡Ahora!"],
+["Too early. It was only tasting.","Korán volt. Még csak kóstolta.","Zu früh. Er hat nur probiert.","Demasiado pronto. Solo lo probaba."],
+["Too late. Bait gone, fish happy.","Késő. A csali oda, a hal boldog.","Zu spät. Köder weg, Fisch zufrieden.","Demasiado tarde. Cebo perdido, pez contento."],
+["Got it! {f}.","Megvan! {f}.","Hab ihn! {f}.","¡Ya es tuyo! {f}."],
+["A bluegill","Egy kékkopoltyús naphal","Ein Blauer Sonnenbarsch","Un pez sol de agallas azules"],
+["A yellow perch","Egy sárga sügér","Ein Amerikanischer Flussbarsch","Una perca amarilla"],
+["A crappie","Egy crappie","Ein Crappie","Un crappie"],
+["An old boot. It happens to the best","Egy ócska bakancs. A legjobbakkal is megesik","Ein alter Stiefel. Passiert den Besten","Una bota vieja. Le pasa a los mejores"],
+["Caught: {n}","Fogás: {n}","Gefangen: {n}","Capturas: {n}"],
+["The one knot you need","Az egyetlen csomó, ami kell","Der eine Knoten, den du brauchst","El único nudo que necesitas"],
+["The improved clinch knot, step by step.","A javított clinch csomó, lépésről lépésre.","Der verbesserte Clinchknoten, Schritt für Schritt.","El nudo clinch mejorado, paso a paso."],
+["Push the end through the eye of the hook. Leave a hand's length.","Fűzd át a zsinór végét a horog fülén. Hagyj egy tenyérnyit.","Führ das Ende durch das Öhr. Lass eine Handlänge übrig.","Pasa la punta por el ojo del anzuelo. Deja un palmo."],
+["Wrap the end around the line five times, moving away from the hook.","Tekerd a végét ötször a zsinór köré, a horogtól távolodva.","Wickle das Ende fünfmal um die Schnur, weg vom Haken.","Da cinco vueltas con la punta alrededor de la línea, alejándote del anzuelo."],
+["Bring the end back and through the small loop next to the eye.","Hozd vissza a végét, és bújtasd át a fül melletti kis hurkon.","Führ das Ende zurück und durch die kleine Schlaufe am Öhr.","Vuelve con la punta y pásala por el lazo pequeño junto al ojo."],
+["Now push it through the big loop you just made.","Most bújtasd át az imént keletkezett nagy hurkon.","Schieb es nun durch die große Schlaufe, die gerade entstanden ist.","Ahora pásala por el lazo grande que acabas de formar."],
+["Wet it with your lips, pull it tight slowly, trim the end.","Nedvesítsd meg a szádban, húzd meg lassan, és vágd le a végét.","Mit den Lippen anfeuchten, langsam festziehen, Ende abschneiden.","Mójalo con los labios, apriétalo despacio y corta la punta."],
+["Back","Vissza","Zurück","Atrás"],
+["Next step","Következő lépés","Nächster Schritt","Paso siguiente"],
+["From the start","Elölről","Von vorn","Desde el principio"],
+["Beginner rod and reel combo","Kezdő bot és orsó szett","Angelset für Einsteiger","Caña y carrete para principiantes"],
+["Spinning reel, 6 to 7 feet, medium-light","Peremorsós, kb. 2 méteres, könnyű","Spinnrolle, etwa 2 m, leicht","Carrete de spinning, unos 2 m, ligera"],
+["Kids' fishing rod combo","Gyerek horgászbot orsóval","Kinderangel mit Rolle","Caña de pescar para niños"],
+["Short rod, closed reel, push the button","Rövid bot, zárt orsó, gombnyomásra dob","Kurze Rute, geschlossene Rolle, Druckknopf","Caña corta, carrete cerrado, de botón"],
+["Hooks, bobbers and weights kit","Horog, úszó, ólom készlet","Set mit Haken, Posen und Blei","Kit de anzuelos, boyas y plomos"],
+["One small box covers the whole rig","Egy kis doboz az egész szerelékhez","Eine kleine Box für die ganze Montage","Una cajita para todo el montaje"],
+["Inline spinner lure set","Körforgó villantó készlet","Spinner-Köder-Set","Juego de cucharillas giratorias"],
+["You will lose a few, so buy a set","Párat el fogsz veszíteni, ezért készletet vegyél","Ein paar gehen verloren, nimm ein Set","Perderás alguna, compra un juego"],
+["Fishing pliers","Horgászfogó","Anglerzange","Alicates de pesca"],
+["The hook comes out in seconds","Másodpercek alatt kijön a horog","Der Haken ist in Sekunden draußen","El anzuelo sale en segundos"],
+["Rubber landing net","Gumihálós merítőszák","Gummierter Kescher","Red de pesca de goma"],
+["Kinder to the fish, no tangled hooks","Kíméli a halat, a horog nem akad bele","Schont den Fisch, Haken verfangen sich nicht","Cuida al pez y no se enganchan anzuelos"],
+["Kids' life jacket","Gyerek mentőmellény","Kinder-Schwimmweste","Chaleco salvavidas para niños"],
+["Pick it by weight, and check the label","Testsúly szerint válaszd, és nézd meg a címkéjét","Nach Gewicht wählen und das Etikett prüfen","Elígelo por peso y mira la etiqueta"],
+["What happened? Tap the number.","Mi történt? Koppints a számra.","Was ist passiert? Tippe auf die Zahl.","¿Qué ha pasado? Toca el número."],
+["Lure stuck in a tree","Fára akadt a csali","Köder hängt im Baum","Señuelo en un árbol"],
+["Line in a bird's nest","Összegubancolódott a zsinór","Schnursalat auf der Rolle","Línea hecha un nido"],
+["Hook stuck on the bottom","Beakadt a fenéken","Hänger am Grund","Enganchado en el fondo"],
+["No bites at all","Semmi kapás","Kein einziger Biss","Ni una picada"],
+["Fish swallowed the hook","Mélyre nyelte a horgot","Fisch hat tief geschluckt","El pez se tragó el anzuelo"],
+["I lost the trail","Letértem az ösvényről","Ich habe den Weg verloren","He perdido el sendero"],
+["It is getting dark","Rám sötétedik","Es wird dunkel","Se hace de noche"],
+["Try {n} of {m}","{n}. próba a {m}-ból","Versuch {n} von {m}","Intento {n} de {m}"],
+["That worked","Ez bevált","Hat geklappt","Funcionó"],
+["Did not help","Nem segített","Half nicht","No sirvió"],
+["That was the last trick. Tie on a new one and fish on.","Ez volt az utolsó fogás. Köss fel egy újat, és horgássz tovább.","Das war der letzte Trick. Neu anknoten und weiterangeln.","Era el último truco. Ata otro y sigue pescando."],
+["Good. Back to the water.","Remek. Vissza a vízhez.","Gut. Zurück ans Wasser.","Bien. De vuelta al agua."],
+["Show me the knot","Mutasd a csomót","Zeig mir den Knoten","Enséñame el nudo"],
+["Reel in slowly until the lure touches the branch. Then one small pop with the rod tip, so it hops over.","Tekerd lassan, amíg a csali az ághoz ér. Aztán egy apró pöccintés a bot végével, hogy átugorjon.","Kurble langsam, bis der Köder am Ast ist. Dann ein kleiner Zupfer mit der Rutenspitze, damit er drüberhüpft.","Recoge despacio hasta que el señuelo toque la rama. Luego un toquecito con la puntera para que salte por encima."],
+["Give it slack and wait. Often its own weight pulls it free.","Engedj a zsinórból, és várj. Gyakran a saját súlya lehúzza.","Gib Schnur und warte. Oft zieht das eigene Gewicht ihn los.","Dale línea y espera. Muchas veces cae por su propio peso."],
+["Point the rod at it, turn your face away and pull slowly by a stick wrapped in the line, never by hand. Leave the climbing to squirrels.","Fordítsd felé a botot, nézz félre, és egy botra tekert zsinórral húzd lassan, soha ne kézzel. A fára mászást hagyd a mókusokra.","Rute darauf richten, Gesicht wegdrehen und langsam an einem Stock ziehen, um den die Schnur gewickelt ist, nie mit der Hand. Klettern überlass den Eichhörnchen.","Apunta la caña hacia él, aparta la cara y tira despacio de un palo con la línea enrollada, nunca con la mano. Trepar es cosa de ardillas."],
+["Stop reeling. Loosen the outer loops with your fingers, never pull the knot tight.","Ne tekerd tovább. Lazítsd ki ujjal a külső hurkokat, a csomót ne húzd meg.","Nicht weiterkurbeln. Lockere die äußeren Schlaufen mit den Fingern, nie festziehen.","Deja de recoger. Afloja con los dedos las vueltas de fuera, sin apretar el nudo."],
+["Open the bail and pull line off by hand until the tangle comes out.","Nyisd ki a felkapókart, és húzz le kézzel zsinórt, amíg a gubanc kijön.","Bügel öffnen und Schnur von Hand abziehen, bis das Knäuel herauskommt.","Abre el pick-up y saca línea a mano hasta que salga el enredo."],
+["Cut the mess out and tie on again. Next time close the bail by hand and do not overfill the spool.","Vágd ki a gubancot, és kösd újra. Legközelebb kézzel zárd a felkapókart, és ne töltsd túl a dobot.","Schneid das Knäuel heraus und knote neu. Schließ den Bügel künftig von Hand und überfüll die Spule nicht.","Corta el enredo y ata de nuevo. La próxima vez cierra el pick-up a mano y no llenes de más la bobina."],
+["Do not yank. Walk ten steps to one side and pull from there.","Ne rángasd. Menj tíz lépést oldalra, és onnan húzd.","Nicht reißen. Geh zehn Schritte zur Seite und zieh von dort.","No des tirones. Camina diez pasos a un lado y tira desde ahí."],
+["In a river, walk upstream of the snag and pull from there.","Folyónál menj a beakadás fölé, a folyásiránnyal szemben, és onnan húzd.","Am Fluss geh stromauf vom Hänger und zieh von dort.","En un río, ve aguas arriba del enganche y tira desde allí."],
+["Give slack, then a few short flicks with the rod tip.","Engedj a zsinórból, aztán pöccints párat a bot végével.","Schnur geben, dann ein paar kurze Zupfer mit der Spitze.","Da línea y luego unos toques cortos con la puntera."],
+["Turn your face away. Wrap the line around a stick, never your hand, and pull slowly until it lets go or snaps. Take the loose line home.","Nézz félre. Tekerd a zsinórt egy botra, soha ne a kezedre, és húzd lassan, amíg elenged vagy elszakad. A maradék zsinórt vidd haza.","Gesicht wegdrehen. Schnur um einen Stock wickeln, nie um die Hand, und langsam ziehen, bis sie loslässt oder reißt. Nimm die lose Schnur mit.","Aparta la cara. Enrolla la línea en un palo, nunca en la mano, y tira despacio hasta que suelte o se rompa. Llévate la línea suelta."],
+["Change the depth first. Bobber up a foot, ten minutes, then down a foot.","Először a mélységen változtass. Az úszót 30 centivel feljebb, tíz perc, aztán lejjebb.","Ändere zuerst die Tiefe. Pose 30 cm höher, zehn Minuten, dann tiefer.","Cambia primero la profundidad. La boya 30 cm más arriba, diez minutos, y luego más abajo."],
+["Go smaller: smaller hook, smaller bait.","Mindenből kisebbet: kisebb horog, kisebb csali.","Alles kleiner: kleinerer Haken, kleinerer Köder.","Todo más pequeño: anzuelo y cebo."],
+["Move. Look for shade, weeds, posts or a fallen tree.","Menj odébb. Keress árnyékot, növényeket, oszlopot vagy bedőlt fát.","Wechsle den Platz. Such Schatten, Pflanzen, Pfosten oder einen umgestürzten Baum.","Cambia de sitio. Busca sombra, plantas, postes o un árbol caído."],
+["Come back early in the morning or before sunset. Midday sun sends fish deep.","Gyere vissza kora reggel vagy naplemente előtt. A déli nap a mélybe küldi a halakat.","Komm frühmorgens oder vor Sonnenuntergang wieder. Die Mittagssonne treibt Fische in die Tiefe.","Vuelve temprano o antes de la puesta de sol. El sol de mediodía manda a los peces al fondo."],
+["Wet your hands and keep the fish in the water. If you can see the hook, turn it back out the way it went in, with pliers.","Vizezd be a kezed, és tartsd a halat a vízben. Ha látod a horgot, fogóval fordítsd ki arra, amerről bement.","Hände nass machen, Fisch im Wasser lassen. Siehst du den Haken, dreh ihn mit der Zange so heraus, wie er hineinging.","Mójate las manos y deja el pez en el agua. Si ves el anzuelo, sácalo con alicates por donde entró."],
+["If you cannot see it, cut the line close to the mouth. Tearing it out does more harm than leaving it.","Ha nem látod, vágd el a zsinórt a szája közelében. A kitépés többet árt, mint ha benne marad.","Siehst du ihn nicht, schneid die Schnur nah am Maul ab. Herausreißen schadet mehr als Drinlassen.","Si no lo ves, corta la línea cerca de la boca. Arrancarlo hace más daño que dejarlo."],
+["Stop. Sit down. Do not walk on and hope.","Állj meg. Ülj le. Ne menj tovább találomra.","Halt. Setz dich. Lauf nicht auf gut Glück weiter.","Para. Siéntate. No sigas andando a ver qué pasa."],
+["Think: where were you last sure of the trail, and how long ago?","Gondold végig: hol voltál utoljára biztosan az ösvényen, és mennyi ideje?","Denk nach: Wo warst du dir zuletzt sicher, und wie lange ist das her?","Piensa: ¿dónde estabas seguro del sendero por última vez y hace cuánto?"],
+["Look and listen. Check the map. Walk back only if you are sure of the way you came.","Nézz szét, és figyelj. Nézd meg a térképet. Csak akkor indulj vissza, ha biztos vagy benne, merről jöttél.","Schau und horch. Sieh auf die Karte. Geh nur zurück, wenn du dir beim Rückweg sicher bist.","Mira y escucha. Consulta el mapa. Vuelve solo si estás seguro de por dónde viniste."],
+["Not sure? Stay where you are and call {n}. If the call fails, try a text. Three whistle blasts mean help.","Nem vagy biztos? Maradj ott, és hívd a {n} számot. Ha a hívás nem megy, próbálj SMS-t. Három sípszó: segítség.","Nicht sicher? Bleib, wo du bist, und ruf {n} an. Klappt der Anruf nicht, versuch eine SMS. Drei Pfiffe heißen Hilfe.","¿No estás seguro? Quédate donde estás y llama al {n}. Si no entra la llamada, prueba un SMS. Tres pitidos piden ayuda."],
+["Put on a warm layer now, before you feel cold.","Vegyél fel most egy meleg réteget, még mielőtt fáznál.","Zieh jetzt etwas Warmes an, bevor du frierst.","Ponte ropa de abrigo ya, antes de tener frío."],
+["Headlamp on. With only a phone, use the light sparingly and save battery for a call.","Kapcsold be a fejlámpát. Ha csak telefonod van, takarékoskodj a fénnyel, hogy maradjon töltés egy hívásra.","Stirnlampe an. Hast du nur das Handy, spar Licht und Akku für einen Anruf.","Enciende el frontal. Si solo tienes el móvil, gasta poca luz y guarda batería para llamar."],
+["Stay on the trail. No shortcuts, however good they look.","Maradj az ösvényen. Ne vágj át sehol, bármilyen csábító.","Bleib auf dem Weg. Keine Abkürzung, egal wie gut sie aussieht.","Sigue en el sendero. Nada de atajos, por buenos que parezcan."],
+["No light and no clear trail? Stay put, keep warm and call {n}.","Nincs fényed, és nem látod az ösvényt? Maradj ott, tartsd magad melegen, és hívd a {n} számot.","Kein Licht und kein klarer Weg? Bleib, halt dich warm und ruf {n} an.","¿Sin luz y sin ver el sendero? Quédate ahí, abrígate y llama al {n}."],
+["Someone hurt or in danger? Call {n} first.","Valaki megsérült vagy veszélyben van? Először a {n} számot hívd.","Jemand verletzt oder in Gefahr? Zuerst {n} anrufen.","¿Alguien herido o en peligro? Llama primero al {n}."],
+["Line cutter and pliers","Zsinórvágó és fogó","Schnurschneider und Zange","Cortalíneas y alicates"],
+["Cuts, grips and unhooks","Vág, fog és horgot szabadít","Schneidet, greift und löst Haken","Corta, sujeta y desanzuela"],
+["Spare fishing line","Tartalék horgászzsinór","Ersatz-Angelschnur","Línea de pesca de repuesto"],
+["After a bird's nest you will need it","Egy gubanc után kelleni fog","Nach einem Schnursalat brauchst du sie","Tras un nido, te hará falta"],
+["Where does it rub? Tap the number.","Hol dörzsöl? Koppints a számra.","Wo reibt es? Tippe auf die Zahl.","¿Dónde roza? Toca el número."],
+["Back of the heel","A sarok hátulja","Ferse hinten","Parte de atrás del talón"],
+["Ankle bone","Bokacsont","Knöchel","Hueso del tobillo"],
+["Toenails","Lábkörmök","Zehennägel","Uñas"],
+["Between the toes","A lábujjak között","Zwischen den Zehen","Entre los dedos"],
+["Ball of the foot","A talp párnája","Fußballen","Almohadilla del pie"],
+["Arch","Talpboltozat","Fußgewölbe","Arco del pie"],
+["Why","Miért","Warum","Por qué"],
+["Now","Most","Jetzt","Ahora"],
+["Next time","Legközelebb","Nächstes Mal","La próxima vez"],
+["Your heel lifts a little with every step.","A sarkad minden lépésnél megemelkedik egy kicsit.","Die Ferse hebt sich bei jedem Schritt ein wenig.","El talón se levanta un poco a cada paso."],
+["Stop now, not at the top. Dry the skin, cover the warm spot with blister tape, then lace tighter at the ankle.","Most állj meg, ne a csúcson. Töröld szárazra, ragaszd le a meleg foltot, aztán fűzd szorosabbra a bokánál.","Halt jetzt an, nicht erst oben. Haut trocknen, warme Stelle mit Blasenpflaster abkleben, am Knöchel fester schnüren.","Para ahora, no en la cima. Seca la piel, cubre la zona caliente con cinta para ampollas y aprieta los cordones en el tobillo."],
+["Wear new boots at home for a week first.","Az új bakancsot előbb egy hétig otthon hordd.","Trag neue Schuhe zuerst eine Woche zu Hause.","Usa las botas nuevas en casa una semana antes."],
+["The stiff collar of the boot presses on the bone.","A bakancs merev szára nyomja a csontot.","Der steife Schaftrand drückt auf den Knochen.","El borde duro de la bota aprieta el hueso."],
+["Loosen the top laces and put padding around the sore spot, not on it.","Lazíts a felső fűzésen, és a fájó pont köré tegyél párnázást, ne rá.","Obere Schnürung lockern und rund um die Stelle polstern, nicht darauf.","Afloja los cordones de arriba y acolcha alrededor del punto, no encima."],
+["Taller socks that reach over the collar.","Magasabb zokni, ami túlér a bakancs szárán.","Höhere Socken, die über den Rand reichen.","Calcetines más altos que la bota."],
+["Your toes hit the front on the way down.","Lefelé menet a lábujjaid elöl nekiütődnek.","Bergab stoßen die Zehen vorne an.","Al bajar, los dedos chocan con la punta."],
+["Before the descent, tighten the laces over the top of the foot.","Ereszkedés előtt húzd meg a fűzőt a lábfejen.","Vor dem Abstieg die Schnürung über dem Spann festziehen.","Antes de bajar, aprieta los cordones sobre el empeine."],
+["Trim your nails two days before. Leave a thumb's width in front when you buy boots.","Két nappal előtte vágd le a körmöd. Bakancsvásárláskor maradjon elöl egy hüvelykujjnyi hely.","Nägel zwei Tage vorher schneiden. Beim Schuhkauf vorne eine Daumenbreite Platz lassen.","Córtate las uñas dos días antes. Al comprar botas, deja un pulgar de espacio delante."],
+["Damp toes squeezed together rub on each other.","Az összenyomott, nedves lábujjak egymást dörzsölik.","Feuchte, gequetschte Zehen reiben aneinander.","Los dedos húmedos y apretados se rozan entre sí."],
+["Shoes off, let them dry, put on dry socks. Tape the sore toe.","Cipő le, hagyd megszáradni, és húzz száraz zoknit. A fájó ujjat ragaszd le.","Schuhe aus, trocknen lassen, trockene Socken an. Die wunde Zehe abkleben.","Quítate las botas, deja secar y ponte calcetines secos. Protege el dedo con cinta."],
+["Toe socks, and a boot with a wider front.","Ujjas zokni és elöl szélesebb bakancs.","Zehensocken und ein vorne breiterer Schuh.","Calcetines de dedos y una bota más ancha delante."],
+["The foot slides, or the sock is bunched up under it.","Csúszkál a lábad, vagy összegyűrődött alatta a zokni.","Der Fuß rutscht, oder die Socke wirft Falten.","El pie resbala o el calcetín hace arrugas."],
+["Take the boot off, shake out the grit, smooth the sock, cover the warm spot.","Vedd le a bakancsot, rázd ki a homokot, simítsd ki a zoknit, és ragaszd le a meleg foltot.","Schuh aus, Steinchen ausschütteln, Socke glattziehen, warme Stelle abkleben.","Quítate la bota, sacude la arenilla, alisa el calcetín y cubre la zona caliente."],
+["A thin liner sock under the hiking sock.","Vékony alsó zokni a túrazokni alá.","Eine dünne Untersocke unter der Wandersocke.","Un calcetín fino debajo del de senderismo."],
+["The edge of the insole or a fold of the sock is rubbing.","A talpbetét széle vagy a zokni ránca dörzsöl.","Der Rand der Einlage oder eine Sockenfalte reibt.","Roza el borde de la plantilla o un pliegue del calcetín."],
+["Take the insole out, lay it back flat, smooth the sock.","Vedd ki a talpbetétet, tedd vissza simán, és igazítsd meg a zoknit.","Einlage herausnehmen, glatt wieder einlegen, Socke richten.","Saca la plantilla, colócala bien plana y alisa el calcetín."],
+["An insole that matches your arch.","A talpboltozatodhoz illő talpbetét.","Eine Einlage, die zu deinem Fußgewölbe passt.","Una plantilla que se adapte a tu arco."],
+["Already a blister?","Már vízhólyag van?","Schon eine Blase?","¿Ya hay ampolla?"],
+["Leave a closed one closed and pad around it. If it opens, wash it with clean water, cover it and change the dressing every day. See a doctor if it gets redder, warm, swollen or has pus. With diabetes or poor circulation, ask a doctor about any blister.","A zártat hagyd zárva, és köré párnázz. Ha kinyílik, mosd le tiszta vízzel, fedd le, és naponta cserélj kötést. Menj orvoshoz, ha egyre pirosabb, meleg, duzzadt vagy gennyes. Cukorbetegséggel vagy rossz keringéssel minden vízhólyagot mutass meg orvosnak.","Eine geschlossene Blase zu lassen und rundherum polstern. Geht sie auf, mit sauberem Wasser waschen, abdecken und täglich neu verbinden. Zum Arzt, wenn sie röter, warm, geschwollen oder eitrig wird. Bei Diabetes oder schlechter Durchblutung bei jeder Blase einen Arzt fragen.","Si está cerrada, déjala cerrada y acolcha alrededor. Si se abre, lávala con agua limpia, cúbrela y cambia el apósito cada día. Ve al médico si se pone más roja, caliente, hinchada o con pus. Con diabetes o mala circulación, consulta cualquier ampolla."],
+["This is not medical advice.","Ez nem orvosi tanács.","Das ist kein ärztlicher Rat.","Esto no es consejo médico."],
+["Blister bandages","Vízhólyagtapasz","Blasenpflaster","Apósitos para ampollas"],
+["Cushion and stay on when wet","Párnáz, és nedvesen is a helyén marad","Polstern und halten auch nass","Amortiguan y aguantan mojados"],
+["Moleskin tape","Bőrvédő filctapasz","Moleskin-Schutzpflaster","Cinta de moleskin"],
+["For the first warm feeling","Az első meleg érzéskor","Beim ersten warmen Gefühl","Para la primera sensación de calor"],
+["Merino hiking socks","Merinó túrazokni","Merino-Wandersocken","Calcetines de senderismo de merino"],
+["Buy two pairs, one rides in the pack","Két párat vegyél, az egyik a táskába megy","Nimm zwei Paar, eins bleibt im Rucksack","Compra dos pares, uno va en la mochila"],
+["Toe socks","Ujjas zokni","Zehensocken","Calcetines de dedos"],
+["Skin no longer touches skin","Bőr nem ér bőrhöz","Haut reibt nicht mehr an Haut","La piel ya no toca la piel"],
+["Liner socks","Vékony alsó zokni","Dünne Untersocken","Calcetines finos interiores"],
+["The rubbing happens between the socks","A két zokni dörzsölődik, nem a bőröd","Die Reibung bleibt zwischen den Socken","El roce queda entre los calcetines"],
+["Hiking insoles","Talpbetét túrához","Einlegesohlen zum Wandern","Plantillas de senderismo"],
+["Stops the foot from sliding","Nem csúszkál tőle a lábad","Der Fuß rutscht nicht mehr","Evitan que el pie resbale"],
+["Gel ankle sleeves","Zselés bokavédő","Gel-Knöchelschutz","Tobilleras de gel"],
+["A soft layer over the bone","Puha réteg a csonton","Eine weiche Schicht über dem Knochen","Una capa blanda sobre el hueso"],
+["Trekking poles","Túrabot","Wanderstöcke","Bastones de senderismo"],
+["They take weight off on the way down","Lefelé levesznek a lábadról a terhelésből","Sie nehmen bergab Last von den Füßen","Quitan peso al bajar"],
+["The drawing: a mountain, a lake, a bent tree and an old boot","Rajz: hegy, tó, görbe fa és egy ócska bakancs","Zeichnung: Berg, See, krummer Baum und ein alter Stiefel","Dibujo: montaña, lago, árbol torcido y una bota vieja"],
+["<b>Gerzsi:</b> I love the outdoors. I just like knowing where the door is.","<b>Gerzsi:</b> Imádom a szabadot. Csak szeretem tudni, merre van a kijárat.","<b>Gerzsi:</b> Ich liebe die Natur. Ich weiß nur gern, wo der Ausgang ist.","<b>Gerzsi:</b> Me encanta el aire libre. Solo quiero saber dónde está la salida."],
+["<b>Gerzsi:</b> The top will still be there tomorrow. I want you to be too.","<b>Gerzsi:</b> A csúcs holnap is ott lesz. Szeretném, ha te is.","<b>Gerzsi:</b> Der Gipfel steht morgen noch da. Du bitte auch.","<b>Gerzsi:</b> La cima seguirá ahí mañana. Quiero que tú también."],
+["<b>Gerzsi:</b> Too far, too late. I would stay by the lake today.","<b>Gerzsi:</b> Túl messze, túl későn. Én ma a tónál maradnék.","<b>Gerzsi:</b> Zu weit, zu spät. Ich würde heute am See bleiben.","<b>Gerzsi:</b> Muy lejos y muy tarde. Yo hoy me quedaría en el lago."],
+["<b>Gerzsi:</b> Three taps, one rig. The aisle with four thousand lures can wait.","<b>Gerzsi:</b> Három koppintás, egy szerelék. A négyezer csalis polc ráér.","<b>Gerzsi:</b> Dreimal tippen, eine Montage. Das Regal mit viertausend Ködern kann warten.","<b>Gerzsi:</b> Tres toques, un montaje. El pasillo de los cuatro mil señuelos puede esperar."],
+["<b>Gerzsi:</b> Breathe. I once hooked my own hat.","<b>Gerzsi:</b> Nyugalom. Én egyszer a saját sapkámat fogtam ki.","<b>Gerzsi:</b> Ruhig. Ich hab mal meine eigene Mütze geangelt.","<b>Gerzsi:</b> Respira. Una vez pesqué mi propio gorro."],
+["<b>Gerzsi:</b> A warm spot is a message. Read it before it becomes a blister.","<b>Gerzsi:</b> A meleg folt üzenet. Olvasd el, mielőtt vízhólyag lesz.","<b>Gerzsi:</b> Eine warme Stelle ist eine Nachricht. Lies sie, bevor sie zur Blase wird.","<b>Gerzsi:</b> Una zona caliente es un aviso. Léelo antes de que sea ampolla."]
+].forEach(r=>["hu","de","es"].forEach((l,i)=>{if(!I18N[l][r[0]])I18N[l][r[0]]=r[i+1]}));
+/* ===== Outdoors: a drawn scene as the menu, and four tools: Turn-Back Clock, First Cast, SOS, Hot Spot ===== */
+(function(){
+ const O=()=>{const d={mi:4,hill:'hilly',who:'a',hot:0,start:'',ss:'',ssd:'',cw:'me',cp:'lake',cb:'worm',n:0,have:{}};S.out=Object.assign(d,S.out||{});if(!S.out.have||typeof S.out.have!='object')S.out.have={};return S.out};
+ const hm=m=>{m=((Math.round(m)%1440)+1440)%1440;return new Date(2027,0,1,Math.floor(m/60),m%60).toLocaleTimeString(LOC[lang()]||'en-US',{hour:'numeric',minute:'2-digit'})};
+ const toM=s=>{const p=String(s||'').split(':');return p.length==2&&!isNaN(p[0]*1)&&!isNaN(p[1]*1)&&p[0]!==''?+p[0]*60+ +p[1]:NaN},toS=m=>pad(Math.floor(m/60))+':'+pad(Math.round(m)%60);
+ const sos=()=>lang()=='en'?'911':'112',calm=()=>{try{return matchMedia('(prefers-reduced-motion: reduce)').matches}catch(_){return false}};
+ const mix=(a,b,t)=>{const h=x=>[1,3,5].map(i=>parseInt(x.slice(i,i+2),16)),A=h(a),B=h(b);return '#'+A.map((v,i)=>Math.round(v+(B[i]-v)*t).toString(16).padStart(2,'0')).join('')};
+ /* sky colours: minutes from the nearest of sunrise and sunset, below zero is night */
+ const SKY=[[-70,'#0b1a33','#22365e',1],[-25,'#2b3566','#b65f6e',.6],[0,'#4a5a94','#f39a5b',.15],[50,'#6fb0d8','#ffd9a0',0],[130,'#57b1e0','#d8f0f4',0]];
+ function sky(m,rise,set){const d=Math.min(m-rise,set-m);let i=0;while(i<SKY.length-2&&d>SKY[i+1][0])i++;const a=SKY[i],b=SKY[i+1],t=Math.max(0,Math.min(1,(d-a[0])/(b[0]-a[0])));return {top:mix(a[1],b[1],t),low:mix(a[2],b[2],t),star:a[3]+(b[3]-a[3])*t,dim:Math.max(0,Math.min(.55,(20-d)/110))}}
+ /* sunset guess: a middle latitude per language, never a location. The visitor corrects it. */
+ function sunGuess(){const d=new Date(),n=Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(d.getFullYear(),0,0))/864e5),la={en:39,hu:47,de:51,es:40}[lang()]||39,noon={en:720,hu:704,de:740,es:795}[lang()]||720;
+  const r=Math.PI/180,dec=-23.44*Math.cos(r*360/365*(n+10)),B=r*360/365*(n-81),eot=9.87*Math.sin(2*B)-7.53*Math.cos(B)-1.5*Math.sin(B),half=Math.acos(Math.max(-1,Math.min(1,-Math.tan(la*r)*Math.tan(dec*r))))/r*4;
+  const y=d.getFullYear(),j=new Date(y,0,1).getTimezoneOffset(),l=new Date(y,6,1).getTimezoneOffset(),dst=j!=l&&d.getTimezoneOffset()==Math.min(j,l)?60:0,mid=noon-eot+dst;return {rise:Math.round(mid-half),set:Math.round((mid+half)/5)*5,mid}}
+ const tree=(x,y,s,c='#1d4a3a')=>`<g transform="translate(${x} ${y}) scale(${s})"><rect x="-2" y="-6" width="4" height="8" fill="#5b3d28"/><path d="M0-40L-12-18H-7L-15-5H15L7-18H12Z" fill="${c}"/></g>`;
+ const stars=o=>`<g fill="#fff" opacity="${o}">${[[24,22],[62,44],[98,16],[140,36],[178,14],[214,40],[262,18],[300,46],[338,24],[322,70],[44,74],[120,62]].map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="1.4"/>`).join('')}</g>`;
+ const cloud=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})" fill="#fff" opacity=".8" class="osw"><ellipse rx="24" ry="8"/><circle cx="-8" cy="-6" r="9"/><circle cx="7" cy="-8" r="11"/></g>`;
+ const boot=(x,y,s,c='#8a4b26')=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-14-40H8Q7-20 12-15Q32-11 34 0V6H-16V-2Q-10-20-14-40Z" fill="${c}" stroke="#4a2612" stroke-width="2.5" stroke-linejoin="round"/><path d="M-16 6H34V12H22V8H8V12H-16Z" fill="#33231a"/><path d="M-16-40H10V-33H-15Z" fill="#c98a4b"/><path d="M-2-27L9-24M-3-20L10-17M-2-13L14-11" stroke="#f7e4b8" stroke-width="2.4" stroke-linecap="round"/></g>`;
+ const fish=(x,y,s,c,c2)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M14 0L30-11Q25 0 30 11Z" fill="${c2}"/><path d="M-2-11Q6-20 14-8Z" fill="${c2}"/><ellipse rx="21" ry="11.5" fill="${c}"/><path d="M-20 3Q0 15 18 4Q0 9-20 3Z" fill="#fff" opacity=".35"/><circle cx="-12" cy="-3" r="3" fill="#fff"/><circle cx="-12.6" cy="-3" r="1.5" fill="#17211c"/><path d="M-6-6Q-2 0-6 6" stroke="${c2}" stroke-width="1.8" fill="none"/></g>`;
+ const bob=(x,y,s,cl='')=>`<g transform="translate(${x} ${y}) scale(${s})"><g class="${cl}"><path d="M0-15V-8" stroke="#17211c" stroke-width="2.4" stroke-linecap="round"/><circle r="9" fill="#fff" stroke="#17211c" stroke-width="1"/><path d="M-9 0A9 9 0 0 1 9 0Z" fill="#c2264b"/></g></g>`;
+
+ /* ---------- shared: what is still missing (tick what you own), search, note ---------- */
+ const GUIDE={turn:['Best trekking poles for beginners','/2026/10/26/best-trekking-poles-beginners/'],cast:['Best spinning combos for beginners','/2026/10/19/best-spinning-combos-beginners/'],foot:['Best walking shoes','/2026/11/02/best-walking-shoes/']};
+ const P={lamp:['Rechargeable headlamp','rechargeable headlamp hiking','Leaves both hands free'],water:['Hydration backpack','hydration backpack 2 liter hiking','You drink more when you need not stop'],rain:['Packable rain jacket','packable rain jacket hiking','Weather turns faster than you do'],bank:['Power bank','power bank 10000mah lightweight','Maps empty a phone fast'],aid:['Hiking first aid kit','hiking first aid kit small','Small one, always in the pack'],whistle:['Emergency whistle','emergency whistle hiking','Three blasts mean help'],
+  combo:['Beginner rod and reel combo','spinning rod and reel combo medium light 6 6','Spinning reel, 6 to 7 feet, medium-light'],kcombo:['Kids\' fishing rod combo','kids fishing pole spincast combo','Short rod, closed reel, push the button'],kit:['Hooks, bobbers and weights kit','panfish tackle kit hooks bobbers split shot','One small box covers the whole rig'],spin:['Inline spinner lure set','inline spinner lures 1/8 oz set trout panfish','You will lose a few, so buy a set'],plier:['Fishing pliers','fishing pliers hook remover','The hook comes out in seconds'],net:['Rubber landing net','rubber landing net fishing small','Kinder to the fish, no tangled hooks'],vest:['Kids\' life jacket','kids life jacket coast guard approved','Pick it by weight, and check the label'],
+  cut:['Line cutter and pliers','fishing line cutter pliers set','Cuts, grips and unhooks'],line:['Spare fishing line','monofilament fishing line 6 lb','After a bird\'s nest you will need it'],
+  blis:['Blister bandages','blister bandages hydrocolloid heel','Cushion and stay on when wet'],mole:['Moleskin tape','moleskin tape for feet blisters','For the first warm feeling'],merino:['Merino hiking socks','merino wool hiking socks cushion','Buy two pairs, one rides in the pack'],toe:['Toe socks','toe socks hiking merino','Skin no longer touches skin'],liner:['Liner socks','hiking liner socks','The rubbing happens between the socks'],sole:['Hiking insoles','hiking insoles arch support','Stops the foot from sliding'],gel:['Gel ankle sleeves','gel ankle sleeves boot bite','A soft layer over the bone'],pole:['Trekking poles','trekking poles collapsible lightweight','They take weight off on the way down']};
+ const need=(ids,g)=>{const h=O().have,all=ids.every(i=>h[i]),G=GUIDE[g];return `<div class="card oneed"><h2>${T('What is still missing?')}</h2><p class="fine">${T('Tick what you already have.')}</p><div class="ohave">${ids.map(i=>{const x=P[i];return `<div class="oit${h[i]?' got':''}"><label><input type="checkbox" data-ohave="${i}"${h[i]?' checked':''}><span>${esc(T(x[0]))}<small>${esc(T(x[2]))}</small></span></label><a href="${AMZ(amzQ(x[0],x[1]))}" target="_blank" rel="sponsored noopener" aria-label="Amazon: ${esc(T(x[0]))}">${I('cart')}Amazon</a></div>`}).join('')}</div><p class="oall"${all?'':' hidden'} style="margin-top:10px;font-weight:700">${T('All packed. Nothing to buy.')}</p>
+  <form class="amz" style="margin-top:14px">${I('search')}<input type="search" placeholder="${T('Something else? Search Amazon')}" aria-label="${T('Something else? Search Amazon')}"><button class="btn2" type="submit">${T('Search')}</button></form>
+  ${G&&lang()=='en'?`<p style="margin-top:12px;font-size:15px">${T('Tested by people who used it:')} <a href="https://gerzsi.com${G[1]}?utm_source=app&amp;utm_medium=app&amp;utm_campaign=outdoors" target="_blank" rel="noopener">${G[0]}</a></p>`:''}<p class="fine" style="margin-top:8px">${amzEarns()&&AMZNOTE[lang()]?AMZNOTE[lang()]:T('Amazon search links.')}</p></div>`};
+ const chips=(k,opts,cur)=>`<div class="chips">${opts.map(o=>`<button type="button" class="chip${cur==o[0]?' on':''}" aria-pressed="${cur==o[0]}" data-oset="${k}:${o[0]}">${T(o[1])}</button>`).join('')}</div>`;
+ const TOOLS=[['turn','clock','Turn-Back Clock','The last moment to turn around, so you are home in daylight.'],['cast','search','First Cast','What to tie on and where to throw it. Then practice the bite.'],['sos','buoy','Outdoor SOS','Stuck, tangled, lost? Tap the trouble, get one step at a time.'],['foot','alert','Hot Spot','Tap where it rubs, before it turns into a blister.']];
+
+ /* ---------- the scene that is the menu; its sky follows the clock ---------- */
+ function scene(){const d=new Date(),m=d.getHours()*60+d.getMinutes(),g=sunGuess(),k=sky(m,g.rise,g.set),f=Math.max(.04,Math.min(.96,(m-g.rise)/(g.set-g.rise))),day=m>g.rise-20&&m<g.set+20,sy=74-Math.sin(f*Math.PI)*34;
+  return `<svg viewBox="0 0 360 260" role="img" aria-label="${T('The drawing: a mountain, a lake, a bent tree and an old boot')}"><defs><linearGradient id="oSk" x1="0" y1="0" x2="0" y2="1"><stop stop-color="${k.top}"/><stop offset="1" stop-color="${k.low}"/></linearGradient><linearGradient id="oWa" x1="0" y1="0" x2="0" y2="1"><stop stop-color="${mix('#6fc3d2',k.low,.35)}"/><stop offset="1" stop-color="#1f6f84"/></linearGradient></defs>
+  <rect width="360" height="170" fill="url(#oSk)"/>${stars(k.star)}<circle cx="86" cy="${sy}" r="17" fill="${day?'#ffd25e':'#f4f1df'}"/>${day?'':`<circle cx="93" cy="${sy-4}" r="14" fill="${k.top}"/>`}${day?cloud(160,34,.9)+cloud(318,58,.7):''}
+  <path d="M0 150L56 92L92 124L150 62L214 132L262 88L360 158V190H0Z" fill="#7d9db0"/><path d="M150 62L132 81L145 88L153 80L164 90L171 85Z" fill="#fff"/><path d="M262 88L250 99L262 104L275 98Z" fill="#fff"/>
+  <path d="M0 160Q70 120 150 146T360 132V200H0Z" fill="#4f8a63"/>${tree(28,160,.8,'#2f6b4c')}${tree(52,156,1)}${tree(206,150,.75,'#2f6b4c')}${tree(228,150,1)}${tree(250,148,.8,'#2f6b4c')}
+  <path d="M0 176Q180 158 360 172V260H0Z" fill="url(#oWa)"/><g stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".45" class="owv"><path d="M40 196h26M150 190h34M250 200h28M96 222h30M210 226h36M330 192h26M390 214h28"/></g>
+  <g class="ofi b">${fish(395,232,.62,'#f0a030','#c46a12')}</g>${bob(182,206,1,'osw')}<path d="M182 191Q204 150 262 176" stroke="#fff" stroke-width="1.1" fill="none" opacity=".9"/>
+  <path d="M360 178Q300 176 262 214Q250 236 262 260H360Z" fill="#6aa565"/><path d="M262 176L322 226" stroke="#6b4226" stroke-width="3.4" stroke-linecap="round"/><circle cx="309" cy="219" r="5" fill="#17211c"/>
+  <path d="M352 236Q340 180 346 140Q344 112 312 98" stroke="#5b3d28" stroke-width="8" fill="none" stroke-linecap="round"/><circle cx="342" cy="104" r="20" fill="#2f6b4c"/><circle cx="318" cy="92" r="16" fill="#3b7f59"/><path d="M308 100Q302 118 308 128" stroke="#fff" stroke-width="1.2" fill="none"/><g transform="translate(308 134)"><circle r="6" fill="#c2264b"/><path d="M0 6q5 5 0 8" stroke="#17211c" stroke-width="1.6" fill="none"/></g>
+  <path d="M0 200Q60 196 96 226Q106 244 100 260H0Z" fill="#6aa565"/>${boot(40,238,.82)}<rect width="360" height="260" fill="#0b1a33" opacity="${k.dim*.7}"/></svg>`}
+ const PIN=[['turn','Turn back',54,14],['sos','Help!',83,42],['cast','First cast',62,66],['foot','Sore foot',21,73]];
+ const mount=()=>{const ex=$('#extraViews');if(!ex||$('#v-out'))return;
+  const back=(h,t)=>`<a class="back" href="#${h}">${I('chev').replace('class="ic"','class="ic" style="transform:rotate(180deg)"')}<span data-t>${t}</span></a>`;
+  ex.insertAdjacentHTML('beforeend',`<section class="view vout" id="v-out"><div class="wrap">${back('more','More tools')}<h1 data-t>Outdoors</h1><p class="lead" data-t>Fishing and hiking without the usual trouble. Tap the picture.</p><div id="oHub"></div><div class="gz"><img class="gzf" alt=""><div class="say" id="outSay"></div></div><div class="rows" id="oRows"></div></div></section>`+
+   TOOLS.map(t=>`<section class="view vout" id="v-${t[0]}"><div class="wrap">${back('out','Outdoors')}<h1 style="font-size:clamp(30px,6vw,46px)" data-t>${t[2]}</h1><p class="lead" data-t>${t[3]}</p><div id="${t[0]}Body"></div><div class="gz"><img class="gzf" alt=""><div class="say" id="${t[0]}Say"></div></div></div></section>`).join(''));
+  $$('.vout .gzf').forEach(i=>i.src=FACE.proud);
+  const row=$('#v-more .rows');if(row)row.insertAdjacentHTML('beforebegin','<div id="moreOut"></div>');
+  const hm_=$('#v-home a.rowl.more');if(hm_)hm_.insertAdjacentHTML('beforebegin','<a class="card ohome" id="homeOut" href="#out"></a>')};
+ const card=()=>`<div class="oscene" aria-hidden="true">${scene().replace(/oSk/g,'oSk2').replace(/oWa/g,'oWa2')}</div><div class="ot"><h2>${T('Dinner is planned. Now go outside.')}</h2><p style="margin-top:6px">${T('Four small helpers for a day at the lake or on the trail.')}</p><span class="btn2">${T('Take me outside')} ${I('chev')}</span></div>`;
+ function drawCards(){const a=$('#homeOut');if(a)a.innerHTML=card();const b=$('#moreOut');if(b)b.innerHTML=`<a class="rowl" href="#out"><span class="t" style="font-size:24px">🏔️</span><span><b>${T('Outdoors')}</b><span>${T('Four small helpers for a day at the lake or on the trail.')}</span></span>${I('chev')}</a>`}
+ function drawOut_(){$('#oHub').innerHTML=`<div class="oscene">${scene()}${PIN.map(p=>`<a class="opin" href="#${p[0]}" style="left:${p[2]}%;top:${p[3]}%"><i></i>${T(p[1])}</a>`).join('')}</div>`;
+  const em={turn:'⛰️',cast:'🎣',sos:'🛟',foot:'🥾'};$('#oRows').innerHTML=TOOLS.map(t=>`<a class="rowl" href="#${t[0]}"><span class="t" style="font-size:23px">${em[t[0]]}</span><span><b>${T(t[2])}</b><span>${T(t[3])}</span></span>${I('chev')}</a>`).join('');
+  gz('outSay','proud',T('<b>Gerzsi:</b> I love the outdoors. I just like knowing where the door is.'))}
+
+ /* ---------- 1. Turn-Back Clock ---------- */
+ const HILL=[['flat','Flat',0],['hilly','Hilly',200],['steep','Steep up',500],['down','Down first, then back up',500]];
+ function plan(){const o=O(),g=sunGuess(),day=new Date().toDateString();if(o.ssd!=day+lang()||isNaN(toM(o.ss))){o.ss=toS(g.set);o.ssd=day+lang()}if(isNaN(toM(o.start)))o.start='09:00';
+  const h=HILL.find(x=>x[0]==o.hill)||HILL[1],one=o.mi/2,k=(o.who=='k'?1.5:1)*7/6,flat=one/3*60*k,up=(one/3+one*h[2]/2000)*60*k,out=h[0]=='down'?flat:up,ret=h[0]=='down'||h[0]=='hilly'?up:flat;
+  const st=toM(o.start),set=toM(o.ss),top=st+out,home=top+ret,last=Math.floor((set-60-ret)/5)*5,rate=o.hot?1:.5,hrs=(out+ret)/60,L=Math.max(.5,Math.ceil(hrs*rate*(us()?1.057:1)*2)/2);
+  return {o,st,set,rise:Math.round(g.mid*2-set),out,ret,top,home,last,ok:top<=last,by:Math.floor((last-out)/5)*5,water:L}}
+ const TR=[[26,214],[96,206],[60,186],[142,176],[112,156],[176,142],[156,122],[206,106],[196,90],[226,72]];
+ const along=f=>{f=Math.max(0,Math.min(1,f));const L=[];let s=0;for(let i=1;i<TR.length;i++){const d=Math.hypot(TR[i][0]-TR[i-1][0],TR[i][1]-TR[i-1][1]);L.push(d);s+=d}let r=f*s;for(let i=0;i<L.length;i++){if(r<=L[i]||i==L.length-1){const t=Math.min(1,r/L[i]);return [TR[i][0]+(TR[i+1][0]-TR[i][0])*t,TR[i][1]+(TR[i+1][1]-TR[i][1])*t]}r-=L[i]}};
+ let now=null,raf=0;
+ function where(p,m){const inv=p.o.hill=='down';let f,s;if(m<=p.top){f=(m-p.st)/p.out;s='On the way out'}else if(m<p.home){f=1-(m-p.top)/p.ret;s='On the way back'}else{f=0;s='Back at the car, boots off'}if(m<p.home&&m>p.set)s='Out in the dark';return {pos:along(inv?1-f:f),s}}
+ function mountain(p){const inv=p.o.hill=='down',end=inv?TR[0]:TR[TR.length-1],car=inv?TR[TR.length-1]:TR[0];
+  return `<svg viewBox="0 0 360 240" aria-hidden="true"><defs><linearGradient id="oT" x1="0" y1="0" x2="0" y2="1"><stop id="oT1"/><stop offset="1" id="oT2"/></linearGradient><clipPath id="oGc"><circle r="13"/></clipPath></defs><rect width="360" height="240" fill="url(#oT)"/><g id="oSt">${stars(1)}</g><g id="oSun"><circle r="26" fill="#ffd25e" opacity=".28"/><circle r="15" fill="#ffd25e"/></g>
+  <path d="M0 190L60 130L110 160L226 64L300 140L360 110V240H0Z" fill="#6f93a6"/><path d="M226 64L200 86L216 92L226 84L240 94L248 87Z" fill="#fff"/><path d="M0 240V196Q60 180 110 160Q170 120 226 64Q262 104 292 150Q320 186 360 196V240Z" fill="#4f8a63"/>${tree(300,204,1)}${tree(322,214,1.2,'#2f6b4c')}${tree(276,190,.8,'#2f6b4c')}${tree(18,196,.7,'#2f6b4c')}
+  <polyline points="${TR.map(q=>q.join()).join(' ')}" fill="none" stroke="#f4e3b5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><polyline points="${TR.map(q=>q.join()).join(' ')}" fill="none" stroke="#a5854b" stroke-width="1.4" stroke-dasharray="2 6" stroke-linecap="round"/>
+  <g transform="translate(${end[0]+(inv?-8:7)} ${end[1]+(inv?6:-2)})"><path d="M0 0V-26" stroke="#5b3d28" stroke-width="2.6"/><path d="M0-26L20-20L0-13Z" fill="#c2264b"/></g><g transform="translate(${car[0]+(inv?16:-14)} ${car[1]+(inv?4:12)})"><rect x="-13" y="-9" width="26" height="9" rx="3" fill="#c2264b"/><path d="M-8-9L-4-16H6L10-9Z" fill="#dbeef4" stroke="#c2264b" stroke-width="2"/><circle cx="-7" r="3.6" fill="#17211c"/><circle cx="7" r="3.6" fill="#17211c"/></g>
+  <rect id="oDim" width="360" height="240" fill="#0b1a33"/><g id="oMe"><circle id="oGlow" r="34" fill="#ffe9a8" opacity="0"/><circle r="15.5" fill="#fffdf7" stroke="#c2264b" stroke-width="2.5"/><image href="${FACE.proud}" x="-13" y="-13" width="26" height="26" clip-path="url(#oGc)" preserveAspectRatio="xMidYMid slice"/></g></svg>`}
+ function paint(p,m){now=m;const k=sky(m,p.rise,p.set),w=where(p,m),f=(m-p.rise)/(p.set-p.rise),q=(i,a,v)=>{const e=$('#'+i);if(e)e.setAttribute(a,v)};if(!$('#oMe'))return;
+  q('oT1','stop-color',k.top);q('oT2','stop-color',k.low);q('oSt','opacity',k.star);q('oSun','transform',`translate(${24+f*312} ${150-Math.sin(Math.max(-.12,Math.min(1.12,f))*Math.PI)*118})`);q('oDim','opacity',k.dim);q('oMe','transform',`translate(${w.pos[0]} ${w.pos[1]-10})`);q('oGlow','opacity',k.dim*.6);
+  $('#oNow').innerHTML=`<span>${T(w.s)}</span><time>${hm(m)}</time>`;const r=$('#oDay');if(r){r.value=m;r.setAttribute('aria-valuetext',hm(m)+', '+T(w.s))}}
+ function play(){const p=plan(),a=+$('#oDay').min,b=+$('#oDay').max;cancelAnimationFrame(raf);let t0=0;const go=t=>{if(!$('#oMe')||location.hash!='#turn')return;t0=t0||t;const f=Math.min(1,(t-t0)/7000);paint(p,a+(b-a)*f);if(f<1)raf=requestAnimationFrame(go)};raf=requestAnimationFrame(go)}
+ let played=0;
+ const dist=mi=>us()?mi+' '+T('mi'):Math.round(mi*1.609*2)/2+' km';
+ function drawTurn(){cancelAnimationFrame(raf);const p=plan(),o=p.o,late=!p.ok,can=p.by>=0&&p.by>p.rise;
+  $('#turnBody').innerHTML=`<div class="oscene">${mountain(p)}</div><div class="osl"><p id="oNow"></p><input type="range" id="oDay" min="${p.st}" max="${Math.max(p.set+70,Math.min(p.home,1439)+20)}" step="1" aria-label="${T('Slide through the day')}"></div><p style="text-align:center"><button type="button" class="btn2" id="oPlay">${I('play')}${T('Play the day')}</button></p>
+  <div class="out" aria-live="polite" id="turnOut">${late?`<span class="k">${T('This walk does not fit into the day.')}</span><div class="sub" style="font-size:22px">${can?T('Start by {t}, or pick a shorter one.',{t:hm(p.by)}):T('Pick a shorter one, or go another day.')}</div>`:`<span class="k">${T('Turn back at the latest by')}</span><div class="big">${hm(p.last)}</div><div class="sub">${T('Even if the end is around the next bend.')}</div>`}
+  <div class="stat"><div><span class="k">${T('At the far end')}</span><b>${hm(p.top)}</b></div><div><span class="k">${T('Back at the car')}</span><b>${hm(p.home)}</b></div><div><span class="k">${T('Water for each person')}</span><b>${p.water.toLocaleString(LOC[lang()])} ${us()?'qt':'l'}</b></div></div></div>
+  <div class="card"><div class="oq" style="margin-top:0"><b>${T('How long is the walk, there and back?')}</b><div class="ostep"><button type="button" data-omi="-1" aria-label="${T('Shorter')}">−</button><output>${dist(o.mi)}</output><button type="button" data-omi="1" aria-label="${T('Longer')}">+</button></div></div>
+  <div class="oq"><b>${T('What is the way like?')}</b>${chips('hill',HILL,o.hill)}</div><div class="oq"><b>${T('Who is coming?')}</b>${chips('who',[['a','Adults'],['k','Kids too']],o.who)}</div>
+  <div class="two keep oq"><div><label for="oStart">${T('We start at')}</label><input type="time" id="oStart" value="${o.start}"></div><div><label for="oSet">${T('Sunset')}</label><input type="time" id="oSet" value="${o.ss}"></div></div><p class="fine" style="margin-top:8px">${T('The sunset is our guess for today. Check your weather app and correct it.')}</p><label class="tick"><input type="checkbox" id="oHot"${o.hot?' checked':''}> <span>${T('Hot day')}</span></label>
+  <details class="fhelp pfold"><summary>${T('How is this counted?')}</summary><p class="fine">${T('An estimate: 3 miles (5 km) an hour, one hour more for every 2,000 feet (600 m) of climbing, plus 10 minutes of rest an hour. With kids we count half as much time again. You are back one hour before sunset. Water: half a liter an hour, one liter in the heat. The trail, the weather and your legs can change all of this.')}</p></details></div>
+  ${late?'':`<button type="button" class="btn obig" id="oTell">${T('Tell someone when you will be back')}</button><p class="fine" style="margin-top:12px;text-align:center">${T('Add the name of the trail before you send it.')}</p>`}${need(['lamp','water','rain','bank','aid','whistle'],'turn')}`;
+  paint(p,Math.max(p.st,Math.min(now==null?p.top:now,+$('#oDay').max)));gz('turnSay',late?'panic':'stern',T(late?'<b>Gerzsi:</b> Too far, too late. I would stay by the lake today.':'<b>Gerzsi:</b> The top will still be there tomorrow. I want you to be too.'));persist()}
+ V.turn=()=>{now=null;drawTurn();track('out-turn',1);if(!played&&!calm()){played=1;setTimeout(()=>{if($('#oDay'))play()},500)}};
+
+ /* ---------- 2. First Cast ---------- */
+ let G={s:'idle',t:[],msg:''};const FISH=[['A bluegill','#5b8fd0','#2f5b96'],['A yellow perch','#e9b93a','#8a6a12'],['A crappie','#c9d3cf','#5d6b63'],['An old boot. It happens to the best',0,0]];
+ const clr=()=>{G.t.forEach(clearTimeout);G.t=[]};
+ function rig(o){const lure=o.cb=='lure',dot=(x,y,n)=>`<g transform="translate(${x} ${y})"><circle r="11" fill="#c2264b" stroke="#fff" stroke-width="2"/><text y="4.5" text-anchor="middle" fill="#fff" font-size="13" font-weight="700" font-family="Figtree,sans-serif">${n}</text></g>`;
+  const place=o.cp=='dock'?`<g fill="#8a5a36"><rect y="92" width="150" height="11" rx="2"/><rect x="38" y="100" width="11" height="180" opacity=".85"/><rect x="118" y="100" width="11" height="180" opacity=".85"/></g>`:o.cp=='river'?`<ellipse cx="78" cy="262" rx="72" ry="44" fill="#6d7f86"/><ellipse cx="66" cy="246" rx="44" ry="20" fill="#8b9ba1"/>`:`<path d="M-6 172Q70 196 128 246" stroke="#6b4a30" stroke-width="13" fill="none" stroke-linecap="round"/><path d="M58 192Q74 176 72 156M96 216Q116 204 118 186" stroke="#6b4a30" stroke-width="6" fill="none" stroke-linecap="round"/>`;
+  const weed=(x,h)=>`<path d="M${x} 300Q${x-9} ${300-h/2} ${x+3} ${300-h}" stroke="#3f8f63" stroke-width="5" fill="none" stroke-linecap="round" class="osw"/>`;
+  return `<svg viewBox="0 0 360 300" aria-hidden="true"><defs><linearGradient id="oC1" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8fd3ea"/><stop offset="1" stop-color="#e3f5f3"/></linearGradient><linearGradient id="oC2" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#59b4c6"/><stop offset="1" stop-color="#12495a"/></linearGradient></defs><rect width="360" height="112" fill="url(#oC1)"/>${cloud(80,34,.9)}${tree(20,110,.9,'#2f6b4c')}${tree(44,110,1.2)}<rect y="110" width="360" height="190" fill="url(#oC2)"/><g class="owv" stroke="#fff" stroke-width="2.4" stroke-linecap="round" opacity=".55"><path d="M10 116h30M90 122h24M170 116h34M260 121h28M330 116h34M400 121h20"/></g>${place}${weed(20,60)}${weed(150,46)}${weed(300,70)}${weed(326,44)}<g class="ofi">${fish(400,258,.8,'#e9b93a','#8a6a12')}</g>
+  <path d="M360 40L262 26" stroke="#6b4226" stroke-width="4" stroke-linecap="round"/>
+  <g id="oRig">${lure?`<path d="M262 26Q236 120 214 196" stroke="#fff" stroke-width="1.5" fill="none"/><g transform="translate(212 204) rotate(18)"><path d="M0-10V24" stroke="#dfe6e8" stroke-width="2"/><g style="transform-origin:0 0;animation:otwirl .5s linear infinite"><ellipse cx="6" cy="0" rx="6" ry="12" fill="#ffd25e" stroke="#a5782a"/></g><rect x="-3" y="10" width="6" height="12" rx="3" fill="#c2264b"/><path d="M0 24v8q0 8-7 7M0 32q0 8 7 7" stroke="#dfe6e8" stroke-width="2" fill="none"/></g>${dot(246,206,1)}${dot(250,92,2)}`:
+  `<path id="oLn" d="M262 26Q250 86 214 100" stroke="#fff" stroke-width="1.5" fill="none"/><g id="oBob">${bob(214,112,1.35,'osw')}<g id="oUnder"><path d="M214 124V232" stroke="#fff" stroke-width="1.4"/><circle cx="214" cy="206" r="5" fill="#414b50" stroke="#cfd8db"/><path d="M214 230v14q0 10-9 8q-5-2-4-8" stroke="#e8eef0" stroke-width="2.6" fill="none" stroke-linecap="round"/>${o.cb=='bread'?'<circle cx="202" cy="243" r="8" fill="#f3dfb2" stroke="#c9a25d"/>':'<path d="M198 240q-10 6-4 13t10 2t9 6" stroke="#d98a86" stroke-width="6" fill="none" stroke-linecap="round"/>'}<g id="oGot"></g></g></g>${dot(246,114,1)}${dot(240,204,2)}${dot(242,240,3)}${dot(176,250,4)}`}</g></svg>`}
+ function drawCast(){clr();G.s='idle';const o=O(),lure=o.cb=='lure',li=lure?['Small inline spinner, 1/8 ounce. No bobber, no weight.','Line of 4 to 6 pounds.']:['Small bobber, about an inch wide. Slide it up so the bait hangs 2 to 3 feet deep.','One small split shot, a hand\'s width above the hook.',o.cb=='bread'?'Hook size 10. Smaller hook, more bites.':'Hook size 8. Smaller hook, more bites.',o.cb=='bread'?'Bread squeezed into a ball the size of a pea.':'Half a worm, threaded on so little is left dangling.'];
+  const w={lake:'Not to the middle. Stay near the shore, next to weeds, a fallen tree or shade.',dock:'Straight down, beside the posts. Fish sit in the shade under your feet.',river:'Into the slow water beside the current or behind a big rock.'}[o.cp];
+  $('#castBody').innerHTML=`<div class="card"><div class="oq" style="margin-top:0"><b>${T('Who is fishing?')}</b>${chips('cw',[['me','Me'],['kid','Me and a kid']],o.cw)}</div><div class="oq"><b>${T('Where?')}</b>${chips('cp',[['lake','Pond or lake shore'],['dock','Dock'],['river','River']],o.cp)}</div><div class="oq"><b>${T('What is on the hook?')}</b>${chips('cb',[['worm','Worm'],['bread','Bread'],['lure','No live bait']],o.cb)}</div></div>
+  <div class="oscene" id="oCs">${rig(o)}</div>${lure?`<p class="omsg" style="min-height:0">${T('Cast, count to two, then reel just fast enough that the blade spins.')}</p>`:`<div class="omsg" id="oMsg" aria-live="assertive"></div><button type="button" class="btn obig" id="oGo" style="margin-top:4px"></button><p class="fine" id="oCnt" style="text-align:center;margin-top:12px"></p>`}
+  <div class="card"><h2>${T('Tie this on')}</h2><ol class="orig">${li.map((x,i)=>`<li><i>${i+1}</i><span>${T(x)}</span></li>`).join('')}</ol><p style="margin-top:14px"><button type="button" class="btn2" id="oKnotB">${T('Show me the knot')}</button></p></div>
+  <div class="card" id="oKnot" hidden></div><div class="card"><h2>${T('Where to throw it')}</h2><p style="margin-top:6px;font-size:17px">${T(w)}</p><h2 style="margin-top:18px">${T('How long')}</h2><p style="margin-top:6px;font-size:17px">${T(o.cw=='kid'?'Fish for 30 minutes, then snacks. Go home while it is still fun. Life jacket on near the water.':'No bite in 20 minutes? Walk a little and try the next spot.')}</p><p class="fine" style="margin-top:12px">${T('Check the fishing license and the size rules where you live before you go.')}</p></div>
+  ${need([o.cw=='kid'?'kcombo':'combo',lure?'spin':'kit',...(o.cw=='kid'?['vest']:[]),'plier','net'],'cast')}`;
+  game();gz('castSay','proud',T('<b>Gerzsi:</b> Three taps, one rig. The aisle with four thousand lures can wait.'));persist()}
+ function game(msg){const b=$('#oGo'),m=$('#oMsg');if(!b)return;const o=O(),w=G.s=='wait'||G.s=='nib'||G.s=='bite';b.textContent=T(w?'Pull!':G.s=='end'?'Cast again':'Cast');m.textContent=msg||T('Cast. When the bobber only trembles, wait. When it goes under, pull.');$('#oCnt').textContent=o.n?T('Caught: {n}',{n:o.n}):''}
+ const bobEl=()=>$('#oBob'),buzz=x=>{try{navigator.vibrate&&navigator.vibrate(x)}catch(_){}},put=(y,t)=>{const e=bobEl(),l=$('#oLn');if(l)l.setAttribute('d',`M262 26Q250 ${Math.max(40,86+y*.7)} 214 ${100+y}`);if(e){e.style.transition='transform '+t+'s ease';e.style.transform=`translateY(${y}px)`;e.style.animation=''}};
+ const alive=()=>!!bobEl()&&(location.hash||'')=='#cast';
+ function cast(){clr();G.s='wait';put(0,0);const e=bobEl(),got=$('#oGot');if(got)got.innerHTML='';if(e){e.style.transition='none';e.style.transform='translate(60px,-110px)';void e.getBoundingClientRect();e.style.transition='transform .6s cubic-bezier(.4,0,.9,1)';e.style.transform='translate(0,0)'}game(T('Watch the bobber…'));track('out-cast');
+  const nibs=Math.floor(Math.random()*3),L=(f,ms)=>G.t.push(setTimeout(()=>{if(alive())f()},ms));let at=1700+Math.random()*1800;
+  for(let i=0;i<nibs;i++){L(()=>{G.s='nib';const x=bobEl();x.style.animation='onib .28s linear 4';buzz(15);game(T('Just a nibble. Wait…'))},at);L(()=>{G.s='wait';bobEl().style.animation='';game(T('Watch the bobber…'))},at+1200);at+=2000+Math.random()*1500}
+  L(()=>{G.s='bite';put(46,.12);buzz([60,40,60]);game(T('It went under! Now!'))},at);L(()=>{G.s='end';put(0,.5);game(T('Too late. Bait gone, fish happy.'))},at+1700)}
+ function pull(){const o=O();if(G.s=='bite'){clr();const f=FISH[Math.floor(Math.random()*FISH.length)];$('#oGot').innerHTML=f[1]?`<g transform="translate(206 262) rotate(90)">${fish(8,0,1.15,f[1],f[2])}</g>`:boot(206,292,.8,'#6d5a46');G.s='end';o.n++;put(-66,.35);game(T('Got it! {f}.',{f:T(f[0])}));track('out-catch',1);persist()}
+  else{clr();G.s='end';put(-40,.2);G.t.push(setTimeout(()=>put(0,.6),260));game(T('Too early. It was only tasting.'))}}
+ /* the knot, drawn step by step: the standing line comes from the left, the eye of the hook is on the right */
+ let kn=0;const KT=['Push the end through the eye of the hook. Leave a hand\'s length.','Wrap the end around the line five times, moving away from the hook.','Bring the end back and through the small loop next to the eye.','Now push it through the big loop you just made.','Wet it with your lips, pull it tight slowly, trim the end.'];
+ function knotSvg(n){const hook='<circle cx="292" cy="80" r="13" fill="none" stroke="#5d6b63" stroke-width="7"/><path d="M305 80H336Q356 80 356 102V128Q356 150 334 150Q318 150 316 134" fill="none" stroke="#5d6b63" stroke-width="7" stroke-linecap="round"/><path d="M316 134L308 146M316 134L328 142" stroke="#5d6b63" stroke-width="4" stroke-linecap="round"/>';
+  const seg=(d,on,w=6)=>`<path d="${d}" pathLength="1" fill="none" stroke="#fff" stroke-width="${w+4}" stroke-linecap="round"${on?' class="dr"':''}/><path d="${d}" pathLength="1" fill="none" stroke="#c2264b" stroke-width="${w}" stroke-linecap="round"${on?' class="dr"':''}/>`,main=(x=292)=>`<path d="M0 80H${x}" stroke="#fff" stroke-width="10"/><path d="M0 80H${x}" stroke="#2c6a52" stroke-width="6"/>`;
+  if(n==4)return `<svg viewBox="0 0 370 170" aria-hidden="true">${hook}${main(214)}<rect x="196" y="68" width="82" height="24" rx="12" fill="#2c6a52"/>${[0,1,2,3,4].map(i=>`<path d="M${206+i*14} 94L${214+i*14} 66" stroke="#fff" stroke-width="9" stroke-linecap="round"/><path d="M${206+i*14} 94L${214+i*14} 66" stroke="#c2264b" stroke-width="6" stroke-linecap="round" class="dr" pathLength="1"/>`).join('')}<path d="M276 80H292" stroke="#c2264b" stroke-width="6"/>${seg('M270 70L282 52',0)}</svg>`;
+  const x=[216,192,168,144,120],b=[],f=[];if(n>=1)x.forEach((v,i)=>{b.push(`M${v} 98Q${v-13} 80 ${v-26} 62`);f.push(`M${v} 98Q${v+2} 80 ${v} 62`)});
+  const first=n==0?'M292 80Q296 116 262 116H214':'M292 80Q292 118 256 114Q228 110 216 98';
+  const arc=seg('M94 62Q96 26 168 24Q240 22 244 64V126',n==2);
+  return `<svg viewBox="0 0 370 170" aria-hidden="true">${b.map((d,i)=>seg(d,n==1)).join('')}${main()}${hook}${n>=2?arc:''}${seg(first,n==0)}${f.map(d=>seg(d,n==1)).join('')}${n==1?seg('M94 62L78 44',1):''}${n==3?seg('M244 126Q246 146 258 142Q268 138 267 100V62Q266 42 240 44H196',1):''}</svg>`}
+ function drawKnot(){const e=$('#oKnot');if(!e)return;e.innerHTML=`<h2>${T('The one knot you need')}</h2><p class="fine">${T('The improved clinch knot, step by step.')}</p><div class="okn" style="margin-top:10px">${knotSvg(kn)}</div><p class="okt" aria-live="polite"><b>${kn+1}/5</b> ${T(KT[kn])}</p><div class="oknb"><button type="button" class="btn2" data-okn="-1"${kn?'':' disabled style="opacity:.4"'}>${T('Back')}</button><button type="button" class="btn" data-okn="1">${T(kn==4?'From the start':'Next step')}</button></div>`}
+ V.cast=()=>{kn=0;drawCast();track('out-first',1)};
+
+ /* ---------- 3. SOS: one bad day in one drawing ---------- */
+ let sk='',si=0;
+ const SOS=[['tree','Lure stuck in a tree',70,17,['Reel in slowly until the lure touches the branch. Then one small pop with the rod tip, so it hops over.','Give it slack and wait. Often its own weight pulls it free.','Point the rod at it, turn your face away and pull slowly by a stick wrapped in the line, never by hand. Leave the climbing to squirrels.']],
+  ['nest','Line in a bird\'s nest',87,52,['Stop reeling. Loosen the outer loops with your fingers, never pull the knot tight.','Open the bail and pull line off by hand until the tangle comes out.','Cut the mess out and tie on again. Next time close the bail by hand and do not overfill the spool.'],1],
+  ['snag','Hook stuck on the bottom',57,87,['Do not yank. Walk ten steps to one side and pull from there.','In a river, walk upstream of the snag and pull from there.','Give slack, then a few short flicks with the rod tip.','Turn your face away. Wrap the line around a stick, never your hand, and pull slowly until it lets go or snaps. Take the loose line home.'],1],
+  ['nobite','No bites at all',34,57,['Change the depth first. Bobber up a foot, ten minutes, then down a foot.','Go smaller: smaller hook, smaller bait.','Move. Look for shade, weeds, posts or a fallen tree.','Come back early in the morning or before sunset. Midday sun sends fish deep.']],
+  ['deep','Fish swallowed the hook',19,82,['Wet your hands and keep the fish in the water. If you can see the hook, turn it back out the way it went in, with pliers.','If you cannot see it, cut the line close to the mouth. Tearing it out does more harm than leaving it.']],
+  ['lost','I lost the trail',38,27,['Stop. Sit down. Do not walk on and hope.','Think: where were you last sure of the trail, and how long ago?','Look and listen. Check the map. Walk back only if you are sure of the way you came.','Not sure? Stay where you are and call {n}. If the call fails, try a text. Three whistle blasts mean help.'],2],
+  ['dark','It is getting dark',12,20,['Put on a warm layer now, before you feel cold.','Headlamp on. With only a phone, use the light sparingly and save battery for a call.','Stay on the trail. No shortcuts, however good they look.','No light and no clear trail? Stay put, keep warm and call {n}.'],2]];
+ const badDay=()=>`<svg viewBox="0 0 360 280" aria-hidden="true"><defs><linearGradient id="oB1" x1="0" y1="0" x2="1" y2=".5"><stop stop-color="#33406f"/><stop offset=".45" stop-color="#d98a6b"/><stop offset="1" stop-color="#f7d9a6"/></linearGradient><linearGradient id="oB2" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#4a9db0"/><stop offset="1" stop-color="#123f4f"/></linearGradient></defs><rect width="360" height="170" fill="url(#oB1)"/><circle cx="43" cy="56" r="17" fill="#f4f1df"/><circle cx="51" cy="51" r="14" fill="#4a4a74"/><path d="M0 150L70 96L124 128L176 84L250 146H360V180H0Z" fill="#6c6f92"/><path d="M0 158Q90 122 190 146T360 150V190H0Z" fill="#3f7455"/><path d="M96 158Q118 140 128 128Q140 114 134 104" stroke="#f4e3b5" stroke-width="5" fill="none" stroke-dasharray="7 7" stroke-linecap="round"/><g transform="translate(150 140)"><path d="M0 2V-26" stroke="#5b3d28" stroke-width="4"/><path d="M-20-28H8L15-22L8-16H-20Z" fill="#c98a4b"/><path d="M18-14H-6L-12-9L-6-4H18Z" fill="#a86d38"/></g>${tree(20,162,.9)}${tree(208,152,.8)}${tree(226,156,1)}
+  <path d="M0 164Q180 152 360 166V280H0Z" fill="url(#oB2)"/><g class="owv" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".45"><path d="M20 176h26M170 172h30M240 180h24M330 176h26M400 182h20"/></g>
+  <path d="M360 160Q316 160 296 190Q284 226 292 280H360Z" fill="#5c8f58"/><path d="M348 176Q342 110 330 66Q320 40 262 34" stroke="#4a3120" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M331 74Q300 74 282 88" stroke="#4a3120" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="338" cy="36" r="26" fill="#3b6f4d"/><circle cx="308" cy="24" r="18" fill="#4a8560"/><path d="M262 34Q254 50 258 64" stroke="#fff" stroke-width="1.4" fill="none"/><circle cx="258" cy="70" r="6" fill="#c2264b"/>
+  <path d="M232 112L326 178" stroke="#6b4226" stroke-width="4" stroke-linecap="round"/><g transform="translate(312 170)" fill="none" stroke="#fff" stroke-width="1.6"><circle r="10" fill="#17211c" stroke="none"/><path d="M-14 0Q-6-20 8-10T14 10T-8 14T-16-4T6-16T18 4T-2 18"/></g><path d="M232 112Q206 170 204 240" stroke="#fff" stroke-width="1.3" fill="none"/><path d="M170 280Q176 238 206 240Q240 242 246 280Z" fill="#4d5d63"/><path d="M204 240v8q0 8-8 6" stroke="#e8eef0" stroke-width="2.4" fill="none"/>
+  ${bob(122,170,1.1,'osw')}<path d="M122 180V214" stroke="#fff" stroke-width="1.1"/><path d="M118 218q8 6 2 12" stroke="#d98a86" stroke-width="4" fill="none" stroke-linecap="round"/>${fish(76,238,1.15,'#e9b93a','#8a6a12')}<path d="M54 238Q30 226 30 190" stroke="#fff" stroke-width="1.3" fill="none"/></svg>`;
+ function fixHtml(){const x=SOS.find(s=>s[0]==sk);if(!x)return '';const s=x[4],n={n:sos()};if(x[5]==2)return `<div class="ofix red"><h3>${T(x[1])}</h3><ol>${s.map(t=>`<li>${T(t,n)}</li>`).join('')}</ol><p style="font-weight:700">${T('Someone hurt or in danger? Call {n} first.',n)}</p></div>`;
+  if(si<0||si>=s.length)return `<div class="ofix odone"><h3>${T(x[1])}</h3><p>${T(si<0?'Good. Back to the water.':'That was the last trick. Tie on a new one and fish on.')}</p><p><button type="button" class="btn2" data-osos="${sk}">${T('From the start')}</button></p></div>`;
+  return `<div class="ofix"><span class="cnt">${T('Try {n} of {m}',{n:si+1,m:s.length})}</span><h3>${T(x[1])}</h3><p>${T(s[si])}</p>${x[5]==1&&si==s.length-1?`<p><a href="#cast" class="kread" data-oknot="1">${T('Show me the knot')}</a></p>`:''}<div class="acts"><button type="button" class="btn" data-ofix="1">${T('That worked')}</button><button type="button" class="btn2" data-ofix="0">${T('Did not help')}</button></div></div>`}
+ function drawSos(){const x=SOS.find(s=>s[0]==sk),trail=x&&x[5]==2;$('#sosBody').innerHTML=`<p style="font-weight:700;margin-top:10px">${T('What happened? Tap the number.')}</p><div class="oscene">${badDay()}${SOS.map((s,i)=>`<button type="button" class="ospot${s[0]==sk?' on':''}" data-osos="${s[0]}" style="left:${s[2]}%;top:${s[3]}%" aria-label="${esc(T(s[1]))}">${i+1}</button>`).join('')}</div><div id="oFix" aria-live="polite">${fixHtml()}</div><div class="oq chips">${SOS.map((s,i)=>`<button type="button" class="chip${s[0]==sk?' on':''}" data-osos="${s[0]}">${i+1}. ${T(s[1])}</button>`).join('')}</div>${need(trail?['lamp','whistle','bank','aid']:['cut','line','kit','net'],trail?'turn':'cast')}`;gz('sosSay',trail?'stern':'proud',T('<b>Gerzsi:</b> Breathe. I once hooked my own hat.'))}
+ V.sos=()=>{sk='';si=0;drawSos();track('out-sos',1)};
+
+ /* ---------- 4. Hot Spot: tap the foot ---------- */
+ let fk='';
+ const FOOT=[['heel','Back of the heel',9.5,55,'Your heel lifts a little with every step.','Stop now, not at the top. Dry the skin, cover the warm spot with blister tape, then lace tighter at the ankle.','Wear new boots at home for a week first.',['blis','mole','merino']],
+  ['ankle','Ankle bone',24,37,'The stiff collar of the boot presses on the bone.','Loosen the top laces and put padding around the sore spot, not on it.','Taller socks that reach over the collar.',['gel','merino','mole']],
+  ['nail','Toenails',53,67,'Your toes hit the front on the way down.','Before the descent, tighten the laces over the top of the foot.','Trim your nails two days before. Leave a thumb\'s width in front when you buy boots.',['pole','toe','blis']],
+  ['toes','Between the toes',74,20,'Damp toes squeezed together rub on each other.','Shoes off, let them dry, put on dry socks. Tape the sore toe.','Toe socks, and a boot with a wider front.',['toe','merino','blis']],
+  ['ball','Ball of the foot',83,37,'The foot slides, or the sock is bunched up under it.','Take the boot off, shake out the grit, smooth the sock, cover the warm spot.','A thin liner sock under the hiking sock.',['liner','sole','mole']],
+  ['arch','Arch',76,59,'The edge of the insole or a fold of the sock is rubbing.','Take the insole out, lay it back flat, smooth the sock.','An insole that matches your arch.',['sole','liner','merino']]];
+ const feet=()=>{const at={heel:[34,137],ankle:[86,92],nail:[190,168],toes:[266,50],ball:[298,92],arch:[274,148]}[fk];return `<svg viewBox="0 0 360 250" aria-hidden="true"><defs><linearGradient id="oF" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#cfe8d8"/><stop offset="1" stop-color="#8fc3ad"/></linearGradient><radialGradient id="oFh"><stop stop-color="#e2342f"/><stop offset=".5" stop-color="#e2342f" stop-opacity=".55"/><stop offset="1" stop-color="#e2342f" stop-opacity="0"/></radialGradient></defs><rect width="360" height="250" fill="url(#oF)"/><path d="M0 206Q180 190 360 208V250H0Z" fill="#6aa565"/><ellipse cx="112" cy="206" rx="100" ry="9" fill="#2f6b4c" opacity=".4"/>
+  <path d="M52 14H112Q108 62 122 90Q134 112 166 134Q198 150 206 172Q210 190 194 194H140Q112 182 90 194H46Q26 190 30 156Q36 124 46 96Q54 62 52 14Z" fill="#f2c39b" stroke="#a8683f" stroke-width="3" stroke-linejoin="round"/><circle cx="82" cy="98" r="11" fill="#e8ae82"/><path d="M186 154Q200 156 204 168Q194 170 184 164Z" fill="#fff3ea" stroke="#a8683f" stroke-width="1.6"/><path d="M52 14H112L111 40H53Z" fill="#c2264b"/><path d="M53 24H112M53 32H111" stroke="#fff" stroke-width="2.5" opacity=".7"/>
+  <path d="M256 66Q292 48 316 70Q326 96 312 130Q304 158 312 186Q316 224 284 226Q252 224 256 188Q262 158 250 124Q238 88 256 66Z" fill="#f2c39b" stroke="#a8683f" stroke-width="3"/><g fill="#f2c39b" stroke="#a8683f" stroke-width="3"><ellipse cx="246" cy="60" rx="9" ry="11" transform="rotate(-18 246 60)"/><ellipse cx="260" cy="47" rx="9" ry="12"/><ellipse cx="277" cy="40" rx="9.5" ry="13"/><ellipse cx="295" cy="39" rx="10" ry="14"/><ellipse cx="318" cy="46" rx="14" ry="19" transform="rotate(10 318 46)"/></g><path d="M260 86Q288 76 312 90Q314 108 304 114Q280 110 258 112Q250 98 260 86ZM264 192Q284 182 304 194Q306 216 284 218Q264 216 264 192Z" fill="#e8ae82"/>
+  ${at?`<circle cx="${at[0]}" cy="${at[1]}" r="40" fill="url(#oFh)" class="odone" style="transform-origin:${at[0]}px ${at[1]}px"/>`:''}</svg>`};
+ function drawFoot(){const x=FOOT.find(f=>f[0]==fk);$('#footBody').innerHTML=`<p style="font-weight:700;margin-top:10px">${T('Where does it rub? Tap the number.')}</p><div class="oscene">${feet()}${FOOT.map((f,i)=>`<button type="button" class="ospot${f[0]==fk?' on':''}" data-ofoot="${f[0]}" style="left:${f[2]}%;top:${f[3]}%" aria-label="${esc(T(f[1]))}">${i+1}</button>`).join('')}</div><div aria-live="polite">${x?`<div class="ofix"><h3>${T(x[1])}</h3><p class="owhy">${T(x[4])}</p><p><b>${T('Now')}:</b> ${T(x[5])}</p><p><b>${T('Next time')}:</b> ${T(x[6])}</p></div>`:''}</div>
+  <div class="oq chips">${FOOT.map((f,i)=>`<button type="button" class="chip${f[0]==fk?' on':''}" data-ofoot="${f[0]}">${i+1}. ${T(f[1])}</button>`).join('')}</div>
+  <details class="fhelp pfold card"${fk?'':''}><summary>${T('Already a blister?')}</summary><p>${T('Leave a closed one closed and pad around it. If it opens, wash it with clean water, cover it and change the dressing every day. See a doctor if it gets redder, warm, swollen or has pus. With diabetes or poor circulation, ask a doctor about any blister.')}</p><p class="fine" style="margin-top:8px">${T('This is not medical advice.')}</p></details>${need(x?x[7]:['blis','mole','merino','toe'],'foot')}`;gz('footSay','stern',T('<b>Gerzsi:</b> A warm spot is a message. Read it before it becomes a blister.'))}
+ V.foot=()=>{fk='';drawFoot();track('out-foot',1)};
+ V.out=()=>{drawOut_();track('out',1)};
+
+ /* ---------- taps ---------- */
+ const keep=(id,f)=>{const y=scrollY;f();try{scrollTo(0,y)}catch(_){}if(id){const e=document.querySelector(id);if(e)try{e.focus({preventScroll:true})}catch(_){}}};
+ document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('.vout button,.vout a');if(!t)return;const d=t.dataset,o=O();
+  if(d.oset){const [k,v]=d.oset.split(':');o[k]=v;keep(`[data-oset="${d.oset}"]`,k[0]=='c'?drawCast:drawTurn)}
+  else if(d.omi){const i=+d.omi;o.mi=Math.max(1,Math.min(20,o.mi+i));now=null;keep(`[data-omi="${d.omi}"]`,drawTurn)}
+  else if(t.id=='oPlay')play();
+  else if(t.id=='oTell'){const p=plan();track('out-share');shareText(T('I am going for a walk. Start: {a}. I turn back by {b} at the latest and should be at the car around {c}. If you hear nothing from me by {d}, call me. If I do not answer, call for help.',{a:hm(p.st),b:hm(p.last),c:hm(p.home),d:hm(Math.min(p.last+p.ret+30,p.set))}),T('Turn-Back Clock'),T('Message copied. Paste it and add the trail.'))}
+  else if(t.id=='oGo'){if(G.s=='idle'||G.s=='end')cast();else pull()}
+  else if(t.id=='oKnotB'){const k=$('#oKnot');k.hidden=false;kn=0;drawKnot();try{k.scrollIntoView({behavior:calm()?'auto':'smooth',block:'center'})}catch(_){}track('out-knot',1)}
+  else if(d.okn){kn=kn+ +d.okn;if(kn>4||kn<0)kn=0;drawKnot();const b=document.querySelector(`[data-okn="${d.okn}"]`);if(b)b.focus({preventScroll:true})}
+  else if(d.oknot)setTimeout(()=>{const b=$('#oKnotB');if(b)b.click()},150);
+  else if(d.osos){sk=d.osos;si=0;keep(0,drawSos);show('#oFix');track('sos-'+sk)}
+  else if(d.ofix){si=+d.ofix?-1:si+1;$('#oFix').innerHTML=fixHtml()}
+  else if(d.ofoot){fk=d.ofoot;keep(0,drawFoot);show('#footBody .ofix')}});
+ const show=q=>{const e=document.querySelector(q);try{if(e&&e.getBoundingClientRect().bottom>innerHeight-110)e.scrollIntoView({behavior:calm()?'auto':'smooth',block:'center'})}catch(_){}};
+ document.addEventListener('input',e=>{if(e.target.id=='oDay'){cancelAnimationFrame(raf);paint(plan(),+e.target.value)}});
+ document.addEventListener('change',e=>{const t=e.target,o=O();if(t.id=='oStart'||t.id=='oSet'){if(isNaN(toM(t.value)))return;o[t.id=='oStart'?'start':'ss']=t.value;now=null;keep('#'+t.id,drawTurn)}else if(t.id=='oHot'){o.hot=t.checked?1:0;keep('#oHot',drawTurn)}
+  else if(t.dataset&&t.dataset.ohave){o.have[t.dataset.ohave]=t.checked?1:0;t.closest('.oit').classList.toggle('got',t.checked);const c=t.closest('.oneed');c.querySelector('.oall').hidden=[...c.querySelectorAll('[data-ohave]')].some(x=>!x.checked);persist()}});
+ addEventListener('hashchange',()=>{if(location.hash!='#cast')clr();if(location.hash!='#turn')cancelAnimationFrame(raf)});
+ const as0=applyStatic;applyStatic=function(){as0();drawCards()};
+ mount();applyStatic();window.gzOut={plan,sunGuess,sky,G:()=>G,cast,pull,SOS,FOOT,P,KT,along};
+ if(['#out','#turn','#cast','#sos','#foot'].includes(location.hash))route();
 })();
 
 </script><script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));</script>

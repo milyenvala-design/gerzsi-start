@@ -81,7 +81,7 @@ function drawIdeas(){const box=(id,title,k,ph)=>{const el=$('#'+id);if(!el)retur
  box('pi1','Set the scene: tablecloth, decorations, outfit','scene','Search Amazon: balloons, banner, dress…');
  box('pi2','Dress the table: napkins, plates, place cards','table','Search Amazon: runner, candles, cups…');
  box('pi4','For the evening: music, games, take-home boxes','evening','Search Amazon: games, speaker, favors…');
- $$('.view').forEach(v=>{if(v.id=='v-home'||v.id=='v-kids'||v.id=='v-toys')return;const w=v.querySelector('.wrap');if(!w)return;let c=w.querySelector('.pany');if(!c){c=document.createElement('div');c.className='card pany';w.appendChild(c)}
+ $$('.view').forEach(v=>{if(v.id=='v-home'||v.id=='v-kids'||v.id=='v-toys'||v.classList.contains('vout'))return;const w=v.querySelector('.wrap');if(!w)return;let c=w.querySelector('.pany');if(!c){c=document.createElement('div');c.className='card pany';w.appendChild(c)}
   c.innerHTML='<h2>'+T('For the party, not the kitchen')+'</h2><p class="fine" style="margin:4px 0 10px">'+T('Tablecloth, decorations, something to wear. Search for anything that is still missing.')+'</p>'+ideaShop(IDEAS.any(),'Search Amazon for anything')})}
 /* things to do: the theme's own ideas first, then the 32 that fit any party; three at a time */
 const ACTOFF={};
@@ -106,7 +106,7 @@ const CNT='https://abacus.jasoncameron.dev/hit/gerzsi-app/',seen={};
 function wk(){const d=new Date(),t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()));t.setUTCDate(t.getUTCDate()+4-(t.getUTCDay()||7));const y=t.getUTCFullYear();return y+'w'+pad(Math.ceil(((t-Date.UTC(y,0,1))/864e5+1)/7))}
 function track(ev,once){try{if(once){if(seen[ev])return;seen[ev]=1;try{if(sessionStorage.getItem('gz-'+ev))return;sessionStorage.setItem('gz-'+ev,'1')}catch(_){}}
  if(location.protocol=='file:'&&!window.__gzTrack)return;[ev,ev+'-'+wk()].forEach(k=>fetch(CNT+k,{mode:'no-cors',keepalive:true,credentials:'omit'}).catch(()=>{}))}catch(_){}}
-document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href*="amazon."]');if(a){track('amz');track(a.closest('#kView')?'amz-kids':a.closest('#tView')?'amz-toys':a.closest('#bBody')?'amz-guest':a.closest('.ideas,.pany,#pthemeCard')?'amz-party':'amz-kitchen')}},true);
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href*="amazon."]');if(a){track('amz');track(a.closest('#kView')?'amz-kids':a.closest('#tView')?'amz-toys':a.closest('#bBody')?'amz-guest':a.closest('.vout')?'amz-out':a.closest('.ideas,.pany,#pthemeCard')?'amz-party':'amz-kitchen')}},true);
 document.addEventListener('submit',e=>{const f=e.target.closest&&e.target.closest('form.amz');if(f&&f.querySelector('input').value.trim()){track('amz');track('amz-search')}},true);
 
 /* ---------- language ---------- */

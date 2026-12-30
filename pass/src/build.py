@@ -38,11 +38,13 @@ imp=s[a:b];s=s[:a]+s[b:]
 sub1('autocomplete="off">\n      <div class="chips" id="cats" style="margin-top:10px"','autocomplete="off">\n      <div id="slotFire"><div id="findMore">'+imp.replace('<details style="margin-top:14px">','<details id="impD" open style="margin-top:12px">')+'\n      <details class="fhelp" id="pickD"><summary id="pickSum">Not sure what to cook?</summary><div id="pickBox"></div></details></div></div>\n      <div class="chips" id="cats" style="margin-top:14px"')
 # the recipe address works without https:// in front
 sub1("async function runImport(){const u=$('#impUrl').value.trim(),out=$('#impOut');","async function runImport(){let u=$('#impUrl').value.trim().replace(/^\\s+|\\s+$/g,'');const out=$('#impOut');if(u&&!/^https?:\\/\\//i.test(u)){u='https://'+u.replace(/^\\/+/,'');$('#impUrl').value=u}")
+# canonical address
+sub1('</title>','</title>\n<link rel="canonical" href="https://milyenvala-design.github.io/gerzsi-start/pass/">')
 # styles, sheet, scripts
-i=s.index('</style>');s=s[:i]+'\n'+rd('party.css')+s[i:]
+i=s.index('</style>');s=s[:i]+'\n'+rd('party.css')+rd('outdoors.css')+s[i:]
 sub1('<div class="toast" id="toast" hidden></div>',rd('sheet.html')+'<div class="toast" id="toast" hidden></div>')
 tail="<script>if('serviceWorker' in navigator)"
 assert s.count(tail)==1
-s=s.replace(tail,'<script>\n'+rd('party-data.js')+'\n'+rd('party-themes.js')+'\n'+rd('party-i18n.js')+'\n'+''.join(rd(f.name)+'\n' for f in sorted(here.glob('lang-*.js')))+rd('party.js')+'\n'+rd('pick.js')+'\n'+rd('allergy.js')+'\n'+rd('back.js')+'\n'+rd('table3d.js')+'\n</script>'+tail)
+s=s.replace(tail,'<script>\n'+rd('party-data.js')+'\n'+rd('party-themes.js')+'\n'+rd('party-i18n.js')+'\n'+''.join(rd(f.name)+'\n' for f in sorted(here.glob('lang-*.js')))+rd('party.js')+'\n'+rd('pick.js')+'\n'+rd('allergy.js')+'\n'+rd('back.js')+'\n'+rd('table3d.js')+'\n'+rd('outdoors-i18n.js')+rd('outdoors.js')+'\n</script>'+tail)
 open(sys.argv[2],'w',encoding='utf-8').write(s)
 print('ok',len(s))
