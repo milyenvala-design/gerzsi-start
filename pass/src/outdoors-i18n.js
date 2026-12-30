@@ -8,7 +8,7 @@
 ["Turn back","Fordulj!","Umkehren","Dar la vuelta"],
 ["First cast","Első dobás","Erster Wurf","Primer lance"],
 ["Help!","Segítség!","Hilfe!","¡Ayuda!"],
-["Sore foot","Fáj a lábam","Fuß drückt","Me roza el pie"],
+["Sore foot","Fáj a lábam","Fuß drückt","Pie rozado"],
 ["Turn-Back Clock","Fordulj vissza-óra","Umkehr-Uhr","El reloj de vuelta"],
 ["The last moment to turn around, so you are home in daylight.","Az utolsó pillanat, amikor még vissza kell fordulnod, hogy világosban hazaérj.","Der letzte Moment zum Umkehren, damit du bei Tageslicht zurück bist.","El último momento para dar la vuelta y llegar con luz."],
 ["First Cast","Első dobás","Erster Wurf","Primer lance"],
