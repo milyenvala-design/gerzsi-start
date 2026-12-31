@@ -253,7 +253,8 @@ function closeTut(){const s=$('#tSheet');if(s)s.hidden=true;if(!S.tut){S.tut=1;p
 document.addEventListener('click',e=>{const t=e.target.closest('[data-tut],#ptut');if(!t){if(e.target.id=='tSheet')closeTut();return}
  if(t.id=='ptut'){track('tutorial',1);openTut();return}
  const a=t.dataset.tut;if(a=='next'){tutI++;drawTut()}else if(a=='back'){tutI--;drawTut()}else closeTut()});
-if(!S.tut&&!navigator.webdriver&&!/[?&]bring=/.test(location.search))setTimeout(openTut,600);
+/* the party tour opens by itself only on the party screen, not over a tool somebody was linked to */
+if(!S.tut&&!navigator.webdriver&&!/[?&]bring=/.test(location.search)){const atHome=()=>!location.hash||location.hash=='#home',tryTut=()=>{if(!S.tut&&atHome()&&$('#tSheet')&&$('#tSheet').hidden)openTut()};setTimeout(tryTut,600);addEventListener('hashchange',()=>setTimeout(tryTut,300))}
 document.addEventListener('click',e=>{if(e.target.closest('#pfb'))track('feedback')});
 
 /* ===== invitation, who brings what, cost ===== */
