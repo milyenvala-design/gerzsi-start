@@ -202,10 +202,10 @@ body:not(.kon) .nav a[data-tab="kids"],body:not(.kon) #pkidsCard{display:none}
 .pnod{align-items:center}.pnod>div{flex:1}.pnod .btn2{flex:none;min-height:48px;padding:10px 16px}
 .pnx{width:100%;text-align:left}
 .pgob{position:sticky;bottom:calc(96px + env(safe-area-inset-bottom));z-index:12;margin:14px 0}.pgob .btn{width:100%;font-size:17px}
-#pacts{position:sticky;bottom:calc(94px + env(safe-area-inset-bottom));z-index:12}#pacts #pshare{flex:1}#pacts .btn2{background:var(--soft)}
+#pacts #pshare{flex:1}#pacts .btn2{background:var(--soft)}
 #pacts[hidden],.pgob[hidden]{display:none}
 .ptail{display:flex;justify-content:center;gap:22px;margin:4px 0 0}.ptail .btn3{min-height:48px}
-@media(min-width:900px){.pgob,#pacts{bottom:22px}.pgob .btn{max-width:420px;display:flex;margin:0 auto}}
+@media(min-width:900px){.pgob{bottom:22px}.pgob .btn{max-width:420px;display:flex;margin:0 auto}}
 #v-home .chip:not(.on){background:var(--soft)}#v-home #pcatsD .chip:not(.on){background:var(--surf)}
 @media(max-width:899px){body:has(#v-home.on) .toast{bottom:calc(166px + env(safe-area-inset-bottom))}}
 /* long amounts ("1 × box, about 0.95 liters") wrap instead of squeezing the name to one letter per line */

@@ -1216,5 +1216,6 @@
 "Add drinks",
 "Change the food",
 "Steps",
-"Guests: {n}. On the menu: {c}. Tick things off as you go, and nobody runs out of ice on my watch."
+"Guests: {n}. On the menu: {c}. Tick things off as you go, and nobody runs out of ice on my watch.",
+"1 line on this list usually contains it ({a}). It is marked."
 ]

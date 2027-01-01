@@ -29,7 +29,7 @@ const shown=()=>$$('#v-home [data-on]').filter(e=>e.dataset.on==step());
   /* the whole job: menu, list */
   await click('#pgo');ok(step()=='2'&&$('#pgob').hidden,L+' step 2, nothing to lead on to yet');
   const R=$$('#pmenu .rmenu');ok(R.length==ev('Object.keys(MENUS).length'),L+' ready menus');ok(R.every(b=>b.querySelector('small').textContent.length>10),L+' menus say what is in them');
-  await click(R[0]);ok(step()=='3'&&$$('#plist .pl').length>5,L+' ready menu leads to the list');ok(!$('#pacts').hidden&&$('#pgob').hidden,L+' one main button on the list');
+  await click(R[0]);ok(step()=='3'&&$$('#plist .pl').length>5,L+' ready menu leads to the list');ok(!$('#pacts').hidden&&!$('#pgob').hidden&&$('#pgo').textContent==T('What to do and when'),L+' list leads on to the plan');await click('#pgo');ok(step()=='4',L+' button reaches the plan');await click('[data-pgo="3"]');
   ok(!$('#psum').hidden&&$('#psum').textContent.includes(T('Green beans')),L+' list says what it is for');
   ok($('#pnodr .btn2'),L+' offers drinks');await click('#pdrGo');ok(step()=='2'&&!$('#pcatsD').hidden&&!$('#pres').hidden,L+' drinks open');
   await click('#pres button');ok(ev('party().drinks.length')==1&&!$('#pgob').hidden&&$('#pgo').textContent==T('Write my shopping list'),L+' main button 2');await click('#pgo');ok(step()=='3'&&!$('#pnodr .btn2'),L+' drink hint gone');

@@ -7,7 +7,7 @@ const pHas=()=>S.dishes.length+party().drinks.length;
 function drawStep(){const v=$('#v-home'),b=$('#psb');if(!v||!b)return;const p=party(),c=pHas(),n=guests().n;v.dataset.ps=pStep;
  b.setAttribute('aria-label',T('Steps'));
  b.innerHTML=PSN.map((x,i)=>{const k=i+1,done=k<pStep&&(k==1?n:c);return `<button type="button" data-pgo="${k}" class="${done?'done':''}"${k==pStep?' aria-current="step"':''}><i>${done?I('check'):k}</i><span>${T(x)}</span></button>`}).join('');
- const go=pStep==1?[2,'Choose the food']:pStep==2&&c?[3,'Write my shopping list']:pStep==3&&!c?[2,'Choose the food']:null,g=$('#pgob');
+ const go=pStep==1?[2,'Choose the food']:pStep==2&&c?[3,'Write my shopping list']:pStep==3?(c?[4,'What to do and when']:[2,'Choose the food']):null,g=$('#pgob');
  if(g){g.hidden=!go;if(go){const t=$('#pgo');t.dataset.pgo=go[0];t.textContent=T(go[1])}}
  /* quick days: today, tomorrow and the weekend ahead */
  const d=$('#pdays');if(d){const L=[],iso=x=>x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0');
