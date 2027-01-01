@@ -37,7 +37,7 @@
   'Amazon links open Amazon with our partner code. From there Amazon\'s own privacy notice applies. The fonts load from Google Fonts.',
   'The feedback form is on gerzsi.com. What you write there, and your email if you give it, goes to Chef Tamás.'];
  function drawPrivacy(){const b=el('vBody');if(!b)return;const d=new Date(2026,11,29).toLocaleDateString(LOC[lang()]||'en-US',{year:'numeric',month:'long',day:'numeric'});
-  b.innerHTML=`<h2>${T('Privacy')}</h2>`+PV.map((x,i)=>`<p style="margin-top:${i?10:8}px">${T(x)}</p>`).join('')+
+  b.innerHTML=`<h2>${T('Privacy')}</h2>`+(AMZOFF?PV.map(x=>x.startsWith('Amazon links')?'The fonts load from Google Fonts.':x):PV).map((x,i)=>`<p style="margin-top:${i?10:8}px">${T(x)}</p>`).join('')+
    `<p style="margin-top:10px"><a href="https://gerzsi.com/app-feedback/?utm_source=app&amp;utm_medium=app&amp;utm_campaign=privacy" target="_blank" rel="noopener">${T('Questions? Write to us.')}</a></p><p class="fine" style="margin-top:12px">${T('Updated: {d}',{d})}</p><p style="margin-top:18px"><button class="btn" id="vClose" type="button">${T('Done')}</button></p>`}
  document.addEventListener('click',e=>{const t=e.target;if(!t||!t.closest)return;
   if(t.closest('#pprivacy')){drawPrivacy();el('vSheet').hidden=false;track('privacy',1)}

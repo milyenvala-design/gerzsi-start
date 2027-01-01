@@ -492,6 +492,9 @@ body:not(.kon) .nav a[data-tab="kids"],body:not(.kon) #pkidsCard{display:none}
 #pacts .btn{padding-left:14px;padding-right:14px;white-space:nowrap}
 #v-home .chip,#v-home #pacts .btn2,#pcost .btn3,#plossBox button,#plossBox summary,#impD summary,#pickD summary,#pbring summary,.pcf>summary{min-height:48px}#impD summary,#pickD summary{line-height:48px}.pcf{padding-top:12px;padding-bottom:12px}.pcf[open]{padding-bottom:22px}
 @media(max-width:369px){.stps{grid-template-columns:1fr}}
+/* installed app without Amazon: tips are words, not links */
+.noamz form.amz,.noamz .shipn,.noamz a[rel~="sponsored"]{display:none!important}
+.noamz .gear .noa{display:flex;gap:10px;align-items:center;padding:10px 14px;border-radius:16px;background:var(--soft);color:var(--ink);font-weight:600}.noamz .gear .noa .ic{display:none}.noamz .gear .noa span{display:block;font-weight:500;font-size:14px;color:var(--mut)}
 
 /* ===== Outdoors: one drawn scene as the menu, four small tools ===== */
 body[data-view=out],body[data-view=turn],body[data-view=cast],body[data-view=sos],body[data-view=foot]{--acc:#1f7a8c;--acc2:#0f4c5c;--glow:#ffb347}
@@ -1945,7 +1948,11 @@ function T(s,v){const d=I18N[lang()];let o=(d&&d[s])||s;if(window.__keys)window.
 const AMZTAG={'www.amazon.com':'gerzsiapp-20','www.amazon.es':'gerzsiapp-21','www.amazon.de':'gerzsiapp0c-21'};
 const amzEarns=()=>!!AMZTAG[AMZHOST[lang()]||AMZHOST.en];
 const AMZNOTE={en:'Amazon search links. As an Amazon Associate, gerzsi.com earns from qualifying purchases.',de:'Amazon-Suchlinks. Als Amazon-Partner verdient gerzsi.com an qualifizierten Verkäufen.',hu:'Amazon-keresőlinkek. Az Amazon partnereként a gerzsi.com jutalékot kap a feltételeknek megfelelő vásárlások után.',es:'Enlaces de búsqueda de Amazon. En calidad de Afiliado de Amazon, gerzsi.com obtiene ingresos por las compras adscritas que cumplen los requisitos aplicables.'};
-function amzUrl(k){const h=AMZHOST[lang()]||AMZHOST.en,t=AMZTAG[h];return 'https://'+h+'/s?k='+encodeURIComponent(k)+(lang()=='hu'?'&language=en_GB':'')+(t?'&tag='+t:'')}
+/* Amazon is OFF in the installed app. Amazon's rules allow its links in an app only after the app is in a store and approved
+   (Associates Participation Requirements, section 5). The website is not affected. After approval: set AMZAPPROVED to true. */
+const AMZAPPROVED=false;
+const AMZOFF=!AMZAPPROVED&&(()=>{try{return !!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform())||/^(capacitor|ionic):$/.test(location.protocol)||location.protocol=='https:'&&location.hostname=='localhost'}catch(_){return false}})();
+function amzUrl(k){if(AMZOFF)return'#';const h=AMZHOST[lang()]||AMZHOST.en,t=AMZTAG[h];return 'https://'+h+'/s?k='+encodeURIComponent(k)+(lang()=='hu'?'&language=en_GB':'')+(t?'&tag='+t:'')}
 /* Search words must be in the store's language, not the screen's: Hungarian goes to amazon.de, which does not read Hungarian.
    German and Spanish screens search with the translated label; every other case uses the English search words. */
 const amzQ=(en,q)=>{const l=lang();return (l=='de'||l=='es')&&I18N[l][en]?I18N[l][en]:q};
@@ -2568,7 +2575,7 @@ function askDate(){goStep(1);const d=$('#pdateD');if(d)d.open=true;const x=$('#p
   'Amazon links open Amazon with our partner code. From there Amazon\'s own privacy notice applies. The fonts load from Google Fonts.',
   'The feedback form is on gerzsi.com. What you write there, and your email if you give it, goes to Chef Tamás.'];
  function drawPrivacy(){const b=el('vBody');if(!b)return;const d=new Date(2026,11,29).toLocaleDateString(LOC[lang()]||'en-US',{year:'numeric',month:'long',day:'numeric'});
-  b.innerHTML=`<h2>${T('Privacy')}</h2>`+PV.map((x,i)=>`<p style="margin-top:${i?10:8}px">${T(x)}</p>`).join('')+
+  b.innerHTML=`<h2>${T('Privacy')}</h2>`+(AMZOFF?PV.map(x=>x.startsWith('Amazon links')?'The fonts load from Google Fonts.':x):PV).map((x,i)=>`<p style="margin-top:${i?10:8}px">${T(x)}</p>`).join('')+
    `<p style="margin-top:10px"><a href="https://gerzsi.com/app-feedback/?utm_source=app&amp;utm_medium=app&amp;utm_campaign=privacy" target="_blank" rel="noopener">${T('Questions? Write to us.')}</a></p><p class="fine" style="margin-top:12px">${T('Updated: {d}',{d})}</p><p style="margin-top:18px"><button class="btn" id="vClose" type="button">${T('Done')}</button></p>`}
  document.addEventListener('click',e=>{const t=e.target;if(!t||!t.closest)return;
   if(t.closest('#pprivacy')){drawPrivacy();el('vSheet').hidden=false;track('privacy',1)}
@@ -3296,6 +3303,20 @@ function askDate(){goStep(1);const d=$('#pdateD');if(d)d.open=true;const x=$('#p
  mount();applyStatic();window.gzOut={plan,sunGuess,sky,G:()=>G,cast,pull,SOS,FOOT,P,KT,along};
  if(['#out','#turn','#cast','#sos','#foot'].includes(location.hash))route();
 })();
+
+/* ===== The installed app without Amazon (see AMZOFF in party-i18n.js) =====
+   The tips stay as plain words ("Roasting pan with a rack"); every link, search box and partner note goes. Does nothing on the website. */
+Object.assign(I18N.hu,{"The fonts load from Google Fonts.":"A betűk a Google Fonts-ból töltődnek be."});
+Object.assign(I18N.de,{"The fonts load from Google Fonts.":"Die Schriften werden von Google Fonts geladen."});
+Object.assign(I18N.es,{"The fonts load from Google Fonts.":"Las fuentes se cargan desde Google Fonts."});
+if(AMZOFF)(function(){document.body.classList.add('noamz');
+ function strip(){
+  $$('form.amz,.shipn').forEach(e=>e.remove());
+  $$('a[rel~="sponsored"]').forEach(a=>{if(a.matches('.btn,.btn2,.btn3,[data-bamz]')||/^\W*Amazon\W*$/i.test(a.textContent)){a.remove();return}
+   const s=document.createElement('div');s.className='noa '+a.className;s.innerHTML=a.innerHTML;if(a.closest('.fine'))s.style.display='inline';a.replaceWith(s)});
+  $$('.view p,.view span,.view small,.view div,.view h2,.view h3,.sheet p,.sheet span,.sheet div').forEach(e=>{if(!e.children.length&&/amazon/i.test(e.textContent))e.remove()})}
+ document.addEventListener('submit',e=>{if(e.target.closest&&e.target.closest('form.amz')){e.preventDefault();e.stopImmediatePropagation()}},true);
+ strip();new MutationObserver(strip).observe(document.body,{childList:true,subtree:true})})();
 
 </script><script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));</script>
 </body></html>

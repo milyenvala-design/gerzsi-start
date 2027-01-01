@@ -214,3 +214,6 @@ body:not(.kon) .nav a[data-tab="kids"],body:not(.kon) #pkidsCard{display:none}
 #pacts .btn{padding-left:14px;padding-right:14px;white-space:nowrap}
 #v-home .chip,#v-home #pacts .btn2,#pcost .btn3,#plossBox button,#plossBox summary,#impD summary,#pickD summary,#pbring summary,.pcf>summary{min-height:48px}#impD summary,#pickD summary{line-height:48px}.pcf{padding-top:12px;padding-bottom:12px}.pcf[open]{padding-bottom:22px}
 @media(max-width:369px){.stps{grid-template-columns:1fr}}
+/* installed app without Amazon: tips are words, not links */
+.noamz form.amz,.noamz .shipn,.noamz a[rel~="sponsored"]{display:none!important}
+.noamz .gear .noa{display:flex;gap:10px;align-items:center;padding:10px 14px;border-radius:16px;background:var(--soft);color:var(--ink);font-weight:600}.noamz .gear .noa .ic{display:none}.noamz .gear .noa span{display:block;font-weight:500;font-size:14px;color:var(--mut)}
