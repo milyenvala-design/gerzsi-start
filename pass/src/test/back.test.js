@@ -11,8 +11,9 @@ function boot(cap){const hits=[];const vc=new VirtualConsole();vc.on('jsdomError
 (async()=>{
  const A=boot(),{w,D,ev,$,click,hits}=A;const back=async()=>{w.history.back();await sleep(60)};const st=()=>w.history.state||{};
  await sleep(900);
- // first visit: the tour opens by itself; Back closes it and the tour counts as seen
- ok(!$('#tSheet').hidden,'tour did not open on first visit');ok(st().sh=='tSheet','tour is not a history entry: '+JSON.stringify(st()));
+ // first visit: no tour in the way (since 2027-01-01); the link opens it, Back closes it and the tour counts as seen
+ ok($('#tSheet').hidden,'the tour opened by itself');click('#ptut');await sleep(40);
+ ok(!$('#tSheet').hidden,'tour did not open from its link');ok(st().sh=='tSheet','tour is not a history entry: '+JSON.stringify(st()));
  await back();ok($('#tSheet').hidden,'Back did not close the tour');ok(ev('S.tut')==1,'tour not marked as seen after Back');ok(st().gz==1&&st().sh=='','state under the tour');
  // settings: Back, Done, Escape and a tap outside all close it, and the history stays in step
  const len0=w.history.length;
@@ -60,7 +61,7 @@ function boot(cap){const hits=[];const vc=new VirtualConsole();vc.on('jsdomError
  // Android app: the App plugin hands the Back button to the page
  let cb=null,mini=0;const B=boot({isNativePlatform:()=>true,Plugins:{App:{addListener:(n,f)=>{if(n=='backButton')cb=f},minimizeApp:()=>{mini++}}}});
  await sleep(900);ok(typeof cb=='function','no backButton listener in the Android app');
- if(cb){ok(!B.$('#tSheet').hidden,'android: tour not open');cb({canGoBack:true});await sleep(80);ok(B.$('#tSheet').hidden,'android: Back did not close the tour');ok(mini==0,'android: app sent away while a sheet was open');
+ if(cb){ok(B.$('#tSheet').hidden,'android: the tour opened by itself');B.click('#ptut');await sleep(40);ok(!B.$('#tSheet').hidden,'android: tour not open');cb({canGoBack:true});await sleep(80);ok(B.$('#tSheet').hidden,'android: Back did not close the tour');ok(mini==0,'android: app sent away while a sheet was open');
   B.click('[data-open=set]');await sleep(30);cb({canGoBack:true});await sleep(80);ok(B.$('#setSheet').hidden,'android: Back did not close settings');
   B.w.location.hash='#kids';await sleep(60);cb({canGoBack:true});await sleep(80);ok((B.w.location.hash||'')!='#kids'&&B.$('#v-home').classList.contains('on'),'android: Back did not return to the Party tab');
   cb({canGoBack:false});await sleep(30);ok(mini==1,'android: Back on the first screen did not send the app to the background');

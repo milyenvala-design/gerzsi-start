@@ -154,7 +154,7 @@ function drawMenu(){const el=$('#pmenu');if(!el)return;const p=party(),{n}=guest
  if(p.veg&&S.dishes.length){const v=S.dishes.filter(d=>MEATLESS.has(d.name));if(!v.length)W.push([T('Nothing on the menu is meatless. Add one dish your vegetarian guests can make a meal of, like {d}.',{d:T(MEATLESS_MAIN[0])}),1]);else if(!v.some(d=>MEATLESS_MAIN.includes(d.name)||/dip|pizza|pasta|mac/i.test(d.name)))W.push([T('Only side dishes are meatless. Make one of them big enough to be a meal.'),0])}
  if(p.kid&&dp.length&&!dp.some(o=>!o.d.alc))W.push([T('Kids are coming and every drink has alcohol. Add one from "No alcohol".'),1]);
  else if(dp.length&&!dp.some(o=>!o.d.alc))W.push([T('Add one drink without alcohol. Somebody is always driving.'),0]);
- el.innerHTML=(food||drinks?food+drinks:'<p class="fine">'+T('Nothing chosen yet. Search above, or start from a ready menu:')+'</p><div class="chips" style="margin-top:10px">'+Object.keys(MENUS).map(k=>`<button type="button" class="chip" data-pmenu="${esc(k)}">${esc(T(k))}</button>`).join('')+'</div>')+
+ el.innerHTML=(food||drinks?'<h3>'+T('On the menu')+'</h3>'+food+drinks:'<h3>'+T('Or tap a ready menu')+'</h3><div class="rmenus">'+Object.keys(MENUS).map(k=>`<button type="button" class="rmenu" data-pmenu="${esc(k)}"><span><b>${esc(T(k))}</b><small>${MENUS[k].map(n=>esc(T(n))).join(', ')}</small></span>${I('chev')}</button>`).join('')+'</div>')+
   W.map(w=>`<div class="${w[1]?'warn':'info'}">${I(w[1]?'alert':'info')}<div>${w[0]}</div></div>`).join('');
  const t=$('#ptime');if(t){if(S.dishes.length){const ev=events();t.hidden=false;t.innerHTML=`${I('clock')}<div>${T('To eat at <b>{a}</b>, your first job starts at <b>{b}</b>.',{a:clockOf(serveMin()),b:relClock(ev[0].t)+(dayBack(ev[0].t)?' '+T(dayBack(ev[0].t)):'')})} <a href="#fire">${T('See the full timeline')}</a></div>`}else t.hidden=true}}
 
@@ -205,7 +205,7 @@ function drawParty(){const p=party();const set=(id,v)=>{const e=$('#'+id);if(e&&
  applyStatic();drawFind();drawFav();drawMenu();drawShop();drawCount();drawPGear();drawIdeas();drawTheme();if(S.dishes.length+p.drinks.length){track('menu',1);if(guests().n)track('list',1)}if(p.theme)track('theme',1);if(p.date)track('date',1);
  $('#remCard').hidden=!S.rems.length;$('#rems').innerHTML=S.rems.sort((a,b)=>a.at-b.at).map(r=>{const d=new Date(r.at),dd=Math.round((new Date(r.at).setHours(0,0,0,0)-new Date().setHours(0,0,0,0))/864e5);return `<div class="rem"><span><b>${clockOf(d.getHours()*60+d.getMinutes())}${dd==0?' today':dd==1?' tomorrow':dd>1?' in '+dd+' days':' (past)'}</b> · ${esc(r.label)}</span><button class="btn3" type="button" data-rem="${r.id}">${T('Remove')}</button></div>`}).join('');
  const n=guests().n,c=S.dishes.length+p.drinks.length;
- gz('partySay',!c?'stern':'proud','<b>Gerzsi:</b> '+(!c?T('Tell me who is coming and what you want to serve. I do the counting, you do the hosting.'):T('Guests: {n}. On the menu: {c}. The list is below, and nobody runs out of ice on my watch.',{n,c})))}
+ gz('partySay',!c?'stern':'proud','<b>Gerzsi:</b> '+(!c?T('Tell me who is coming and what you want to serve. I do the counting, you do the hosting.'):T('Guests: {n}. On the menu: {c}. Tick things off as you go, and nobody runs out of ice on my watch.',{n,c})))}
 drawHome=function(){if(!$('#v-home').classList.contains('on')&&!$('#plist'))return;drawParty()};
 V.home=()=>drawParty();
 
@@ -229,7 +229,7 @@ V.home=()=>drawParty();
    else{const has=S.dishes.find(x=>x.name==d.padd);if(has){S.dishes=S.dishes.filter(x=>x!==has);toast(T('{x} is off the menu',{x:T(d.padd)}))}else{const x=fromLib(d.padd);if(x){S.dishes.push(x);toast(T('{x} is on the menu',{x:T(d.padd)}))}}}upd()}
   else if(d.pdel){S.dishes=S.dishes.filter(x=>x.id!=d.pdel);upd()}
   else if(d.pdrop){e.preventDefault();const p=P();p.drinks=p.drinks.filter(x=>x!=d.pdrop);upd()}
-  else if(d.pmenu){S.dishes=MENUS[d.pmenu].map(fromLib).filter(Boolean);toast(T('{x} is on the menu',{x:T(d.pmenu)}));upd()}
+  else if(d.pmenu){S.dishes=MENUS[d.pmenu].map(fromLib).filter(Boolean);upd()}
   else if(d.loss){P().loss=d.loss;upd()}
   else if(t.id=='pshare'){track('share');const txt=listText();(async()=>{try{if(navigator.share){await navigator.share({title:T('Shopping list'),text:txt});return}}catch(_){if(_&&_.name=='AbortError')return}try{await navigator.clipboard.writeText(txt);toast(T('List copied. Paste it into a message.'))}catch(_){toast(T('Copying is blocked here'))}})()}
   else if(t.id=='pcopy'){(async()=>{try{await navigator.clipboard.writeText(listText());toast(T('List copied'))}catch(_){toast(T('Copying is blocked here'))}})()}
@@ -253,8 +253,7 @@ function closeTut(){const s=$('#tSheet');if(s)s.hidden=true;if(!S.tut){S.tut=1;p
 document.addEventListener('click',e=>{const t=e.target.closest('[data-tut],#ptut');if(!t){if(e.target.id=='tSheet')closeTut();return}
  if(t.id=='ptut'){track('tutorial',1);openTut();return}
  const a=t.dataset.tut;if(a=='next'){tutI++;drawTut()}else if(a=='back'){tutI--;drawTut()}else closeTut()});
-/* the party tour opens by itself only on the party screen, not over a tool somebody was linked to */
-if(!S.tut&&!navigator.webdriver&&!/[?&]bring=/.test(location.search)){const atHome=()=>!location.hash||location.hash=='#home',tryTut=()=>{if(!S.tut&&atHome()&&$('#tSheet')&&$('#tSheet').hidden)openTut()};setTimeout(tryTut,600);addEventListener('hashchange',()=>setTimeout(tryTut,300))}
+/* the tour never opens by itself: the screen has to explain itself. It waits behind "How does it work?" */
 document.addEventListener('click',e=>{if(e.target.closest('#pfb'))track('feedback')});
 
 /* ===== invitation, who brings what, cost ===== */
@@ -318,7 +317,7 @@ document.addEventListener('change',e=>{const t=e.target,d=t.dataset;if(d.bring){
 document.addEventListener('input',e=>{const t=e.target;if(t.id=='pplace'){party().place=t.value.slice(0,80);persist()}
  else if(t.dataset.price){const v=parseFloat(t.value);if(v>0)S.prices[t.dataset.price]=Math.min(v,1e7);else delete S.prices[t.dataset.price];persist();costTot()}});
 document.addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t)return;const d=t.dataset;
- if(t.id=='pinvite'){const p=party();if(!p.date){toast(T('Set the date first'));const x=$('#pdate');if(x)x.focus();return}const txt=inviteText();persist();track('invite');drawBring();shareText(txt,T('You are invited!'),T('Invitation copied. Paste it into a message.'));bRefresh()}
+ if(t.id=='pinvite'){const p=party();if(!p.date){toast(T('Set the date first'));askDate();return}const txt=inviteText();persist();track('invite');drawBring();shareText(txt,T('You are invited!'),T('Invitation copied. Paste it into a message.'));bRefresh()}
  else if(t.id=='pbrefresh')bRefresh();
  else if(t.id=='pbtick'){const p=party();bringRows().forEach(r=>{if(ING[r.k]&&bStat[r.k]>0)p.got[r.k]=1});persist();drawParty()}
  else if(t.id=='pprice'){S.priceOn=!S.priceOn;persist();drawParty()}

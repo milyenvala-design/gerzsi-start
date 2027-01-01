@@ -1,0 +1,18 @@
+1200|Gäste
+1201|Essen
+1202|Liste
+1203|Plan
+1204|Wer kommt?
+1205|Wann?
+1206|Anderer Tag oder andere Uhrzeit
+1207|Allergien, ohne Fleisch, Motto
+1208|Essen aussuchen
+1209|Einkaufsliste schreiben
+1210|Was wann zu tun ist
+1211|Oder ein fertiges Menü antippen
+1212|Idee gesucht? Rezept zur Hand?
+1213|Noch keine Getränke auf der Liste.
+1214|Getränke dazu
+1215|Essen ändern
+1216|Schritte
+1217|Gäste: {n}. Auf dem Menü: {c}. Hak ab, was erledigt ist. Und das Eis geht bei mir nicht aus.

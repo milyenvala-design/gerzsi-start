@@ -1,0 +1,18 @@
+1200|Invitados
+1201|Comida
+1202|Lista
+1203|Plan
+1204|¿Quién viene?
+1205|¿Cuándo?
+1206|Otro día u otra hora
+1207|Alergias, sin carne, tema
+1208|Elegir la comida
+1209|Hacer mi lista de la compra
+1210|Qué hacer y cuándo
+1211|O toca un menú ya preparado
+1212|¿Necesitas una idea? ¿Tienes una receta?
+1213|Todavía no hay bebidas en la lista.
+1214|Añadir bebidas
+1215|Cambiar la comida
+1216|Pasos
+1217|Invitados: {n}. En el menú: {c}. Ve marcando lo que esté hecho. Conmigo no se acaba el hielo.

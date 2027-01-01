@@ -1,0 +1,18 @@
+1200|Vendégek
+1201|Étel
+1202|Lista
+1203|Teendők
+1204|Kik jönnek?
+1205|Mikor?
+1206|Másik nap vagy időpont
+1207|Allergia, húsmentes, téma
+1208|Kiválasztom az ételt
+1209|Kérem a bevásárlólistát
+1210|Mit mikor csinálj
+1211|Vagy válassz egy kész menüt
+1212|Ötlet kell? Van egy recepted?
+1213|Ital még nincs a listán.
+1214|Italt is kérek
+1215|Más ételt kérek
+1216|Lépések
+1217|Vendégek: {n}. A menün: {c}. Pipáld ki, ami kész, a jég pedig nálam nem fogy el.

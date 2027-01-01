@@ -1,49 +1,61 @@
-<!-- HOME -->
-<section class="view" id="v-home">
-<header class="art big" data-art="hero"><div class="in"><h1 data-t>Guests are coming. Here is the plan.</h1>
+<!-- HOME: four steps, one on the screen at a time (pstep.js) -->
+<section class="view" id="v-home" data-ps="1">
+<header class="art big" data-art="hero" data-on="1"><div class="in"><h1 data-t>Guests are coming. Here is the plan.</h1>
 <p data-t>Say when, how many and what you want to serve. Gerzsi works out what to buy and when to start.</p></div></header>
 <div class="wrap">
-<div class="gz"><img class="gzf" alt=""><div class="say" id="partySay"></div></div>
-<p class="tutp"><button class="btn tsec" id="ptut" type="button">❓ <span data-t>How does it work?</span></button></p>
+<nav class="psb" id="psb"></nav>
+<div data-on="1">
 <div id="plastBox" hidden></div>
-<div class="card"><h2><span class="stepn">1</span><span data-t>When and how many</span></h2>
-<div class="two keep" style="margin-top:12px"><div><label for="pdate" data-t>Date</label><input type="date" id="pdate"></div>
-<div><label for="pserve" data-t>We eat at</label><input type="time" id="pserve"></div></div>
-<p class="pnewp" style="margin-top:10px"><button type="button" class="btn2" id="pnew2">＋ <span data-t>New party</span></button></p>
-<div class="two keep" style="margin-top:14px"><div><label for="pad" data-t>Adults</label><input id="pad" type="number" min="0" max="500" inputmode="numeric"></div>
-<div><label for="pkid" data-t>Kids</label><input id="pkid" type="number" min="0" max="500" inputmode="numeric"></div></div>
-<div style="margin-top:14px"><label for="ptheme" data-t>Theme, if you want one</label><select id="ptheme"></select></div>
+<div class="card"><h2 data-t>Who is coming?</h2>
+<div class="stps"><div class="stp"><label for="pad" data-t>Adults</label><div class="stb"><button type="button" data-stp="pad:-1" aria-label="Adults: −1">−</button><input id="pad" type="number" min="0" max="500" inputmode="numeric"><button type="button" data-stp="pad:1" aria-label="Adults: +1">+</button></div></div><div class="stp"><label for="pkid" data-t>Kids</label><div class="stb"><button type="button" data-stp="pkid:-1" aria-label="Kids: −1">−</button><input id="pkid" type="number" min="0" max="500" inputmode="numeric"><button type="button" data-stp="pkid:1" aria-label="Kids: +1">+</button></div></div></div>
+<h3 data-t>When?</h3><div class="chips" id="pdays"></div>
+<p class="fine" id="pwhen"></p>
+<details class="pfold2" id="pdateD"><summary data-t>Another day or time</summary><div class="two keep"><div><label for="pdate" data-t>Date</label><input type="date" id="pdate"></div>
+<div><label for="pserve" data-t>We eat at</label><input type="time" id="pserve"></div></div></details>
+<details class="pfold2" id="pspecD"><summary data-t>Allergies, no meat, theme</summary><div id="palg"></div>
 <label class="tick"><input type="checkbox" id="pveg"> <span data-t>Some guests do not eat meat</span></label>
-<div id="palg"></div>
-<p class="fine" id="pwhen" style="margin-top:12px"></p><div id="pi1"></div></div>
+<div style="margin-top:16px"><label for="ptheme" data-t>Theme, if you want one</label><select id="ptheme"></select></div></details></div>
+</div>
+<div data-on="2">
 <div class="card" id="pthemeCard" hidden></div>
-<div class="card"><h2><span class="stepn">2</span><span data-t>What are you serving?</span></h2>
+<div class="card"><h2 data-t>What are you serving?</h2>
 <div class="pfind"><i data-ic="search"></i><input id="pq" type="search" placeholder="Search: chili, wings, punch…" data-tp autocomplete="off" aria-label="Search food and drinks"></div>
 <div class="chips" id="pfav" hidden></div>
-<div id="slotHome"></div>
+<details class="pfold2" id="pideaD"><summary data-t>Need an idea? Have a recipe?</summary><div id="slotHome"></div></details>
 <div class="chips" id="pcats"><button type="button" class="chip" data-pcat="main" data-t>Mains</button><button type="button" class="chip" data-pcat="side" data-t>Sides</button><button type="button" class="chip" data-pcat="game" data-t>Game day</button><button type="button" class="chip" data-pcat="breakfast" data-t>Breakfast</button><button type="button" class="chip" data-pcat="bake" data-t>Baking</button><button type="button" class="chip" id="pcatDr" aria-expanded="false" aria-controls="pcatsD"><span data-t>Drinks</span><i class="pcv" aria-hidden="true"></i></button></div>
 <div class="chips" id="pcatsD" hidden><button type="button" class="chip" data-pcat="punch" data-t>Punches</button><button type="button" class="chip" data-pcat="cocktail" data-t>Cocktails</button><button type="button" class="chip" data-pcat="free" data-t>No alcohol</button><button type="button" class="chip" data-pcat="hot" data-t>Warm drinks</button></div>
 <div class="lib" id="pres" hidden></div>
-<h3 data-t>On the menu</h3><div id="pmenu"></div>
+<div id="pmenu"></div>
 <div id="pnewBox" hidden></div>
-<div id="ptable" hidden></div>
 <div class="info" id="ptime" hidden></div><div id="pi2"></div></div>
-<div class="card"><h2><span class="stepn">3</span><span data-t>Shopping list</span></h2>
-<p class="fine" id="pcover" style="margin-top:4px" data-t>The amounts already cover what you lose to peeling, trimming and cooking.</p>
+</div>
+<div data-on="3">
+<div class="card"><h2 data-t>Shopping list</h2>
+<p class="psum" id="psum" hidden></p>
+<div id="plist" style="margin-top:8px"></div><div id="pnodr"></div><div id="pglass"></div><div id="pcost"></div>
+<p class="fine" id="pcover" style="margin-top:12px" data-t>The amounts already cover what you lose to peeling, trimming and cooking.</p>
 <div id="plossBox"><div class="plossrow"><span data-t>Peeling and cooking loss</span><div class="seg" id="ploss"><button type="button" data-loss="less" data-t>Less</button><button type="button" data-loss="more" data-t>More</button></div></div>
 <details class="fhelp pfold" id="plossWhy"><summary data-t>What do Less and More mean?</summary><p class="fine" data-t>Less: you peel thin and cook gently. More: you trim generously, like meat well done, or want a margin.</p>
-<p style="margin-top:6px"><button class="btn3 quiet" id="pyield" type="button" data-t>See the numbers behind the list</button></p></details></div>
-<div id="plist" style="margin-top:8px"></div><div id="pglass"></div><div id="pcost"></div>
-<p id="pacts" hidden><button class="btn" id="pshare" type="button"><i data-ic="copy"></i><span data-t>Send the list</span></button><button class="btn2" id="pcopy" type="button" data-t>Copy</button><button class="btn3" id="puncheck" type="button" data-t>Untick all</button></p></div>
-<div class="card" id="pinvCard"><h2 data-t>Invite your guests</h2><p class="fine" style="margin-top:4px" data-t>Send the invitation with a list guests can pick from. So nobody brings the same thing twice.</p><div style="margin-top:12px"><label for="pplace" data-t>Where (optional)</label><input id="pplace" type="text" maxlength="80" autocomplete="off"></div><div id="pbring"></div><label class="tick"><input type="checkbox" id="palgAsk" checked> <span data-t>Ask about food allergies in the invitation</span></label><label class="tick" id="palgTellL" hidden><input type="checkbox" id="palgTell" checked> <span data-t>Tell the guests which allergy to watch for (no names)</span></label><p style="margin-top:14px"><button class="btn" id="pinvite" type="button" data-t>Send the invitation</button></p></div>
-<div class="card"><h2><span class="stepn">4</span><span data-t>Your countdown</span></h2>
-<p class="fine" style="margin-top:4px" data-t>From the invitations to the last hour. Tick things off as you go.</p><div id="pcount"></div><div id="pi4"></div></div>
+<p style="margin-top:6px"><button class="btn3 quiet" id="pyield" type="button" data-t>See the numbers behind the list</button></p></details><p><button class="btn3" id="puncheck" type="button" data-t>Untick all</button></p></div>
+<p id="pacts" hidden><button class="btn" id="pshare" type="button"><i data-ic="copy"></i><span data-t>Send the list</span></button><button class="btn2" id="pcopy" type="button" data-t>Copy</button></p></div>
 <div class="card"><h2 data-t>What this menu might need</h2><div id="pgear"></div></div>
-<a class="rowl more" href="#more"><span class="t"><i data-ic="grid"></i></span><span><b data-t>More tools</b><span data-t>Fix a dish that went wrong, brine, thaw, leftovers, oven check and more</span></span><i data-ic="chev"></i></a>
-<div class="card" id="andCard" hidden><h2>Get the Android app</h2><p style="margin-top:6px">The same planner as an app on your phone. This is a test build from outside the Play Store, so Android will ask you to allow the install.</p><p style="margin-top:14px"><a class="btn" href="https://github.com/milyenvala-design/gerzsi-start/releases/download/gerzsi-android/gerzsi.apk" rel="noopener"><i data-ic="play"></i>Download for Android</a></p></div>
+<button type="button" class="rowl pnx" data-pgo="4"><span class="t"><i data-ic="clock"></i></span><span><b data-t>What to do and when</b><span data-t>From the invitations to the last hour. Tick things off as you go.</span></span><i data-ic="chev"></i></button>
+</div>
+<div data-on="4">
+<div class="gz"><img class="gzf" alt=""><div class="say" id="partySay"></div></div>
+<details class="card pcf" id="pinvCard"><summary><h2 data-t>Invite your guests</h2></summary><p class="fine" style="margin-top:4px" data-t>Send the invitation with a list guests can pick from. So nobody brings the same thing twice.</p><div style="margin-top:12px"><label for="pplace" data-t>Where (optional)</label><input id="pplace" type="text" maxlength="80" autocomplete="off"></div><div id="pbring"></div><label class="tick"><input type="checkbox" id="palgAsk" checked> <span data-t>Ask about food allergies in the invitation</span></label><label class="tick" id="palgTellL" hidden><input type="checkbox" id="palgTell" checked> <span data-t>Tell the guests which allergy to watch for (no names)</span></label><p style="margin-top:14px"><button class="btn" id="pinvite" type="button" data-t>Send the invitation</button></p></details>
+<div class="card"><h2 data-t>Your countdown</h2>
+<div id="pcount"></div><div id="ptable" hidden></div><div id="pi1"></div><div id="pi4"></div></div>
 <div id="psaveBox" hidden></div>
 <div class="card" id="pfbCard"><h2 data-t>Tell us what you think</h2><p style="margin-top:8px" data-t>What is missing? What does not work? It takes one minute, and the next version is built from your answers.</p><p style="margin-top:14px"><a class="btn tsec" id="pfb" href="https://gerzsi.com/app-feedback/?utm_source=app&amp;utm_medium=app&amp;utm_campaign=feedback" target="_blank" rel="noopener">💬 <span data-t>Send your opinion</span></a></p></div>
+</div>
+<div class="pgob" id="pgob" hidden><button type="button" class="btn" id="pgo"></button></div>
+<div data-on="1">
+<p class="ptail"><button class="btn3" id="ptut" type="button" data-t>How does it work?</button><button type="button" class="btn3" id="pnew2" data-t>New party</button></p>
+<a class="rowl more" href="#more"><span class="t"><i data-ic="grid"></i></span><span><b data-t>More tools</b><span data-t>Fix a dish that went wrong, brine, thaw, leftovers, oven check and more</span></span><i data-ic="chev"></i></a>
+<div class="card" id="andCard" hidden><h2>Get the Android app</h2><p style="margin-top:6px">The same planner as an app on your phone. This is a test build from outside the Play Store, so Android will ask you to allow the install.</p><p style="margin-top:14px"><a class="btn" href="https://github.com/milyenvala-design/gerzsi-start/releases/download/gerzsi-android/gerzsi.apk" rel="noopener"><i data-ic="play"></i>Download for Android</a></p></div>
 <div class="card" id="remCard" hidden><h2>Reminders</h2><div id="rems"></div><p class="fine" style="margin-top:8px">Reminders show here while the app is open. It cannot alert you when it is closed.</p></div>
+</div>
 <div id="miniGrid" hidden></div><div id="homeShop" hidden></div>
 </div>
 </section>
