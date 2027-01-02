@@ -12,7 +12,7 @@ setTimeout(()=>{
  const total=w.__a.size;
  for(const l of ['en','hu','de','es']){ev(`S.lang='${l}'`);
   for(const k of ev('THEMES.map(t=>t.k)')){ev(`party().theme='${k}';Object.keys(ACTOFF).forEach(x=>delete ACTOFF[x]);drawTheme()`);
-   const card=w.document.querySelector('#pthemeCard');const seen=new Set();const pool=ev(`THEME('${k}').a.length+ACTS_ANY.length`);
+   const card=w.document.querySelector('#pthemeX');const seen=new Set();const pool=ev(`THEME('${k}').a.length+ACTS_ANY.length`);
    const first=[...card.querySelectorAll('.act b')].map(b=>b.textContent);
    const own=ev(`THEME('${k}').a.slice(0,3).map(x=>T(x[0]))`);if(first.join('|')!=[...own].join('|'))errs.push(l+' '+k+' own ideas not first');
    for(let i=0;i<Math.ceil(pool/3)+1;i++){screens++;const acts=card.querySelectorAll('.act');

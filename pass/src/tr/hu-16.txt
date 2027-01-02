@@ -1,0 +1,8 @@
+1219|Írj a vendégeknek: mikor, hol, és mit nem ehetnek?
+1220|Számold meg a tányért, a poharat és a széket. Ami hiányzik, kérd kölcsön.
+1221|Telefonálj a boltba, mielőtt elindulsz. Van náluk ilyen: {x}?
+1222|Fagyott pulyka a hűtőben már nem olvad ki időben. Vegyél frisset, vagy nézd meg a hideg vizes módszert:
+1223|Csinálj helyet a hűtőben. Aztán vegyél meg egyszerre mindent a listáról.
+1224|Kevés az idő? Semmi pánik. Itt csak az van, ami még számít.
+1225|Koppints arra, amit adni szeretnél.
+1226|Szokások

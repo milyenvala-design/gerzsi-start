@@ -12,7 +12,7 @@ const shown=()=>$$('#v-home [data-on]').filter(e=>e.dataset.on==step());
  for(const id of ['plastBox','pad','pkid','pdays','pdate','pserve','ptheme','pveg','palg','ptut','pnew2','homeOut','andCard','remCard'])ok($('#'+id)&&$('#'+id).closest('[data-on="1"]'),id+' in step 1');
  for(const id of ['pthemeCard','pq','pfav','slotHome','pcats','pcatsD','pres','pmenu','pnewBox','ptime','pi2'])ok($('#'+id)&&$('#'+id).closest('[data-on="2"]'),id+' in step 2');
  for(const id of ['plist','pglass','pcost','pcover','plossBox','pyield','puncheck','pacts','pgear'])ok($('#'+id)&&$('#'+id).closest('[data-on="3"]'),id+' in step 3');
- for(const id of ['partySay','pinvCard','pplace','pbring','pinvite','pcount','ptable','pi1','pi4','psaveBox','pfbCard'])ok($('#'+id)&&$('#'+id).closest('[data-on="4"]'),id+' in step 4');
+ for(const id of ['partySay','pinvCard','pplace','pbring','pinvite','pcount','ptable','pi1','pi4','pthemeX','psaveBox','pfbCard'])ok($('#'+id)&&$('#'+id).closest('[data-on="4"]'),id+' in step 4');
  const NEW=['Guests','Food','List','Who is coming?','When?','Another day or time','Allergies, no meat, theme','Choose the food','Write my shopping list','What to do and when','Or tap a ready menu','Need an idea? Have a recipe?','No drinks on the list yet.','Add drinks','Change the food','Steps','Guests: {n}. On the menu: {c}. Tick things off as you go, and nobody runs out of ice on my watch.'];
  for(const L of ['en','hu','de','es','en']){ev(`S.huOn=1;S.lang='${L}';S.dishes=[];S.party=PDEF();goStep(1,1);drawParty()`);const T=s=>ev(`T(${JSON.stringify(s)})`);
   if(L!='en')NEW.forEach(s=>ok(T(s)!=s,L+' translated '+s));

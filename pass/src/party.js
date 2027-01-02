@@ -86,18 +86,16 @@ function drawIdeas(){const box=(id,title,k,ph)=>{const el=$('#'+id);if(!el)retur
 /* things to do: the theme's own ideas first, then the 32 that fit any party; three at a time */
 const ACTOFF={};
 function actList(t){const r=(THEMES.indexOf(t)*5)%ACTS_ANY.length,all=t.a.concat(ACTS_ANY.slice(r),ACTS_ANY.slice(0,r)),o=(ACTOFF[t.k]||0)%all.length;return [0,1,2].map(i=>all[(o+i)%all.length])}
-function drawTheme(){const el=$('#pthemeCard');if(!el)return;const p=party(),t=THEME(p.theme);if(!t){el.hidden=true;el.innerHTML='';return}el.hidden=false;
+/* the food step shows only the theme's food; customs, things to do, accessories and gifts wait folded on the plan step */
+function drawTheme(){const el=$('#pthemeCard'),ex=$('#pthemeX');if(!el||!ex)return;const p=party(),t=THEME(p.theme);if(!t){[el,ex].forEach(e=>{e.hidden=true;e.innerHTML=''});return}el.hidden=ex.hidden=false;
  const on=new Set(S.dishes.map(d=>d.name).concat(p.drinks)),kind=n=>DRINKS.some(d=>d.name==n)?'drink':'food';
- const open=new Set($$('#pthemeCard details[open]').map(d=>d.dataset.k));
- el.innerHTML=`<h2>${esc(T(t.n))}</h2>
- <label class="tick" style="margin-top:10px"><input type="checkbox" id="pcustoms"${p.customs?' checked':''}> ${T('Show the customs')}</label>
- ${p.customs?`<p style="margin-top:10px">${esc(T(t.c))}</p>`:''}
- <h3>${T('Goes on the table')}</h3><div class="chips">${t.m.map(n=>`<button type="button" class="chip${on.has(n)?' on':''}" data-padd="${esc(n)}" data-kind="${kind(n)}">${I(on.has(n)?'check':'plus')}${esc(T(n))}</button>`).join('')}</div>
- <p class="fine" style="margin-top:8px">${T('Tap to put it on the menu. The shopping list picks up the ingredients.')}</p>
- <h3>${T('Things to do together')}</h3>${actList(t).map(x=>`<div class="act"><b>${esc(T(x[0]))}</b><span>${esc(T(x[1]))}${x[2]?` <a href="${AMZ(x[2])}" target="_blank" rel="sponsored noopener">${T('Find it on Amazon')}</a>`:''}</span></div>`).join('')}
- <p style="margin-top:10px"><button type="button" class="btn2" data-pactmore="1">${T('Another three')}</button></p>
- <details class="ideas" data-k="s"${open.has('s')?' open':''}><summary>${I('plus')}${T('What it takes: accessories and tools')}${I('chev').replace('class="ic"','class="ic chev"')}</summary>${ideaShop(t.s,'Search Amazon for this theme')}</details>
- <details class="ideas" data-k="g"${open.has('g')?' open':''}><summary>${I('plus')}${T('Gifts and take-homes')}${I('chev').replace('class="ic"','class="ic chev"')}</summary>${ideaShop(t.gift,'Search Amazon for a gift')}</details>`}
+ el.innerHTML=`<h2>${esc(T(t.n))}</h2><p class="fine" style="margin:4px 0 12px">${T('Tap what you want to serve.')}</p><div class="chips">${t.m.map(n=>`<button type="button" class="chip${on.has(n)?' on':''}" data-padd="${esc(n)}" data-kind="${kind(n)}" aria-pressed="${on.has(n)}">${I(on.has(n)?'check':'plus')}${esc(T(n))}</button>`).join('')}</div>`;
+ const open=new Set($$('#pthemeX details[open]').map(d=>d.dataset.k)),fold=(k,h,b)=>`<details class="ideas" data-k="${k}"${open.has(k)?' open':''}><summary>${I('plus')}${T(h)}${I('chev').replace('class="ic"','class="ic chev"')}</summary>${b}</details>`;
+ ex.innerHTML=`<h2>${esc(T(t.n))}</h2>`+
+ fold('a','Things to do together',actList(t).map(x=>`<div class="act"><b>${esc(T(x[0]))}</b><span>${esc(T(x[1]))}${x[2]?` <a href="${AMZ(x[2])}" target="_blank" rel="sponsored noopener">${T('Find it on Amazon')}</a>`:''}</span></div>`).join('')+`<p style="margin-top:10px"><button type="button" class="btn2" data-pactmore="1">${T('Another three')}</button></p>`)+
+ fold('c','The customs',`<p style="margin-top:6px">${esc(T(t.c))}</p>`)+
+ fold('s','What it takes: accessories and tools',ideaShop(t.s,'Search Amazon for this theme'))+
+ fold('g','Gifts and take-homes',ideaShop(t.gift,'Search Amazon for a gift'))}
 
 const shop0=shop;shop=function(items,ph){return shop0(items,ph).replace('<form class="amz">',shipNote()+'<form class="amz">')};
 
@@ -106,7 +104,7 @@ const CNT='https://abacus.jasoncameron.dev/hit/gerzsi-app/',seen={};
 function wk(){const d=new Date(),t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()));t.setUTCDate(t.getUTCDate()+4-(t.getUTCDay()||7));const y=t.getUTCFullYear();return y+'w'+pad(Math.ceil(((t-Date.UTC(y,0,1))/864e5+1)/7))}
 function track(ev,once){try{if(once){if(seen[ev])return;seen[ev]=1;try{if(sessionStorage.getItem('gz-'+ev))return;sessionStorage.setItem('gz-'+ev,'1')}catch(_){}}
  if(location.protocol=='file:'&&!window.__gzTrack)return;[ev,ev+'-'+wk()].forEach(k=>fetch(CNT+k,{mode:'no-cors',keepalive:true,credentials:'omit'}).catch(()=>{}))}catch(_){}}
-document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href*="amazon."]');if(a){track('amz');track(a.closest('#kView')?'amz-kids':a.closest('#tView')?'amz-toys':a.closest('#bBody')?'amz-guest':a.closest('.vout')?'amz-out':a.closest('.ideas,.pany,#pthemeCard')?'amz-party':'amz-kitchen')}},true);
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href*="amazon."]');if(a){track('amz');track(a.closest('#kView')?'amz-kids':a.closest('#tView')?'amz-toys':a.closest('#bBody')?'amz-guest':a.closest('.vout')?'amz-out':a.closest('.ideas,.pany,#pthemeX')?'amz-party':'amz-kitchen')}},true);
 document.addEventListener('submit',e=>{const f=e.target.closest&&e.target.closest('form.amz');if(f&&f.querySelector('input').value.trim()){track('amz');track('amz-search')}},true);
 
 /* ---------- language ---------- */
@@ -172,25 +170,28 @@ function drawYield(){const R=Object.values(ING).filter(g=>g.yhi<1||g.ylo<1);
  $('#yBody').innerHTML=Object.keys(AISLE).map(a=>{const X=R.filter(g=>g.a==a);if(!X.length)return'';return `<h3>${T(AISLE[a])}</h3><table class="yt"><tr><th>${T('Bought')}</th><th>${T('Less loss')}</th><th>${T('More loss')}</th></tr>${X.map(g=>`<tr><td>${esc(T(g.n))}</td><td>${Math.round(g.yhi*100)}%</td><td>${Math.round(g.ylo*100)}%</td></tr>`).join('')}</table>`}).join('')}
 
 /* ---------- countdown ---------- */
-function steps(){const p=party(),{E}=guests(),L=[],names=S.dishes.map(d=>d.name),big=names.filter(n=>BIGMEAT.test(n)),dp=drinkPlan();
- L.push([21,'theme',T('Pick a theme and send the invitations. Ask who does not eat meat and who has allergies.')]);
- L.push([21,'wear',T('Decide what you will wear, while there is still time to order or alter it.')]);
- L.push([14,'stock',T('Count plates, glasses, chairs and serving dishes. Order what is missing now, so it arrives in time.')]);
- if(big.length)L.push([10,'meat',T('Order or reserve the big cut: {x}. Good ones sell out before holidays.',{x:big.map(n=>T(n)).join(', ').toLowerCase()})]);
- L.push([7,'head',T('Confirm the headcount. Clear space in the fridge and the freezer.')]);
- L.push([5,'dry',T('Buy the drinks and everything that keeps: cans, pasta, flour, sugar, paper goods.')]);
- if(names.some(n=>/roast turkey/i.test(n))){const lb=Math.max(8,Math.ceil(E*7/.49/16)),d=Math.ceil(lb/4.5)+1;L.push([d,'thaw',(lang()=='en'?'Move the frozen turkey to the fridge. '+(/^(8|11|18)/.test(String(lb))?'An ':'A ')+lb+' lb bird needs about '+(d-1)+' days there.':T('Move the frozen turkey to the fridge. A bird of {w} needs about {n} days there.',{w:fmtW(lb*16),n:d-1}))+' <a href="#thaw">'+T('Thaw Planner')+'</a>'])}
- L.push([2,'fresh',T('Buy the fresh food: meat, produce, dairy, bread.')]);
+/* The party is today, tomorrow or the day after: jobs that no longer make sense (order it, sew it) go, the rest are said short.
+   A job that is already ticked keeps its own words, so somebody who planned ahead sees no change. */
+const SOON=2,leftDays=()=>{const d=party().date;return d?daysTo(d):null},isSoon=()=>{const l=leftDays();return l!=null&&l>=0&&l<=SOON};
+function steps(){const p=party(),left=leftDays(),soon=k=>isSoon()&&!p.done[k],{E}=guests(),L=[],names=S.dishes.map(d=>d.name),big=names.filter(n=>BIGMEAT.test(n)),dp=drinkPlan();
+ L.push([21,'theme',soon('theme')?T('Write to your guests: what time, where, and what can they not eat?'):T('Pick a theme and send the invitations. Ask who does not eat meat and who has allergies.')]);
+ if(!soon('wear'))L.push([21,'wear',T('Decide what you will wear, while there is still time to order or alter it.')]);
+ L.push([14,'stock',soon('stock')?T('Count plates, glasses and chairs. Borrow what is missing.'):T('Count plates, glasses, chairs and serving dishes. Order what is missing now, so it arrives in time.')]);
+ if(big.length)L.push([10,'meat',T(soon('meat')?'Call the store before you go. Do they have this: {x}?':'Order or reserve the big cut: {x}. Good ones sell out before holidays.',{x:(x=>lang()=='de'?x:x.toLowerCase())(big.map(n=>T(n)).join(', '))})]);
+ if(!soon('head'))L.push([7,'head',T('Confirm the headcount. Clear space in the fridge and the freezer.')]);
+ if(!soon('dry'))L.push([5,'dry',T('Buy the drinks and everything that keeps: cans, pasta, flour, sugar, paper goods.')]);
+ if(names.some(n=>/roast turkey/i.test(n))){const lb=Math.max(8,Math.ceil(E*7/.49/16)),d=Math.ceil(lb/4.5)+1;L.push([d,'thaw',(left!=null&&left>=0&&left<d-1&&!p.done.thaw?T('There is no time left to thaw a frozen turkey in the fridge. Buy a fresh one, or look up the cold water way:'):lang()=='en'?'Move the frozen turkey to the fridge. '+(/^(8|11|18)/.test(String(lb))?'An ':'A ')+lb+' lb bird needs about '+(d-1)+' days there.':T('Move the frozen turkey to the fridge. A bird of {w} needs about {n} days there.',{w:fmtW(lb*16),n:d-1}))+' <a href="#thaw">'+T('Thaw Planner')+'</a>'])}
+ L.push([2,'fresh',soon('fresh')&&!p.done.dry?T('Make room in the fridge. Then buy everything on the list in one go.'):T('Buy the fresh food: meat, produce, dairy, bread.')]);
  if(dp.length)L.push([2,'ice',T('Buy the ice or start making it. Chill the bottles.')]);
- const ah=S.dishes.filter(d=>AHEAD[d.name]);ah.forEach(d=>L.push([1,'ah-'+d.name,'<b>'+esc(T(d.name))+':</b> '+T(AHEAD[d.name])]));
+ const ah=S.dishes.filter(d=>AHEAD[d.name]&&!(left===0&&soon('ah-'+d.name)));ah.forEach(d=>L.push([1,'ah-'+d.name,'<b>'+esc(T(d.name))+':</b> '+T(AHEAD[d.name])]));
  if(dp.some(o=>/sangria|Erdbeerbowle|Jamaica|iced tea/i.test(o.d.name)))L.push([1,'soak',T('Start the drinks that need a night in the fridge: {x}.',{x:dp.filter(o=>/sangria|Erdbeerbowle|Jamaica|iced tea/i.test(o.d.name)).map(o=>T(o.d.name)).join(', ')})]);
  L.push([1,'table',T('Set the table. Put out the serving dishes and stick a note on each one with the food that goes in it.')]);
  L.push([0,'day',T('Empty the dishwasher and the trash before you start cooking. Then follow the <a href="#fire">timeline</a>.')]);
  L.push([0,'first',T('Before the first guest arrives, put out a drink and something small to eat. Nobody should wait hungry.')]);
  return L.sort((a,b)=>b[0]-a[0])}
-function drawCount(){const el=$('#pcount');if(!el)return;const p=party(),L=steps(),left=p.date?daysTo(p.date):null;
+function drawCount(){const el=$('#pcount');if(!el)return;if(isSoon()&&typeof pStep!='undefined'&&pStep==4)track('plan-soon',1);const p=party(),L=steps(),left=p.date?daysTo(p.date):null;
  const lab=d=>{if(left==null)return d==0?T('On the day'):d==1?T('The day before'):d==7?T('1 week before'):d%7==0?T('{n} weeks before',{n:d/7}):T('{n} days before',{n:d});
-  if(left<0)return'';const off=left-d;if(off<=0)return T(d==0&&left==0?'Today':'Now');const dt=pDate(p.date);dt.setDate(dt.getDate()-d);return shortDate(dt)};
+  if(left<0)return'';const off=left-d;if(off<=0)return T(left<=SOON?'Today':'Now');if(off==1)return T('Tomorrow');const dt=pDate(p.date);dt.setDate(dt.getDate()-d);return shortDate(dt)};
  let last='';el.innerHTML=L.map(s=>{const l=lab(s[0]),h=l!=last?`<h3>${l}</h3>`:'';last=l;const k=s[1];return h+`<label class="pl${p.done[k]?' got':''}"><input type="checkbox" data-done="${esc(k)}"${p.done[k]?' checked':''}><span class="pn">${s[2]}</span></label>`}).join('');
  const w=$('#pwhen');if(w)w.innerHTML=!p.date?T('Set the date and every job below gets its day.'):left<0?T('That date has passed. Pick a new one.'):left==0?'<b>'+T('Today')+'.</b> '+dateLabel(p.date):'<b>'+(left==1?T('Tomorrow'):T('In {n} days',{n:left}))+'.</b> '+dateLabel(p.date)}
 
@@ -205,7 +206,7 @@ function drawParty(){const p=party();const set=(id,v)=>{const e=$('#'+id);if(e&&
  applyStatic();drawFind();drawFav();drawMenu();drawShop();drawCount();drawPGear();drawIdeas();drawTheme();if(S.dishes.length+p.drinks.length){track('menu',1);if(guests().n)track('list',1)}if(p.theme)track('theme',1);if(p.date)track('date',1);
  $('#remCard').hidden=!S.rems.length;$('#rems').innerHTML=S.rems.sort((a,b)=>a.at-b.at).map(r=>{const d=new Date(r.at),dd=Math.round((new Date(r.at).setHours(0,0,0,0)-new Date().setHours(0,0,0,0))/864e5);return `<div class="rem"><span><b>${clockOf(d.getHours()*60+d.getMinutes())}${dd==0?' today':dd==1?' tomorrow':dd>1?' in '+dd+' days':' (past)'}</b> · ${esc(r.label)}</span><button class="btn3" type="button" data-rem="${r.id}">${T('Remove')}</button></div>`}).join('');
  const n=guests().n,c=S.dishes.length+p.drinks.length;
- gz('partySay',!c?'stern':'proud','<b>Gerzsi:</b> '+(!c?T('Tell me who is coming and what you want to serve. I do the counting, you do the hosting.'):T('Guests: {n}. On the menu: {c}. Tick things off as you go, and nobody runs out of ice on my watch.',{n,c})))}
+ gz('partySay',!c?'stern':'proud','<b>Gerzsi:</b> '+(!c?T('Tell me who is coming and what you want to serve. I do the counting, you do the hosting.'):isSoon()?T('Not much time? No panic. Here is only what still counts.'):T('Guests: {n}. On the menu: {c}. Tick things off as you go, and nobody runs out of ice on my watch.',{n,c})))}
 drawHome=function(){if(!$('#v-home').classList.contains('on')&&!$('#plist'))return;drawParty()};
 V.home=()=>drawParty();
 
@@ -216,7 +217,6 @@ V.home=()=>drawParty();
   else if(t.id=='pdate'){P().date=t.value;upd()}else if(t.id=='pserve'){if(t.value){S.serve=t.value;upd()}}});
  document.addEventListener('change',e=>{const t=e.target,d=t.dataset;if(t.id=='pveg'){P().veg=t.checked;upd()}
   else if(t.id=='ptheme'){P().theme=t.value;upd()}
-  else if(t.id=='pcustoms'){P().customs=t.checked;upd()}
   else if(d.got){if(t.checked)P().got[d.got]=1;else delete P().got[d.got];t.closest('.pl').classList.toggle('got',t.checked);persist()}
   else if(d.done){if(t.checked&&d.done=='first')track('first-bite',1);if(t.checked)P().done[d.done]=1;else delete P().done[d.done];t.closest('.pl').classList.toggle('got',t.checked);persist()}});
  document.addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t)return;const d=t.dataset;

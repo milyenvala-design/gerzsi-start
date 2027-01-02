@@ -1,0 +1,8 @@
+1219|Schreib deinen Gästen: wann, wo, und was dürfen sie nicht essen?
+1220|Zähl Teller, Gläser und Stühle. Leih dir, was fehlt.
+1221|Ruf im Laden an, bevor du losfährst. Haben sie das da: {x}?
+1222|Ein gefrorener Truthahn taut im Kühlschrank nicht mehr rechtzeitig auf. Kauf einen frischen oder schau dir den Weg mit kaltem Wasser an:
+1223|Mach Platz im Kühlschrank. Dann kauf alles von der Liste auf einmal.
+1224|Wenig Zeit? Keine Panik. Hier steht nur, was jetzt noch zählt.
+1225|Tipp an, was es geben soll.
+1226|Die Bräuche

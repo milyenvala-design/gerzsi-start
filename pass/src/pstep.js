@@ -9,9 +9,9 @@ function drawStep(){const v=$('#v-home'),b=$('#psb');if(!v||!b)return;const p=pa
  b.innerHTML=PSN.map((x,i)=>{const k=i+1,done=k<pStep&&(k==1?n:c);return `<button type="button" data-pgo="${k}" class="${done?'done':''}"${k==pStep?' aria-current="step"':''}><i>${done?I('check'):k}</i><span>${T(x)}</span></button>`}).join('');
  const go=pStep==1?[2,'Choose the food']:pStep==2&&c?[3,'Write my shopping list']:pStep==3?(c?[4,'What to do and when']:[2,'Choose the food']):null,g=$('#pgob');
  if(g){g.hidden=!go;if(go){const t=$('#pgo');t.dataset.pgo=go[0];t.textContent=T(go[1])}}
- /* quick days: today, tomorrow and the weekend ahead */
+ /* quick days: today, tomorrow and the weekend ahead; on a weekend the next one too, with its date */
  const d=$('#pdays');if(d){const L=[],iso=x=>x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0');
-  for(let i=0;i<7;i++){const x=new Date();x.setHours(12,0,0,0);x.setDate(x.getDate()+i);if(i<2||x.getDay()%6==0){let t=i==0?T('Today'):i==1?T('Tomorrow'):new Intl.DateTimeFormat(LOC[lang()],{weekday:'long'}).format(x);L.push([iso(x),t[0].toUpperCase()+t.slice(1)])}}
+  for(let i=0;i<9&&L.length<4;i++){const x=new Date();x.setHours(12,0,0,0);x.setDate(x.getDate()+i);if(i<2||x.getDay()%6==0){let t=i==0?T('Today'):i==1?T('Tomorrow'):new Intl.DateTimeFormat(LOC[lang()],i<7?{weekday:'long'}:{weekday:'short',month:'short',day:'numeric'}).format(x);L.push([iso(x),t[0].toUpperCase()+t.slice(1)])}}
   d.innerHTML=L.map(x=>`<button type="button" class="chip${p.date==x[0]?' on':''}" data-pday="${x[0]}" aria-pressed="${p.date==x[0]}">${esc(x[1])}</button>`).join('')}
  const w=$('#pwhen');if(w)w.hidden=!p.date;
  const nw=$('#pnew2');if(nw)nw.hidden=!planUsed();

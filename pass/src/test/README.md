@@ -28,3 +28,4 @@ The public privacy page (pass/privacy.html, the address Google Play asks for) is
     node pass/src/test/outdoors.test.js pass/index.html  # Outdoors: hub scene, Turn-Back Clock sums, First Cast rig and bite game, knot steps, SOS, Hot Spot, ticks, Amazon store and tag, four languages
     node pass/src/test/steps.test.js pass/index.html     # Party in four steps: one at a time, one leading button, ready menu straight to the list unless there is a warning, quick days, Back, four languages
     node pass/src/test/noamz.test.js pass/index.html     # the installed app shows and opens no Amazon anywhere (AMZAPPROVED in party-i18n.js turns it back on); the website keeps its links
+    node pass/src/test/soon.test.js pass/index.html      # Countdown for a party 0 to 2 days away (short list, ticked jobs keep their words, frozen turkey), theme food on the food step and the rest folded on the plan step

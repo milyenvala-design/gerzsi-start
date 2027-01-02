@@ -1217,5 +1217,13 @@
 "Change the food",
 "Steps",
 "Guests: {n}. On the menu: {c}. Tick things off as you go, and nobody runs out of ice on my watch.",
-"1 line on this list usually contains it ({a}). It is marked."
+"1 line on this list usually contains it ({a}). It is marked.",
+"Write to your guests: what time, where, and what can they not eat?",
+"Count plates, glasses and chairs. Borrow what is missing.",
+"Call the store before you go. Do they have this: {x}?",
+"There is no time left to thaw a frozen turkey in the fridge. Buy a fresh one, or look up the cold water way:",
+"Make room in the fridge. Then buy everything on the list in one go.",
+"Not much time? No panic. Here is only what still counts.",
+"Tap what you want to serve.",
+"The customs"
 ]

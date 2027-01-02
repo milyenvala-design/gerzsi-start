@@ -1,0 +1,8 @@
+1219|Escribe a tus invitados: a qué hora, dónde y qué no pueden comer.
+1220|Cuenta platos, vasos y sillas. Pide prestado lo que falte.
+1221|Llama a la tienda antes de salir. ¿Tienen esto: {x}?
+1222|Un pavo congelado ya no se descongela a tiempo en la nevera. Compra uno fresco o mira cómo hacerlo con agua fría:
+1223|Haz sitio en la nevera. Luego compra todo lo de la lista de una vez.
+1224|¿Poco tiempo? Sin agobios. Aquí está solo lo que aún importa.
+1225|Toca lo que quieras servir.
+1226|Las costumbres
